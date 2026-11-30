@@ -4,10 +4,11 @@ name: Weekly AI visibility stats
 # This job reads the newest report and updates the homepage stats (totals only, no client names).
 on:
   schedule:
-    # The report lands around 9 am Central on Mondays. Cron runs in UTC, so these are
-    # 10 am and 7 pm Central in winter (CST), 11 am and 8 pm in summer (CDT).
-    - cron: "5 16 * * 1"    # Monday morning, an hour after the report arrives
-    - cron: "5 1 * * 2"     # Monday evening backup (01:05 UTC Tuesday)
+    # The report lands around 9 am Central on Mondays. GitHub often runs scheduled jobs late or skips
+    # them, so this tries every 2 hours from Monday 10:05 am Central (CST) through Tuesday morning.
+    # Re-running the same report changes nothing (history is keyed by report date; the portal replaces the week).
+    - cron: "5 16-22/2 * * 1"    # Monday 16:05, 18:05, 20:05, 22:05 UTC
+    - cron: "5 0-14/2 * * 2"     # Tuesday 00:05 to 14:05 UTC
   workflow_dispatch:
 
 concurrency:
