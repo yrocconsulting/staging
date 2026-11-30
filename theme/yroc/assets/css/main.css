@@ -1008,4 +1008,7 @@ body:has(.yr-ctaband) .yr-footer__cta { display: none; }
 /* Blog posts: title, article and share bar line up with the featured image (wide size, 1200px). */
 .yr-single .yr-pagehero.is-layout-constrained > :where(:not(.alignleft):not(.alignright):not(.alignfull)),
 .yr-single .wp-block-post-content.is-layout-constrained > :where(:not(.alignleft):not(.alignright):not(.alignfull)),
+.yr-single.is-layout-constrained > .wp-block-post-content,
 .yr-single.is-layout-constrained > .yr-share--end { max-width: var(--wp--style--global--wide-size, 1200px); }
+.yr-single .wp-block-post-content.has-global-padding { padding-left: 0; padding-right: 0; }
+.yr-share { box-sizing: border-box; }
