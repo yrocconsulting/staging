@@ -984,3 +984,23 @@ body:has(.yr-ctaband) .yr-footer__cta { display: none; }
 @media (min-width: 782px) {
 	.yr-link-cards > .wp-block-column:only-child { box-sizing: border-box; flex-grow: 0 !important; flex-basis: calc((100% - 2 * 17.6px) / 3) !important; }
 }
+
+/* Blog share buttons (inc/share.php) */
+.yr-share { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem 1rem; }
+.yr-share__label { font-family: var(--yr-mono); font-size: .75rem; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--yr-muted); }
+.yr-share__list { display: flex; flex-wrap: wrap; gap: .5rem; margin: 0; padding: 0; list-style: none; }
+.yr-share__btn { display: inline-flex; align-items: center; justify-content: center; width: 40px; height: 40px; border-radius: 999px; border: 1px solid var(--yr-line); background: #fff; color: var(--yr-ink); cursor: pointer; text-decoration: none; transition: background .2s var(--yr-ease), color .2s var(--yr-ease), border-color .2s var(--yr-ease), transform .2s var(--yr-ease); }
+.yr-share__btn:hover { transform: translateY(-2px); color: #fff; border-color: transparent; }
+.yr-share__btn--linkedin:hover { background: #0A66C2; }
+.yr-share__btn--facebook:hover { background: #1877F2; }
+.yr-share__btn--x:hover, .yr-share__btn--email:hover, .yr-share__btn--native:hover { background: var(--yr-ink); }
+.yr-share__btn--copy:hover, .yr-share__btn--copy.is-done { background: var(--yr-green-d); color: #fff; border-color: transparent; }
+.yr-share__status { font-size: .85rem; color: var(--yr-green-d); font-weight: 600; }
+.yr-share__status:empty { display: none; }
+.yr-share--top { margin-top: 1.25rem; }
+.yr-share--top .yr-share__btn { width: 36px; height: 36px; }
+.yr-share--end { margin-top: 0; margin-bottom: clamp(3rem, 6vw, 5rem); padding: 1.4rem 1.6rem; border: 1px solid var(--yr-line); border-radius: var(--yr-r); background: var(--yr-bg); }
+.yr-share--end .yr-share__label { flex: 1 1 auto; }
+.yr-share--end .yr-share__label { font-family: var(--yr-head); font-size: 1.15rem; letter-spacing: -.01em; text-transform: none; color: var(--yr-ink); }
+.yr-single .wp-block-post-content:has(+ .yr-share--end) { padding-bottom: 2rem; }
+@media print { .yr-share { display: none; } }

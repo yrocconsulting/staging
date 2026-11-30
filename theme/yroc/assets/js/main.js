@@ -426,3 +426,30 @@
 		$$('input, textarea', form).forEach(function (el) { el.addEventListener('input', function () { if (el.closest('.has-error')) setErr(el.name, ''); }); });
 	});
 })();
+
+// Blog share buttons (inc/share.php): copy link, and the phone's share sheet where there is one.
+document.querySelectorAll('[data-yr-share]').forEach(function (bar) {
+	var url = bar.getAttribute('data-url');
+	var title = bar.getAttribute('data-title');
+	var status = bar.querySelector('.yr-share__status');
+	var say = function (msg) {
+		if (!status) return;
+		status.textContent = msg;
+		clearTimeout(bar._t);
+		bar._t = setTimeout(function () { status.textContent = ''; }, 2500);
+	};
+	var copy = bar.querySelector('[data-yr-copy]');
+	if (copy) copy.addEventListener('click', function () {
+		var done = function () { copy.classList.add('is-done'); say('Link copied'); setTimeout(function () { copy.classList.remove('is-done'); }, 2500); };
+		if (navigator.clipboard && window.isSecureContext) {
+			navigator.clipboard.writeText(url).then(done, function () { window.prompt('Copy this link:', url); });
+		} else {
+			window.prompt('Copy this link:', url);
+		}
+	});
+	var native = bar.querySelector('[data-yr-native]');
+	if (native && navigator.share) {
+		native.parentNode.hidden = false;
+		native.addEventListener('click', function () { navigator.share({ title: title, url: url }).catch(function () {}); });
+	}
+});
