@@ -1,0 +1,36 @@
+name: Send all AI visibility reports to the portal
+
+# Run by hand. Sends every weekly ProRankTracker PDF in the shared Drive folder to the Yroc Portal, so the
+# growth charts have the full history. Re-sending a week replaces it, so this is safe to run again any time
+# (for example after adding older PDFs to the folder; names must end in MMDDYYYY.pdf). The website's
+# homepage stats are not touched.
+on:
+  workflow_dispatch:
+
+concurrency:
+  group: ai-stats
+  cancel-in-progress: false
+
+jobs:
+  history:
+    runs-on: ubuntu-latest
+    env:
+      DRIVE_FOLDER: 1HMP4uk0PNoCAT7rU4QUGvRBBDBuDm_ud
+      PORTAL_URL: ${{ vars.PORTAL_URL || 'https://portal.yrocconsulting.com' }}
+      PORTAL_INGEST_SECRET: ${{ secrets.PORTAL_INGEST_SECRET }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install pdftotext
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils
+      - name: Read every report
+        run: python3 tools/prt_report.py --drive-folder "$DRIVE_FOLDER" --portal-all reports
+      - name: Send to the portal, oldest first
+        run: |
+          if [ -z "$PORTAL_INGEST_SECRET" ]; then echo "::error::PORTAL_INGEST_SECRET is not set."; exit 1; fi
+          for f in $(ls reports/*.json | sort); do
+            echo "$f"
+            curl -sS --fail-with-body -X POST "$PORTAL_URL/api/prt/ingest" \
+              -H "Authorization: Bearer $PORTAL_INGEST_SECRET" -H "Content-Type: application/json" \
+              --data-binary @"$f"
+            echo
+          done

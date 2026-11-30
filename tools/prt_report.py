@@ -33,22 +33,36 @@ COLS = ['aio', 'ai_mode', 'chatgpt', 'copilot', 'gemini', 'perplexity']
 HEAD = ['AIO', 'AIM', 'ChatGPT', 'Copilot', 'Gemini', 'Perplexity']
 
 
-def newest_report(folder_id):
+def folder_reports(folder_id):
+    """Every weekly report in the Drive folder (file names end in MMDDYYYY.pdf), oldest first."""
     html = urllib.request.urlopen(f'https://drive.google.com/embeddedfolderview?id={folder_id}', timeout=30).read().decode('utf-8', 'ignore')
     files = re.findall(r'id="entry-([A-Za-z0-9_-]+)".*?flip-entry-title">([^<]*)', html, re.S)
-    dated = []
+    dated = {}
     for fid, name in files:
         m = re.search(r'(\d{2})(\d{2})(\d{4})\.pdf$', name)
         if m:
-            dated.append((m.group(3) + m.group(1) + m.group(2), fid, name))
+            dated[f'{m.group(3)}-{m.group(1)}-{m.group(2)}'] = fid  # one report per date
     if not dated:
         sys.exit('No dated PDF reports found in the Drive folder.')
-    dated.sort()
-    ymd, fid, name = dated[-1]
+    return sorted(dated.items())
+
+
+def download(fid):
     tmp = tempfile.NamedTemporaryFile(suffix='.pdf', delete=False)
     tmp.write(urllib.request.urlopen(f'https://drive.usercontent.google.com/download?id={fid}&export=download&confirm=t', timeout=120).read())
     tmp.close()
-    return tmp.name, f'{ymd[:4]}-{ymd[4:6]}-{ymd[6:]}'
+    return tmp.name
+
+
+def newest_report(folder_id):
+    date, fid = folder_reports(folder_id)[-1]
+    return download(fid), date
+
+
+def portal_payload(pdf, date):
+    """Full per-client results for the Yroc Portal (staff only; white label included)."""
+    return {'report_date': date, 'sites': [x for x in parse(pdf) if x['domain'] not in OWN_DOMAINS],
+            'prompts': [r for r in parse_prompts(pdf) if r['domain'] not in OWN_DOMAINS]}
 
 
 def parse(pdf):
@@ -179,7 +193,17 @@ if __name__ == '__main__':
     ap.add_argument('--drive-folder')
     ap.add_argument('--date', default='')
     ap.add_argument('--portal-out', help='also write full per-client results (every domain and prompt) for the Yroc Portal')
+    ap.add_argument('--portal-all', metavar='DIR', help='with --drive-folder: write portal results for EVERY report in the folder to DIR/<date>.json (history backfill)')
     a = ap.parse_args()
+    if a.portal_all:
+        import os
+        os.makedirs(a.portal_all, exist_ok=True)
+        for date, fid in folder_reports(a.drive_folder):
+            out = portal_payload(download(fid), date)
+            with open(os.path.join(a.portal_all, f'{date}.json'), 'w') as f:
+                json.dump(out, f)
+            print(f'{date}: {len(out["sites"])} sites, {len(out["prompts"])} prompts')
+        sys.exit(0)
     if a.drive_folder:
         pdf, date = newest_report(a.drive_folder)
     else:
@@ -189,8 +213,6 @@ if __name__ == '__main__':
     out['sites'] = {x['domain']: {k: x[k] for k in ('appearances', 'mentions', 'links', 'visibility', 'prompts')} for x in parse(pdf) if x['domain'] not in OWN_DOMAINS}
     if a.portal_out:
         # Internal use only (the portal is staff-only): every tracked domain and prompt, white label included.
-        sites = [x for x in parse(pdf) if x['domain'] not in OWN_DOMAINS]
         with open(a.portal_out, 'w') as f:
-            json.dump({'report_date': date, 'sites': sites,
-                       'prompts': [r for r in parse_prompts(pdf) if r['domain'] not in OWN_DOMAINS]}, f)
+            json.dump(portal_payload(pdf, date), f)
     print(json.dumps(out))
