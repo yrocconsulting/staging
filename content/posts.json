@@ -977,6 +977,23 @@
    "excerpt": "Black Friday data shows shoppers arriving from AI tools like ChatGPT bought far more often than other visitors. Here is what it means for your business.",
    "featured": "https://raw.githubusercontent.com/yrocconsulting/staging/main/content/blog-images/ai-shoppers-are-ready-to-buy-what-black-friday-2026-showed.png",
    "file": "posts/ai-shoppers-are-ready-to-buy-what-black-friday-2026-showed.html"
+  },
+  {
+   "slug": "google-search-console-ai-clicks",
+   "title": "Google Now Shows How Many Clicks Its AI Answers Send You",
+   "date": "2026-12-02T06:53:56",
+   "modified": "2026-12-02T06:53:56",
+   "categories": [
+    "ai-news"
+   ],
+   "tags": [
+    "Google Search Console",
+    "AI Overviews",
+    "AI Mode"
+   ],
+   "excerpt": "Google Search Console now shows clicks from AI Overviews and AI Mode. Here is what the new numbers mean and how to use them for your business this week.",
+   "featured": "https://raw.githubusercontent.com/yrocconsulting/staging/main/content/blog-images/google-search-console-ai-clicks.png",
+   "file": "posts/google-search-console-ai-clicks.html"
   }
  ]
 }
