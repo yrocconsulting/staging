@@ -1,7 +1,8 @@
-# Yroc Consulting — Website (staging)
+# Yroc Consulting website
 
-Custom WordPress block theme + content for **yrocconsulting.com**, deployed automatically to
-**https://yrocstaging.yroc.host** (SiteGround) on every push to `main`.
+Custom WordPress block theme + content for **yrocconsulting.com**. Deployed to the live site from
+`yrocconsulting/yroc-wp` (Deploy to production / Publish new blog posts). The old staging site
+(yrocstaging.yroc.host) is retired and no longer deployed.
 
 ## Layout
 | Path | What |
@@ -13,7 +14,7 @@ Custom WordPress block theme + content for **yrocconsulting.com**, deployed auto
 | `content/manifest.json` | List of pages the deploy creates/updates |
 | `content/pages/*.html` | Page content (WordPress block markup) |
 | `deploy/import.php` | WP-CLI importer used by the deploy |
-| `.github/workflows/deploy.yml` | GitHub Actions deploy over SSH |
+| `.github/workflows/deploy.yml` | Retired staging deploy (manual only, do not run) |
 
 ## Deploy secrets (Settings → Secrets and variables → Actions)
 | Secret | Example |

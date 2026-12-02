@@ -1,6 +1,6 @@
 ---
 name: ai-news-post
-description: Research, write and publish the three-times-weekly "AI News & Tips" blog post for yrocconsulting.com (pushed to main; staging deploys at once and production picks it up automatically). Use when a scheduled run or the user asks for a new AI news post.
+description: Research, write and publish the three-times-weekly "AI News & Tips" blog post for yrocconsulting.com (pushed to main, then published live with yroc-wp's Publish new blog posts job). Use when a scheduled run or the user asks for a new AI news post.
 ---
 
 # AI News & Tips post
@@ -72,7 +72,7 @@ so every check below matters.
 - No client logos, no testimonials from the old website, no invented case results.
 - Emphasis with `<strong>`, not italics.
 
-## 4. Publish to staging
+## 4. Add and push the post
 
 ```bash
 python3 tools/new_post.py --title "..." --excerpt "..." --body /path/to/body.html --tags "A, B"
@@ -89,18 +89,25 @@ git fetch origin main && git rebase origin/main
 git push origin HEAD:main
 ```
 
-If the push is rejected because `main` moved, fetch, rebase and push again. Pushing to `main` deploys
-staging automatically (`.github/workflows/deploy.yml`); wait for that run to succeed and check the post
-loads at `https://yrocstaging.yroc.host/ai-news/<slug>/`.
+If the push is rejected because `main` moved, fetch, rebase and push again. There is no staging site any more
+(it was retired once the live site launched): nothing deploys on push, and the post is not public until step 5.
 
-## 5. Production
+## 5. Publish live
 
-You do not deploy production yourself. The **Publish new blog posts** workflow in `yrocconsulting/yroc-wp`
-runs every 30 minutes and puts blog-only changes from `main` live automatically. After the staging check,
-poll `https://yrocconsulting.com/ai-news/<slug>/?v=<anything>` every few minutes (up to about 45 minutes)
-until it returns 200 and shows the title. If it never appears, say so in the report (a non-blog change
-waiting on `main` blocks auto-publishing until someone runs **Deploy to production**).
-Never touch other pages, posts or theme files.
+Start the **Publish new blog posts** workflow in `yrocconsulting/yroc-wp` yourself (its 30-minute schedule is
+unreliable on GitHub):
+
+```bash
+gh api -X POST repos/yrocconsulting/yroc-wp/actions/workflows/publish-blog.yml/dispatches -f ref=main
+```
+
+It only publishes when everything new on `main` since the last production deploy is blog-only (posts, blog
+images, posts.json, `tools/`, `.claude/`, `.github/`, CLAUDE.md, README.md). Then poll
+`https://yrocconsulting.com/ai-news/<slug>/?v=<anything>` every 20 seconds or so (up to about 10 minutes) until
+it returns 200 and shows the title, and check the page once: TL;DR box present, no em dashes.
+If it does not appear, check the run's log: a theme or page change waiting on `main` blocks it. Do not run
+**Deploy to production** on your own in that case; say so in the report so the owner can decide.
+Never touch other pages, posts or theme files, and never run the staging repo's `deploy.yml`.
 
 ## 6. Report
 

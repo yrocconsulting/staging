@@ -1,8 +1,8 @@
 name: Deploy to staging
 
+# Retired: the staging site is no longer updated (the live site is deployed from yroc-wp).
+# Kept as a manual-only job for reference; pushes to main do not run it.
 on:
-  push:
-    branches: [main]
   workflow_dispatch:
     inputs:
       force_content:

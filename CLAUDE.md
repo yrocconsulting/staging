@@ -1,7 +1,10 @@
 # Yroc Consulting website: working notes
 
-WordPress block theme (`theme/yroc`) + content (`content/`) deployed to SiteGround staging
-(https://yrocstaging.yroc.host) by `.github/workflows/deploy.yml` on every push to `main`.
+WordPress block theme (`theme/yroc`) + content (`content/`), live at https://yrocconsulting.com. This repo is the
+source; `yrocconsulting/yroc-wp` deploys it: **Deploy to production** (manual, uses `main`) for theme/page changes and
+**Publish new blog posts** for blog-only changes. The old staging site (yrocstaging.yroc.host) is retired: nothing
+deploys to it (`deploy.yml` is manual-only and must not be run). Changes go straight to the live site, so keep them
+small and check the affected pages right after deploying.
 
 ## Content & style rules (from the client)
 - **Never use em dashes (—)** in any copy, code comments, alt text or emails. Use a comma, colon,
@@ -44,8 +47,8 @@ WordPress block theme (`theme/yroc`) + content (`content/`) deployed to SiteGrou
   `tools/prt_report.py`, prompts at 75%+ visibility, max two per client). No conference footage in the hero.
 - Bump `Version` in `style.css` when adding new pattern files (WordPress caches the pattern list).
 - Blog: an automated routine publishes an **AI News & Tips** post (category `ai-news`) every Monday, Wednesday and Friday
-  morning: pushed to `main` (staging deploys), and yroc-wp's "Publish new blog posts" job puts blog-only changes
-  live within about 30 minutes. Playbook: `.claude/skills/ai-news-post/SKILL.md`; posts are added with
+  morning: pushed to `main`, then the routine runs yroc-wp's "Publish new blog posts" job to put it live (the job's
+  own schedule is unreliable). Playbook: `.claude/skills/ai-news-post/SKILL.md`; posts are added with
   `tools/new_post.py` (writes the post, posts.json entry and a branded featured image in `content/blog-images/`).
 - Blog share buttons (LinkedIn, Facebook, X, email, copy link, phone share sheet): `inc/share.php`, added under the
   post date and after the article on single posts. Plain links, no third-party scripts.
