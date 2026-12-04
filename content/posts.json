@@ -994,6 +994,23 @@
    "excerpt": "Google Search Console now shows clicks from AI Overviews and AI Mode. Here is what the new numbers mean and how to use them for your business this week.",
    "featured": "https://raw.githubusercontent.com/yrocconsulting/staging/main/content/blog-images/google-search-console-ai-clicks.png",
    "file": "posts/google-search-console-ai-clicks.html"
+  },
+  {
+   "slug": "ai-local-recommendations-45-percent",
+   "title": "45% of Consumers Now Ask AI to Recommend Local Businesses",
+   "date": "2026-12-04T06:54:37",
+   "modified": "2026-12-04T06:54:37",
+   "categories": [
+    "ai-news"
+   ],
+   "tags": [
+    "Local SEO",
+    "AI Search",
+    "Online Reviews"
+   ],
+   "excerpt": "Nearly half of consumers now ask ChatGPT and other AI tools for local recommendations. Here is where those answers come from and what to do this week.",
+   "featured": "https://raw.githubusercontent.com/yrocconsulting/staging/main/content/blog-images/ai-local-recommendations-45-percent.png",
+   "file": "posts/ai-local-recommendations-45-percent.html"
   }
  ]
 }
