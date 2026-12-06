@@ -1,0 +1,54 @@
+/* Holiday season (inc/holiday.php): homepage only, Dec 1 to Jan 6. Kept quiet on purpose. */
+
+.yr-holiday-ribbon {
+	display: flex; align-items: center; justify-content: center; gap: 10px;
+	padding: 9px var(--yr-gut);
+	background: var(--yr-ink); color: rgba(255, 255, 255, .82);
+	font-size: .82rem; letter-spacing: .01em; text-align: center; line-height: 1.4;
+	border-bottom: 1px solid rgba(126, 217, 87, .25);
+}
+.yr-holiday-ribbon__flake { display: inline-flex; color: var(--yr-green); flex: none; }
+
+/* Hero: a warm gold glow in place of the blue one, and a light, slow snowfall. */
+.yr-holiday .yr-hero__bg span:last-child { background: radial-gradient(circle, rgba(232, 190, 110, .30), transparent 70%); }
+
+.yr-holiday .yr-hero--live::after {
+	content: ""; position: absolute; inset: -40px 0 0; pointer-events: none; z-index: 0;
+	background-image:
+		radial-gradient(1.6px 1.6px at 20px 30px, rgba(255, 255, 255, .55), transparent 60%),
+		radial-gradient(1.2px 1.2px at 140px 90px, rgba(255, 255, 255, .45), transparent 60%),
+		radial-gradient(2px 2px at 260px 160px, rgba(255, 255, 255, .40), transparent 60%),
+		radial-gradient(1.4px 1.4px at 80px 210px, rgba(255, 255, 255, .50), transparent 60%),
+		radial-gradient(2.4px 2.4px at 330px 40px, rgba(255, 255, 255, .30), transparent 60%),
+		radial-gradient(1.2px 1.2px at 200px 250px, rgba(255, 255, 255, .45), transparent 60%);
+	background-size: 360px 280px;
+	animation: yr-snow 40s linear infinite;
+	mask-image: linear-gradient(to bottom, #000 0%, #000 55%, transparent 100%);
+	-webkit-mask-image: linear-gradient(to bottom, #000 0%, #000 55%, transparent 100%);
+	opacity: .9;
+}
+.yr-holiday .yr-hero__bg::after {
+	content: ""; position: absolute; inset: -60px 0 0; pointer-events: none;
+	background-image:
+		radial-gradient(2.8px 2.8px at 60px 60px, rgba(255, 255, 255, .35), transparent 60%),
+		radial-gradient(3.2px 3.2px at 300px 200px, rgba(255, 255, 255, .28), transparent 60%),
+		radial-gradient(2.4px 2.4px at 470px 120px, rgba(255, 255, 255, .32), transparent 60%);
+	background-size: 560px 420px;
+	animation: yr-snow-slow 70s linear infinite;
+	mask-image: linear-gradient(to bottom, #000 0%, #000 50%, transparent 100%);
+	-webkit-mask-image: linear-gradient(to bottom, #000 0%, #000 50%, transparent 100%);
+}
+@keyframes yr-snow-slow {
+	from { background-position: 0 0; }
+	to { background-position: -40px 420px; }
+}
+@keyframes yr-snow {
+	from { background-position: 0 0; }
+	to { background-position: 60px 280px; }
+}
+@media (prefers-reduced-motion: reduce) {
+	.yr-holiday .yr-hero--live::after, .yr-holiday .yr-hero__bg::after { animation: none; }
+}
+@media print {
+	.yr-holiday-ribbon, .yr-holiday .yr-hero--live::after, .yr-holiday .yr-hero__bg::after { display: none; }
+}
