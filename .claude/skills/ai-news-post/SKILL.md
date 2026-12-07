@@ -109,6 +109,20 @@ If it does not appear, check the run's log: a theme or page change waiting on `m
 **Deploy to production** on your own in that case; say so in the report so the owner can decide.
 Never touch other pages, posts or theme files, and never run the staging repo's `deploy.yml`.
 
-## 6. Report
+## 6. Mondays only: weekly AI stats
+
+ProRankTracker's weekly PDF lands in the shared Drive folder around 7:00 am Central on Mondays, and GitHub often
+skips the scheduled stats jobs. After the post is live, make sure this week's report was used:
+
+1. Check the newest runs of both jobs (`gh api repos/yrocconsulting/<repo>/actions/workflows/<file>/runs?per_page=1`):
+   `yroc-wp` `ai-stats-production.yml` (live homepage stats) and `staging` `ai-stats.yml` (Yroc Portal).
+2. If either has not run successfully today, start it:
+   `gh api -X POST repos/yrocconsulting/<repo>/actions/workflows/<file>/dispatches -f ref=main`.
+   If the report is not in yet (the run's log shows last week's `report_date`), wait and retry every 15 minutes
+   for up to 2 hours.
+3. Confirm in the logs that `report_date` is today's date, the production job says "AI stats updated" and the
+   portal step returns `"ok":true`. In the report, give only aggregate numbers (never client names or domains).
+
+## 7. Report
 
 Finish with: the title, the live URL, the sources used, and anything you were unsure about.
