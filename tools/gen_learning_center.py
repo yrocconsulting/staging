@@ -241,8 +241,14 @@ assert '—' not in hub
 open(f'{OUT}kb.html', 'w').write(hub)
 
 m = json.load(open('content/manifest.json'))
-m['pages'] = [x for x in m['pages'] if not (x.get('parent') == 'kb' or x['slug'] == 'kb')]
+# Keep the AI Search Questions hub and pages (tools/gen_questions.py); they go back in after the guides,
+# since a page must come after its parent for the importer.
+is_q = lambda x: (x['slug'] == 'questions' and x.get('parent') == 'kb') or x.get('parent', '').startswith('kb/questions')
+questions = [x for x in m['pages'] if is_q(x)]
+questions.sort(key=lambda x: 0 if x['slug'] == 'questions' and x.get('parent') == 'kb' else 1)
+m['pages'] = [x for x in m['pages'] if not (x.get('parent') == 'kb' or x['slug'] == 'kb' or is_q(x))]
 m['pages'].append({'slug': 'kb', 'title': 'AI Search Learning Center', 'file': 'pages/kb.html', 'template': 'page-landing'})
 m['pages'].extend(entries)
+m['pages'].extend(questions)
 json.dump(m, open('content/manifest.json', 'w'), indent=2, ensure_ascii=False)
 print('guides:', [e['slug'] for e in entries])

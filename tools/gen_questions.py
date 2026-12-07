@@ -132,14 +132,9 @@ def steps_image(title, steps, path):
     mono = ImageFont.truetype(os.path.join(FONTS, 'jetbrains-mono-latin-600-normal.ttf'), 20)
     tmp = ImageDraw.Draw(Image.new('RGB', (10, 10)))
     tlines = textwrap.wrap(title, 48)
-    rows = []
-    for s in steps:
-        first = re.split(r'(?<=[.!?])\s', plain(s['text']))[0]
-        lines = []
-        for chunk in textwrap.wrap(first, 70):
-            lines.append(chunk)
-        rows.append((plain(s['title']), lines[:2]))
-    H = 150 + 52 * len(tlines) + sum(70 + 34 * len(l) for _, l in rows) + 90
+    # Titles only: a clean summary (the full explanations are in the list under the image).
+    rows = [(plain(s['title']), []) for s in steps]
+    H = 150 + 52 * len(tlines) + 80 * len(rows) + 90
     im = Image.new('RGB', (W, H), (246, 247, 249))
     d = ImageDraw.Draw(im)
     d.rounded_rectangle([30, 30, W - 30, H - 30], 28, fill=(255, 255, 255), outline=(227, 231, 237), width=2)
@@ -154,14 +149,10 @@ def steps_image(title, steps, path):
         d.ellipse([80, y, 136, y + 56], fill=INK)
         n = str(i)
         d.text((108 - tmp.textlength(n, font=num) / 2, y + 10), n, font=num, fill=GREEN)
-        d.text((164, y + 6), t, font=stitle, fill=INK)
-        yy = y + 50
-        for l in lines:
-            d.text((164, yy), l, font=body, fill=(84, 96, 112))
-            yy += 34
+        d.text((164, y + 10), t, font=stitle, fill=INK)
         if i < len(rows):
-            d.line([(108, y + 62), (108, yy + 14)], fill=(214, 237, 200), width=4)
-        y = yy + 20
+            d.line([(108, y + 58), (108, y + 80)], fill=(214, 237, 200), width=4)
+        y += 80
     url = 'yrocconsulting.com'
     d.text((W - 80 - tmp.textlength(url, font=body), H - 80), url, font=body, fill=(150, 160, 175))
     im.save(path, optimize=True)
@@ -179,7 +170,7 @@ def question_page(q, by_slug):
     ], 'yr-pagehero yr-casehero', 900)
 
     body = []
-    body.append(raw(f'<figure class="yr-qfig"><img class="yr-og" src="{IMG_URL}/{slug}.jpg" alt="{html.escape(q["question"])}" width="1200" height="630"></figure>'))
+    # The branded header image ({slug}.jpg) is the share image (inc/seo.php), not shown on the page: it repeats the H1.
     body.append(raw('<div class="yr-answer" data-speakable><p class="yr-answer__label">The short answer</p>'
                     f'<p class="yr-answer__text">{esc(q["answer"])}</p></div>'))
     body.append(raw('<div class="yr-tldr"><h2>TL;DR</h2><ul>' + ''.join(f'<li>{esc(t)}</li>' for t in q['tldr']) + '</ul></div>'))
@@ -229,7 +220,7 @@ def hub_page(by_slug):
     for title, sub, slugs in GROUPS:
         cards = ''.join(
             f'<a class="yr-qcard" href="/kb/questions/{s}/"><b>{html.escape(by_slug[s]["question"])}</b>'
-            f'<span>{esc(plain(by_slug[s]["answer"]).split(". ")[0].rstrip("."))}.</span><i>Read the answer →</i></a>'
+            f'<span>{esc(by_slug[s]["meta_description"])}</span><i>Read the answer →</i></a>'
             for s in slugs if s in by_slug)
         sections.append(group([p(title, 'yr-eyebrow'), h(sub, 2, 'yr-h-xl'), raw(f'<div class="yr-qgrid">{cards}</div>')], 'yr-section yr-section--tight', 1100))
     return hero + '\n\n' + '\n\n'.join(sections) + '\n\n' + pattern('yroc/cta-band') + '\n'

@@ -1,0 +1,136 @@
+{
+  "slug": "do-press-releases-help-ai-visibility",
+  "question": "Do press releases help with AI visibility?",
+  "seo_title": "Do Press Releases Help With AI Visibility?",
+  "meta_description": "A wire press release alone rarely moves AI answers. Real news coverage and a clear newsroom on your site do. Learn when a press release is worth sending.",
+  "answer": "A press release on its own does little for AI visibility. Copies pushed out across wire and syndication sites add the same text in many places, and Google treats keyword-rich links in distributed press releases as link spam. Press releases help when they announce real news that journalists and trusted local or industry sites then cover in their own words, because that independent coverage is what builds your reputation online.",
+  "tldr": [
+    "Paying for wide wire distribution doesn't by itself make AI tools recommend you.",
+    "Google's spam policies list optimized-anchor links in distributed press releases as link spam, so releases are not a link-building shortcut.",
+    "Independent coverage, written by a reporter or a respected industry site, is the part that builds the kind of reputation AI tools describe.",
+    "A newsroom page on your own website keeps your announcements accurate and easy for any crawler to find.",
+    "Send a release when you have real news, and pitch it to the people likely to write about it."
+  ],
+  "intro": [
+    "Press release services often pitch AI visibility now: \"get picked up by hundreds of sites that ChatGPT reads.\" It sounds logical, since AI tools draw on the web. But no AI company says it gives weight to syndicated press releases, and Google's own rules point the other way for links.",
+    "That doesn't make releases useless. It means the release is a delivery tool for news, not the thing that earns visibility."
+  ],
+  "sections": [
+    {
+      "heading": "What a press release actually does",
+      "paragraphs": [
+        "A wire release puts your announcement onto the distribution service's site and pushes copies to partner sites. Many of those copies sit on pages few people visit, and carry identical text. To an AI tool, a hundred copies of your own words aren't a hundred independent opinions. They're one source repeated.",
+        "Google is explicit about one part of this. Its spam policies list \"links with optimized anchor text in articles, guest posts, or press releases distributed on other sites\" as an example of link spam. Google asks site owners to mark paid placements with rel=\"sponsored\". So the links in a paid release shouldn't be counted on as an SEO signal, and stuffing them with keywords can hurt."
+      ]
+    },
+    {
+      "heading": "What does help: coverage other people write",
+      "paragraphs": [
+        "AI assistants describe businesses using what trusted sources say about them. A story in the local business journal, a mention in a trade association newsletter or a feature on a respected industry site is independent evidence about who you are and what you're known for. Google's local ranking help says prominence is based on how well known a business is, including links from other websites.",
+        "Compare two outcomes from the same announcement. Version one: a release about \"an innovative, customer-focused expansion\" goes out on the wire and appears only on syndication pages. Version two: a short release with real facts (\"opened a second location in Denison, adding 12 jobs and Saturday hours\") is emailed to two local reporters and the chamber of commerce, and one of them writes it up. Version two is the one that adds a credible, independent source."
+      ],
+      "bullets": [
+        "Newsworthy: openings, expansions, awards, original data, notable hires, community projects.",
+        "Not newsworthy: \"we launched a new website,\" generic service pages, keyword announcements."
+      ]
+    },
+    {
+      "heading": "Where your own newsroom fits",
+      "paragraphs": [
+        "Publish every announcement on your own website too, on a simple News page with the date, the facts and a contact. It gives AI tools and search engines an accurate first-party record they can read. It also gives reporters something to link to and keeps details like your service area and owner name consistent with everything else you publish. For more on that, see <a href=\"/kb/questions/write-content-ai-will-quote/\">how to write content AI tools will quote</a>."
+      ]
+    }
+  ],
+  "steps_title": "How to use press releases for AI visibility: 5 steps",
+  "steps": [
+    {
+      "title": "Start with real news",
+      "text": "Only send a release when something changed: a new location, a new service line, an award, original survey data or a community project. If a reporter wouldn't care, AI tools won't either."
+    },
+    {
+      "title": "Write facts, not adjectives",
+      "text": "Lead with who, what, where and when in the first two sentences. Include numbers you can prove, your full business name, city and a quote from the owner."
+    },
+    {
+      "title": "Publish it on your site first",
+      "text": "Post the announcement on a News page on your own domain. Use the same name, address and service details as your other listings."
+    },
+    {
+      "title": "Pitch people, not just the wire",
+      "text": "Send a short personal email to local reporters, trade publications and associations that cover your field. One real story beats wide syndication."
+    },
+    {
+      "title": "Track what gets cited",
+      "text": "After coverage runs, check whether AI answers about you start mentioning the news or the outlet. Add earned articles to an \"In the news\" section on your site."
+    }
+  ],
+  "checklist": [
+    "List three genuinely newsworthy things your business did this year.",
+    "Create a News page on your website if you don't have one.",
+    "Build a list of five local or industry reporters and outlets.",
+    "Remove keyword-stuffed links from any release template you use.",
+    "Check that every past release has your current name, address and phone.",
+    "Ask ChatGPT and Gemini what they know about your business and note what's missing."
+  ],
+  "mistakes": [
+    {
+      "title": "Paying for reach instead of relevance",
+      "text": "Wide syndication packages mostly multiply one copy of your text. A single story in an outlet your customers trust is worth more."
+    },
+    {
+      "title": "Using releases for links",
+      "text": "Google calls optimized-anchor links in distributed press releases link spam. Keep links plain and few, and mark paid placements as sponsored."
+    },
+    {
+      "title": "Announcing non-news",
+      "text": "Releases about routine updates train reporters to ignore you. Save them for announcements that would make sense in a local news story."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Do AI tools like ChatGPT read press release sites?",
+      "a": "They may find them, since ChatGPT search and other tools draw on the open web. No AI company says it gives syndicated releases special weight, though, and repeated copies of your own text add little independent evidence about you."
+    },
+    {
+      "q": "Is a press release distribution service ever worth paying for?",
+      "a": "It can be for public companies with disclosure requirements, or for big news that journalists actively watch the wire for. For most local and small businesses, a direct pitch to the right reporters does more for less."
+    },
+    {
+      "q": "What's better for AI visibility than a press release?",
+      "a": "Earned mentions on trusted sites, consistent business listings, strong reviews and clear pages on your own site that answer customer questions. Yroc's <a href=\"/ai-search-optimization/\">AI search optimization</a> work focuses on those signals together rather than any single tactic."
+    },
+    {
+      "q": "Should I use AI to write press releases?",
+      "a": "It's fine for a first draft, but check every fact, remove filler phrases and add specifics only you know. Generic releases rarely get coverage, and coverage is the point."
+    }
+  ],
+  "related": [
+    "how-chatgpt-chooses-businesses",
+    "competitor-shows-up-in-ai",
+    "write-content-ai-will-quote"
+  ],
+  "guides": [
+    "authority-and-trust-signals"
+  ],
+  "service": [
+    "/ai-search-optimization/"
+  ],
+  "sources": [
+    {
+      "label": "Google Search Central: Spam policies for Google web search",
+      "url": "https://developers.google.com/search/docs/essentials/spam-policies"
+    },
+    {
+      "label": "Google Search Central: Qualify your outbound links to Google",
+      "url": "https://developers.google.com/search/docs/crawling-indexing/qualify-outbound-links"
+    },
+    {
+      "label": "Google Business Profile Help: Tips to improve your local ranking on Google",
+      "url": "https://support.google.com/business/answer/7091"
+    },
+    {
+      "label": "OpenAI Help Center: ChatGPT search",
+      "url": "https://help.openai.com/en/articles/9237897-chatgpt-search"
+    }
+  ]
+}

@@ -358,5 +358,89 @@
   "/reputation-management/public-figures/": [
     "Reputation Management for Public Figures | Yroc Consulting",
     "A public presence that matches your stature: Knowledge Panel, accurate AI answers and first-page results that tell your story well."
+  ],
+  "/kb/questions/": [
+    "AI Search Questions, Answered | Yroc Consulting",
+    "Straight answers to the questions business owners ask most about ChatGPT, Gemini, Google AI Overviews and AI Mode, with steps to act on."
+  ],
+  "/kb/questions/get-recommended-by-chatgpt/": [
+    "How to Get Your Business Recommended by ChatGPT | Yroc",
+    "To get recommended by ChatGPT, let OpenAI's search crawler in, say clearly what you do and where, and earn consistent mentions and reviews on other sites."
+  ],
+  "/kb/questions/show-up-in-google-ai-overviews/": [
+    "How to Show Up in Google AI Overviews | Yroc",
+    "Google AI Overviews link to indexed pages that can show a snippet and best answer the question. Here is what Google requires and what to do this week."
+  ],
+  "/kb/questions/what-is-google-ai-mode/": [
+    "What Is Google AI Mode and How Does It Pick Businesses?",
+    "Google AI Mode is a conversational search tab powered by Gemini. It picks businesses from Google's Search index and Business Profile data. Here is how it works."
+  ],
+  "/kb/questions/does-seo-still-matter/": [
+    "Does SEO Still Matter Now That People Use AI Search? | Yroc",
+    "Yes. Google's AI Overviews and AI Mode are built on its Search index, and ChatGPT search relies on crawling and search partners. SEO is the foundation."
+  ],
+  "/kb/questions/how-chatgpt-chooses-businesses/": [
+    "How ChatGPT Decides Which Businesses to Recommend | Yroc",
+    "ChatGPT recommends businesses from what its model learned and from live web searches it ranks for relevance and reliability. Here is how each part works."
+  ],
+  "/kb/questions/check-if-ai-mentions-my-business/": [
+    "How to Check if AI Tools Mention Your Business | Yroc",
+    "Test ChatGPT, Gemini, AI Overviews and AI Mode with the prompts your customers use, log the results, and use Search Console and Bing data to track change."
+  ],
+  "/kb/questions/competitor-shows-up-in-ai/": [
+    "Why Your Competitor Shows Up in ChatGPT and You Don't",
+    "Competitors appear in ChatGPT when the web gives clearer, more consistent evidence about them. Learn the usual gaps and how to close them, step by step."
+  ],
+  "/kb/questions/how-long-ai-search-results/": [
+    "How Long Does It Take to Show Up in AI Search? | Yroc",
+    "Some AI search changes show up within days, others take months. See what controls the timing in ChatGPT, Google AI Overviews and AI Mode, and how to track it."
+  ],
+  "/kb/questions/do-reviews-affect-ai-recommendations/": [
+    "Do Online Reviews Affect AI Recommendations? | Yroc",
+    "Yes. AI tools read reviews to judge which businesses to recommend and how to describe them. Learn which reviews matter and how to earn them within the rules."
+  ],
+  "/kb/questions/what-is-llms-txt/": [
+    "What Is llms.txt, and Does Your Website Need One? | Yroc",
+    "llms.txt is a proposed Markdown file that guides AI agents to a site's key content. Google Search ignores it. Here is when it is worth adding, and when not."
+  ],
+  "/kb/questions/does-schema-help-ai-search/": [
+    "Does Schema Markup Help With AI Search? | Yroc",
+    "Schema helps AI search as a clarity layer, not a shortcut. What Google and Microsoft say, which markup a business needs, and what to skip."
+  ],
+  "/kb/questions/show-up-in-gemini/": [
+    "How to Get Your Business Mentioned in Gemini | Yroc",
+    "Gemini leans on Google Search and Google Maps. Here is how to make your business findable there, what not to block, and how to test Gemini answers."
+  ],
+  "/kb/questions/can-ai-search-bring-leads/": [
+    "Can AI Search Actually Bring In Leads? | Yroc",
+    "Yes, AI search can bring leads, but often through mentions that never show as a click. How those leads arrive and how to measure them honestly."
+  ],
+  "/kb/questions/seo-vs-aeo-vs-geo/": [
+    "SEO vs AEO vs GEO: What's the Difference? | Yroc",
+    "SEO, AEO and GEO explained in plain English: what each term targets, how they overlap, what Google says about them, and which one you need."
+  ],
+  "/kb/questions/write-content-ai-will-quote/": [
+    "How to Write Content AI Tools Will Quote | Yroc",
+    "Write content AI tools quote: lead with the answer, state specific facts, share real experience, keep key details in plain text, and keep pages current."
+  ],
+  "/kb/questions/google-business-profile-ai-answers/": [
+    "Does Google Business Profile Affect AI Answers? | Yroc",
+    "Yes. Google says Business Profiles help businesses show in AI responses. Here is how your profile feeds AI Overviews, AI Mode and Maps, and what to fix first."
+  ],
+  "/kb/questions/should-i-block-ai-crawlers/": [
+    "Should I Block GPTBot and Other AI Crawlers? | Yroc",
+    "Blocking GPTBot only opts you out of OpenAI training. Block the wrong bot and you vanish from ChatGPT search or Google. Here is which crawlers to allow."
+  ],
+  "/kb/questions/ai-search-optimization-cost/": [
+    "How Much Does AI Search Optimization Cost? | Yroc",
+    "AI search optimization cost depends on scope, competition and how much work your site needs. See the pricing models, what to ask and the red flags to avoid."
+  ],
+  "/kb/questions/fix-wrong-information-in-ai/": [
+    "How to Fix Wrong Information AI Says About You | Yroc",
+    "AI tools repeat what they find online. Find the source of the wrong fact, correct it there, publish the right facts clearly and report the answer. Here's how."
+  ],
+  "/kb/questions/do-press-releases-help-ai-visibility/": [
+    "Do Press Releases Help With AI Visibility? | Yroc",
+    "A wire press release alone rarely moves AI answers. Real news coverage and a clear newsroom on your site do. Learn when a press release is worth sending."
   ]
 }

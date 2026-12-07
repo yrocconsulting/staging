@@ -81,9 +81,12 @@ function yroc_seo_image() {
 			return array( $src[0], $src[1], $src[2] );
 		}
 	}
-	// Pages can name their own share image: the first <img class="yr-og" src="..."> in the content (1200x630).
-	if ( $post && preg_match( '#<img class="yr-og" src="([^"]+)"#', $post->post_content, $m ) ) {
-		return array( home_url( $m[1] ), 1200, 630 );
+	// AI Search Questions pages share their branded image (tools/gen_questions.py writes one per question).
+	if ( $post && 'page' === $post->post_type && $post->post_parent && 'questions' === get_post_field( 'post_name', $post->post_parent ) ) {
+		$rel = 'assets/img/questions/' . $post->post_name . '.jpg';
+		if ( file_exists( get_theme_file_path( $rel ) ) ) {
+			return array( get_theme_file_uri( $rel ), 1200, 630 );
+		}
 	}
 	return array( get_theme_file_uri( 'assets/img/og-default.jpg' ), 1200, 630 );
 }

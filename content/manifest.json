@@ -168,84 +168,6 @@
       "template": "page-landing"
     },
     {
-      "slug": "kb",
-      "title": "AI Search Learning Center",
-      "file": "pages/kb.html",
-      "template": "page-landing"
-    },
-    {
-      "slug": "what-is-ai-search-optimization",
-      "title": "What is AI search optimization?",
-      "parent": "kb",
-      "file": "pages/kb-what-is-ai-search-optimization.html",
-      "template": "page-landing",
-      "order": 0,
-      "excerpt": "The plain-English definition, and why AI recommends some businesses and ignores others."
-    },
-    {
-      "slug": "how-ai-understands-entities",
-      "title": "How AI understands entities",
-      "parent": "kb",
-      "file": "pages/kb-how-ai-understands-entities.html",
-      "template": "page-landing",
-      "order": 1,
-      "excerpt": "AI doesn't search for pages. It searches for entities it can identify and trust."
-    },
-    {
-      "slug": "how-ai-decides-what-to-recommend",
-      "title": "How AI decides what to recommend",
-      "parent": "kb",
-      "file": "pages/kb-how-ai-decides-what-to-recommend.html",
-      "template": "page-landing",
-      "order": 2,
-      "excerpt": "The step-by-step evaluation an AI system runs before it names a business."
-    },
-    {
-      "slug": "ai-search-vs-traditional-seo",
-      "title": "AI search vs. traditional SEO",
-      "parent": "kb",
-      "file": "pages/kb-ai-search-vs-traditional-seo.html",
-      "template": "page-landing",
-      "order": 3,
-      "excerpt": "What changes when search returns an answer instead of a list of links."
-    },
-    {
-      "slug": "authority-and-trust-signals",
-      "title": "Authority & trust signals",
-      "parent": "kb",
-      "file": "pages/kb-authority-and-trust-signals.html",
-      "template": "page-landing",
-      "order": 4,
-      "excerpt": "The signals that make AI confident enough to recommend you."
-    },
-    {
-      "slug": "structured-data-and-ai",
-      "title": "The role of structured data",
-      "parent": "kb",
-      "file": "pages/kb-structured-data-and-ai.html",
-      "template": "page-landing",
-      "order": 5,
-      "excerpt": "How schema markup reduces ambiguity and confirms who you are."
-    },
-    {
-      "slug": "reviews-and-reputation",
-      "title": "Reviews & reputation in AI search",
-      "parent": "kb",
-      "file": "pages/kb-reviews-and-reputation.html",
-      "template": "page-landing",
-      "order": 6,
-      "excerpt": "How reviews and public sentiment shape the way AI describes you."
-    },
-    {
-      "slug": "ai-search-glossary",
-      "title": "AI Search Glossary",
-      "parent": "kb",
-      "file": "pages/kb-ai-search-glossary.html",
-      "template": "page-landing",
-      "order": 50,
-      "excerpt": "AI search terms explained in plain English."
-    },
-    {
       "slug": "entity-optimization",
       "title": "Entity Optimization",
       "file": "pages/entity-optimization.html",
@@ -683,6 +605,273 @@
       "file": "pages/rep-who-public-figures.html",
       "template": "page-landing",
       "order": 20
+    },
+    {
+      "slug": "kb",
+      "title": "AI Search Learning Center",
+      "file": "pages/kb.html",
+      "template": "page-landing"
+    },
+    {
+      "slug": "what-is-ai-search-optimization",
+      "title": "What is AI search optimization?",
+      "parent": "kb",
+      "file": "pages/kb-what-is-ai-search-optimization.html",
+      "template": "page-landing",
+      "order": 0,
+      "excerpt": "The plain-English definition, and why AI recommends some businesses and ignores others."
+    },
+    {
+      "slug": "how-ai-understands-entities",
+      "title": "How AI understands entities",
+      "parent": "kb",
+      "file": "pages/kb-how-ai-understands-entities.html",
+      "template": "page-landing",
+      "order": 1,
+      "excerpt": "AI doesn't search for pages. It searches for entities it can identify and trust."
+    },
+    {
+      "slug": "how-ai-decides-what-to-recommend",
+      "title": "How AI decides what to recommend",
+      "parent": "kb",
+      "file": "pages/kb-how-ai-decides-what-to-recommend.html",
+      "template": "page-landing",
+      "order": 2,
+      "excerpt": "The step-by-step evaluation an AI system runs before it names a business."
+    },
+    {
+      "slug": "ai-search-vs-traditional-seo",
+      "title": "AI search vs. traditional SEO",
+      "parent": "kb",
+      "file": "pages/kb-ai-search-vs-traditional-seo.html",
+      "template": "page-landing",
+      "order": 3,
+      "excerpt": "What changes when search returns an answer instead of a list of links."
+    },
+    {
+      "slug": "authority-and-trust-signals",
+      "title": "Authority & trust signals",
+      "parent": "kb",
+      "file": "pages/kb-authority-and-trust-signals.html",
+      "template": "page-landing",
+      "order": 4,
+      "excerpt": "The signals that make AI confident enough to recommend you."
+    },
+    {
+      "slug": "structured-data-and-ai",
+      "title": "The role of structured data",
+      "parent": "kb",
+      "file": "pages/kb-structured-data-and-ai.html",
+      "template": "page-landing",
+      "order": 5,
+      "excerpt": "How schema markup reduces ambiguity and confirms who you are."
+    },
+    {
+      "slug": "reviews-and-reputation",
+      "title": "Reviews & reputation in AI search",
+      "parent": "kb",
+      "file": "pages/kb-reviews-and-reputation.html",
+      "template": "page-landing",
+      "order": 6,
+      "excerpt": "How reviews and public sentiment shape the way AI describes you."
+    },
+    {
+      "slug": "ai-search-glossary",
+      "title": "AI Search Glossary",
+      "parent": "kb",
+      "file": "pages/kb-ai-search-glossary.html",
+      "template": "page-landing",
+      "order": 50,
+      "excerpt": "AI search terms explained in plain English."
+    },
+    {
+      "slug": "questions",
+      "title": "AI Search Questions",
+      "parent": "kb",
+      "file": "pages/kb-questions.html",
+      "template": "page-landing",
+      "order": 50,
+      "excerpt": "Straight answers to the questions business owners ask most about AI search."
+    },
+    {
+      "slug": "get-recommended-by-chatgpt",
+      "title": "How do I get my business recommended by ChatGPT?",
+      "parent": "kb/questions",
+      "file": "pages/kb-questions-get-recommended-by-chatgpt.html",
+      "template": "page-landing",
+      "order": 0,
+      "excerpt": "To get recommended by ChatGPT, let OpenAI's search crawler in, say clearly what you do and where, and earn consistent mentions and reviews on other sites."
+    },
+    {
+      "slug": "show-up-in-google-ai-overviews",
+      "title": "How do I get my business to show up in Google AI Overviews?",
+      "parent": "kb/questions",
+      "file": "pages/kb-questions-show-up-in-google-ai-overviews.html",
+      "template": "page-landing",
+      "order": 1,
+      "excerpt": "Google AI Overviews link to indexed pages that can show a snippet and best answer the question. Here is what Google requires and what to do this week."
+    },
+    {
+      "slug": "what-is-google-ai-mode",
+      "title": "What is Google AI Mode, and how does it choose which businesses to show?",
+      "parent": "kb/questions",
+      "file": "pages/kb-questions-what-is-google-ai-mode.html",
+      "template": "page-landing",
+      "order": 2,
+      "excerpt": "Google AI Mode is a conversational search tab powered by Gemini. It picks businesses from Google's Search index and Business Profile data. Here is how it works."
+    },
+    {
+      "slug": "does-seo-still-matter",
+      "title": "Does SEO still matter now that people use AI search?",
+      "parent": "kb/questions",
+      "file": "pages/kb-questions-does-seo-still-matter.html",
+      "template": "page-landing",
+      "order": 3,
+      "excerpt": "Yes. Google's AI Overviews and AI Mode are built on its Search index, and ChatGPT search relies on crawling and search partners. SEO is the foundation."
+    },
+    {
+      "slug": "how-chatgpt-chooses-businesses",
+      "title": "How does ChatGPT decide which businesses to recommend?",
+      "parent": "kb/questions",
+      "file": "pages/kb-questions-how-chatgpt-chooses-businesses.html",
+      "template": "page-landing",
+      "order": 4,
+      "excerpt": "ChatGPT recommends businesses from what its model learned and from live web searches it ranks for relevance and reliability. Here is how each part works."
+    },
+    {
+      "slug": "check-if-ai-mentions-my-business",
+      "title": "How can I check whether AI tools mention my business?",
+      "parent": "kb/questions",
+      "file": "pages/kb-questions-check-if-ai-mentions-my-business.html",
+      "template": "page-landing",
+      "order": 5,
+      "excerpt": "Test ChatGPT, Gemini, AI Overviews and AI Mode with the prompts your customers use, log the results, and use Search Console and Bing data to track change."
+    },
+    {
+      "slug": "competitor-shows-up-in-ai",
+      "title": "Why does my competitor show up in ChatGPT and not me?",
+      "parent": "kb/questions",
+      "file": "pages/kb-questions-competitor-shows-up-in-ai.html",
+      "template": "page-landing",
+      "order": 6,
+      "excerpt": "Competitors appear in ChatGPT when the web gives clearer, more consistent evidence about them. Learn the usual gaps and how to close them, step by step."
+    },
+    {
+      "slug": "how-long-ai-search-results",
+      "title": "How long does it take to show up in AI search results?",
+      "parent": "kb/questions",
+      "file": "pages/kb-questions-how-long-ai-search-results.html",
+      "template": "page-landing",
+      "order": 7,
+      "excerpt": "Some AI search changes show up within days, others take months. See what controls the timing in ChatGPT, Google AI Overviews and AI Mode, and how to track it."
+    },
+    {
+      "slug": "do-reviews-affect-ai-recommendations",
+      "title": "Do online reviews affect AI recommendations?",
+      "parent": "kb/questions",
+      "file": "pages/kb-questions-do-reviews-affect-ai-recommendations.html",
+      "template": "page-landing",
+      "order": 8,
+      "excerpt": "Yes. AI tools read reviews to judge which businesses to recommend and how to describe them. Learn which reviews matter and how to earn them within the rules."
+    },
+    {
+      "slug": "what-is-llms-txt",
+      "title": "What is an llms.txt file, and does my website need one?",
+      "parent": "kb/questions",
+      "file": "pages/kb-questions-what-is-llms-txt.html",
+      "template": "page-landing",
+      "order": 9,
+      "excerpt": "llms.txt is a proposed Markdown file that guides AI agents to a site's key content. Google Search ignores it. Here is when it is worth adding, and when not."
+    },
+    {
+      "slug": "does-schema-help-ai-search",
+      "title": "Does schema markup help with AI search?",
+      "parent": "kb/questions",
+      "file": "pages/kb-questions-does-schema-help-ai-search.html",
+      "template": "page-landing",
+      "order": 10,
+      "excerpt": "Schema helps AI search as a clarity layer, not a shortcut. What Google and Microsoft say, which markup a business needs, and what to skip."
+    },
+    {
+      "slug": "show-up-in-gemini",
+      "title": "How do I get my business mentioned in Google Gemini answers?",
+      "parent": "kb/questions",
+      "file": "pages/kb-questions-show-up-in-gemini.html",
+      "template": "page-landing",
+      "order": 11,
+      "excerpt": "Gemini leans on Google Search and Google Maps. Here is how to make your business findable there, what not to block, and how to test Gemini answers."
+    },
+    {
+      "slug": "can-ai-search-bring-leads",
+      "title": "Can AI search actually bring in customers and leads?",
+      "parent": "kb/questions",
+      "file": "pages/kb-questions-can-ai-search-bring-leads.html",
+      "template": "page-landing",
+      "order": 12,
+      "excerpt": "Yes, AI search can bring leads, but often through mentions that never show as a click. How those leads arrive and how to measure them honestly."
+    },
+    {
+      "slug": "seo-vs-aeo-vs-geo",
+      "title": "What is the difference between SEO, AEO and GEO?",
+      "parent": "kb/questions",
+      "file": "pages/kb-questions-seo-vs-aeo-vs-geo.html",
+      "template": "page-landing",
+      "order": 13,
+      "excerpt": "SEO, AEO and GEO explained in plain English: what each term targets, how they overlap, what Google says about them, and which one you need."
+    },
+    {
+      "slug": "write-content-ai-will-quote",
+      "title": "How do I write content that AI tools will quote?",
+      "parent": "kb/questions",
+      "file": "pages/kb-questions-write-content-ai-will-quote.html",
+      "template": "page-landing",
+      "order": 14,
+      "excerpt": "Write content AI tools quote: lead with the answer, state specific facts, share real experience, keep key details in plain text, and keep pages current."
+    },
+    {
+      "slug": "google-business-profile-ai-answers",
+      "title": "Does my Google Business Profile affect AI answers?",
+      "parent": "kb/questions",
+      "file": "pages/kb-questions-google-business-profile-ai-answers.html",
+      "template": "page-landing",
+      "order": 15,
+      "excerpt": "Yes. Google says Business Profiles help businesses show in AI responses. Here is how your profile feeds AI Overviews, AI Mode and Maps, and what to fix first."
+    },
+    {
+      "slug": "should-i-block-ai-crawlers",
+      "title": "Should I block AI crawlers like GPTBot from my website?",
+      "parent": "kb/questions",
+      "file": "pages/kb-questions-should-i-block-ai-crawlers.html",
+      "template": "page-landing",
+      "order": 16,
+      "excerpt": "Blocking GPTBot only opts you out of OpenAI training. Block the wrong bot and you vanish from ChatGPT search or Google. Here is which crawlers to allow."
+    },
+    {
+      "slug": "ai-search-optimization-cost",
+      "title": "How much does AI search optimization cost?",
+      "parent": "kb/questions",
+      "file": "pages/kb-questions-ai-search-optimization-cost.html",
+      "template": "page-landing",
+      "order": 17,
+      "excerpt": "AI search optimization cost depends on scope, competition and how much work your site needs. See the pricing models, what to ask and the red flags to avoid."
+    },
+    {
+      "slug": "fix-wrong-information-in-ai",
+      "title": "How do I fix wrong information AI says about my business?",
+      "parent": "kb/questions",
+      "file": "pages/kb-questions-fix-wrong-information-in-ai.html",
+      "template": "page-landing",
+      "order": 18,
+      "excerpt": "AI tools repeat what they find online. Find the source of the wrong fact, correct it there, publish the right facts clearly and report the answer. Here's how."
+    },
+    {
+      "slug": "do-press-releases-help-ai-visibility",
+      "title": "Do press releases help with AI visibility?",
+      "parent": "kb/questions",
+      "file": "pages/kb-questions-do-press-releases-help-ai-visibility.html",
+      "template": "page-landing",
+      "order": 19,
+      "excerpt": "A wire press release alone rarely moves AI answers. Real news coverage and a clear newsroom on your site do. Learn when a press release is worth sending."
     }
   ]
 }
