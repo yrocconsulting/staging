@@ -177,6 +177,26 @@ entries.append({'slug': 'ai-search-glossary', 'title': 'AI Search Glossary', 'pa
                 'excerpt': 'AI search terms explained in plain English.'})
 
 # ---------- Hub ----------
+FEATURED_QUESTIONS = ['get-recommended-by-chatgpt', 'show-up-in-google-ai-overviews', 'does-seo-still-matter',
+                      'check-if-ai-mentions-my-business', 'do-reviews-affect-ai-recommendations', 'fix-wrong-information-in-ai']
+
+
+def questions_section():
+    """Six popular questions from /kb/questions/ (built by tools/gen_questions.py), if they exist."""
+    qs = []
+    for slug in FEATURED_QUESTIONS:
+        try:
+            qs.append(json.load(open(f'content/questions/{slug}.json')))
+        except OSError:
+            pass
+    if not qs:
+        return []
+    grid = '<div class="yr-qgrid">' + ''.join(
+        f'<a class="yr-qcard" href="/kb/questions/{q["slug"]}/"><b>{html.escape(q["question"])}</b><i>Read the answer →</i></a>' for q in qs) + '</div>'
+    return [group(head('Questions', 'AI search questions, answered.', 'The questions business owners ask most, each with a short answer and the steps to act on it.')
+                  + [raw(grid), buttons(('See all the questions', '/kb/questions/'))], 'yr-section yr-section--tight', 1100)]
+
+
 cards = '<div class="yr-kbgrid">' + ''.join(
     f'<a class="yr-kbcard yr-reveal" href="/kb/{s}/" data-kb="{html.escape((t + " " + sm).lower())}"><span class="yr-kbcard__n">{i + 1:02d}</span><span class="yr-kbcard__e">{e}</span><h3>{html.escape(t)}</h3><p>{html.escape(sm)}</p><span class="yr-kbcard__go">Read the guide →</span></a>'
     for i, (s, _, t, sm, e) in enumerate(GUIDES)) + '</div>'
@@ -209,6 +229,7 @@ hub = '\n\n'.join([
            raw('<label class="yr-kbsearch"><span class="yr-sr">Search the guides</span><input type="search" placeholder="Search guides, e.g. schema, reviews, entities…" data-yr-kb-filter></label>')],
           'yr-pagehero yr-casehero', 1200),
     group(head('Guides', 'Start with the fundamentals.', 'Seven short guides, in the order we recommend reading them.') + [raw(cards)], 'yr-section yr-section--tight'),
+    *questions_section(),
     group(head('Glossary', 'The language of AI search.') + [raw(gl_preview), buttons(('See the full glossary', '/kb/ai-search-glossary/'))], 'yr-section yr-bg', 1100),
     group(head('Latest insights', 'From the Yroc blog.') + [posts_query, buttons(('Read all articles', '/blog/', True))], 'yr-section', 1200),
     group(head('Free tools', 'See where you stand today.') + [raw(tools)], 'yr-section yr-section--tight'),

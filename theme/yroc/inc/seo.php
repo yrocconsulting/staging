@@ -81,6 +81,10 @@ function yroc_seo_image() {
 			return array( $src[0], $src[1], $src[2] );
 		}
 	}
+	// Pages can name their own share image: the first <img class="yr-og" src="..."> in the content (1200x630).
+	if ( $post && preg_match( '#<img class="yr-og" src="([^"]+)"#', $post->post_content, $m ) ) {
+		return array( home_url( $m[1] ), 1200, 630 );
+	}
 	return array( get_theme_file_uri( 'assets/img/og-default.jpg' ), 1200, 630 );
 }
 
