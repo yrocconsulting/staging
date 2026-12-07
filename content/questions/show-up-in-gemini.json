@@ -1,0 +1,121 @@
+{
+  "slug": "show-up-in-gemini",
+  "question": "How do I get my business mentioned in Google Gemini answers?",
+  "seo_title": "How to Get Your Business Mentioned in Gemini",
+  "meta_description": "Gemini leans on Google Search and Google Maps. Here is how to make your business findable there, what not to block, and how to test Gemini answers.",
+  "answer": "To get mentioned in Gemini, make your business easy for Google to find and confirm. Gemini grounds answers in the Google Search index and pulls place details from Google Maps, so you need a complete, accurate Google Business Profile, an indexed website that clearly states what you do and where, steady reviews, and consistent mentions across the web. Don't block Google-Extended in robots.txt.",
+  "tldr": [
+    "Google says the Gemini app grounds answers by looking up fresh information from the Google Search index.",
+    "For places, Gemini uses public information from Google Maps, including addresses, websites, ratings and opening hours.",
+    "Disallowing Google-Extended in robots.txt limits grounding in Gemini while leaving Google Search alone, so most businesses should leave it allowed.",
+    "Search Console's Generative AI report does not include Gemini app data, so you have to test prompts directly.",
+    "Nobody can guarantee a Gemini mention, but Google's own data sources are where your effort counts most."
+  ],
+  "intro": [
+    "Gemini is Google's AI assistant, built into Android phones, Chrome, Gmail and the standalone Gemini app. When someone asks it \"who's a good roofer near me\" or \"which CPA in Plano handles small business taxes,\" it answers with names. If yours isn't one of them, that customer may never search further.",
+    "The good news: Gemini is not a black box with its own secret index. It draws heavily on systems Google already runs, Search and Maps, and Google documents how site owners can control that. Work you do for Google helps you in Gemini too."
+  ],
+  "sections": [
+    {
+      "heading": "Where Gemini gets its information about businesses",
+      "paragraphs": [
+        "Google describes two ways crawled web content feeds its AI products. Training teaches the Gemini models general knowledge before release. Grounding looks up relevant, fresh information from the Google Search index when answering a prompt, and Google names the Gemini app as one of the products that uses it. Grounding is how Gemini can mention a business that opened last month and link to its site.",
+        "For local questions, Gemini's help pages say it uses public information from Google Maps to find businesses and give addresses, descriptions, websites, ratings and opening hours. In practice, that means your Google Business Profile is the record Gemini reads when it describes you."
+      ],
+      "bullets": [
+        "Google Search index: your website pages, plus articles, directories and forums that mention you.",
+        "Google Maps: your Google Business Profile, its categories, hours, photos and rating.",
+        "Model training: what the model already learned about your business from the web, which changes slowly."
+      ]
+    },
+    {
+      "heading": "The robots.txt setting that can quietly remove you",
+      "paragraphs": [
+        "Google-Extended is a robots.txt control token. Google says disallowing it limits how your content is used to train and ground certain AI products, including grounding in the Gemini app, without affecting your Google Search rankings or AI Overviews. Some site owners or hosting templates block it to keep content out of AI training, and lose Gemini grounding along with it.",
+        "If you want Gemini to cite your pages, check your robots.txt for a Google-Extended disallow rule. Blocking it is a valid business choice, but make it on purpose."
+      ],
+      "bullets": []
+    },
+    {
+      "heading": "Local and national businesses need different emphasis",
+      "paragraphs": [
+        "A dental office in Sherman or an HVAC company in Dallas lives or dies on Maps data: correct primary category, service areas, hours, a steady flow of genuine reviews, and photos. A national software company or consultancy depends more on web pages and third-party coverage: clear service pages, comparisons, industry articles and directory listings that describe what you do in plain terms.",
+        "Either way, consistency matters. If your website says \"commercial roofing,\" your profile says \"general contractor,\" and a directory still lists your old address, Gemini has to guess. Make every source say the same thing."
+      ],
+      "bullets": []
+    }
+  ],
+  "steps_title": "How to get mentioned in Gemini: 5 steps",
+  "steps": [
+    {
+      "title": "Test what Gemini says today",
+      "text": "Ask Gemini the questions your customers ask, such as \"best emergency plumber in Denton TX\" or \"who does commercial HVAC maintenance in Fort Worth.\" Note who is named, what sources are linked, and whether anything about you is wrong."
+    },
+    {
+      "title": "Complete your Google Business Profile",
+      "text": "Set the most accurate primary category, add secondary categories, hours, service areas, a description in plain language, and current photos. This is the data Gemini reads for place questions."
+    },
+    {
+      "title": "Confirm your site is indexed and open",
+      "text": "Check in Google Search Console that your key pages are indexed, and check robots.txt for any Google-Extended or Googlebot blocks. A page Google can't index can't ground a Gemini answer."
+    },
+    {
+      "title": "Write pages that answer the prompt",
+      "text": "Each core service needs a page that says what you do, for whom, where and roughly what it costs. Gemini can only repeat what it can find stated clearly."
+    },
+    {
+      "title": "Earn mentions beyond your own site",
+      "text": "Ask happy customers for reviews, get listed in the directories your industry uses, and pursue local press or association pages. Re-test the same prompts monthly to see what changes. Yroc tracks Gemini answers for clients weekly because they shift often."
+    }
+  ],
+  "checklist": [
+    "Run 5 customer-style prompts in Gemini and save the answers",
+    "Check robots.txt for a Google-Extended disallow rule",
+    "Confirm primary category and hours on your Google Business Profile",
+    "Verify key service pages are indexed in Search Console",
+    "Fix any wrong address or phone number on directories",
+    "Reply to your last 10 Google reviews",
+    "Add a plain-language business description to your profile and About page"
+  ],
+  "mistakes": [
+    {
+      "title": "Blocking Google-Extended by accident",
+      "text": "A plugin or template that blocks AI crawlers may include Google-Extended. That limits Gemini grounding even though your Google rankings look fine."
+    },
+    {
+      "title": "Ignoring the Business Profile",
+      "text": "Many owners set up their profile once and forget it. Outdated hours or the wrong category flow straight into how Gemini describes you."
+    },
+    {
+      "title": "Testing one prompt once",
+      "text": "Gemini answers vary by wording, location and day. Judge progress on a fixed set of prompts checked over weeks, not a single screenshot."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is Gemini the same as Google AI Overviews?",
+      "a": "No. AI Overviews and AI Mode are features inside Google Search, while Gemini is a separate assistant app. Google says both are grounded in its Search index, so the same groundwork helps both, but answers can differ."
+    },
+    {
+      "q": "Can I see Gemini traffic in Search Console?",
+      "a": "Not directly. Google's Generative AI performance report covers AI Overviews and AI Mode and says it doesn't include data from the Gemini app. Watch your analytics for referrals from gemini.google.com and track prompts by hand or with a tool."
+    },
+    {
+      "q": "Can I pay to appear in Gemini answers?",
+      "a": "There is no published way to pay for placement in Gemini's organic answers. Treat any offer of guaranteed Gemini placement as a red flag."
+    },
+    {
+      "q": "How long does it take for changes to show in Gemini?",
+      "a": "Grounded answers can pick up changes once Google recrawls and reindexes your pages, which varies by site. What the model learned in training changes much more slowly. Expect gradual movement over weeks to months, not days."
+    }
+  ],
+  "related": ["google-business-profile-ai-answers", "what-is-google-ai-mode", "should-i-block-ai-crawlers"],
+  "guides": ["how-ai-understands-entities", "how-ai-decides-what-to-recommend"],
+  "service": ["/ai-search-optimization/"],
+  "sources": [
+    {"label": "Google Search Central: Control how your content is used for generative AI at Google", "url": "https://developers.google.com/search/docs/fundamentals/gen-ai-controls"},
+    {"label": "Gemini Apps Help: Find places and get directions in Gemini Apps", "url": "https://support.google.com/gemini/answer/16622866?hl=en"},
+    {"label": "Google Search Central: Google's common crawlers (Google-Extended)", "url": "https://developers.google.com/search/docs/crawling-indexing/google-common-crawlers"},
+    {"label": "Search Console Help: Generative AI performance report", "url": "https://support.google.com/webmasters/answer/16984139"}
+  ]
+}

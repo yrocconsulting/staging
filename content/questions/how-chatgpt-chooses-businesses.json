@@ -1,0 +1,83 @@
+{
+  "slug": "how-chatgpt-chooses-businesses",
+  "question": "How does ChatGPT decide which businesses to recommend?",
+  "seo_title": "How ChatGPT Decides Which Businesses to Recommend",
+  "meta_description": "ChatGPT recommends businesses from what its model learned and from live web searches it ranks for relevance and reliability. Here is how each part works.",
+  "answer": "ChatGPT decides which businesses to recommend by combining what its model learned in training with a live web search when the question needs current or local information. In search, it rewrites the question into targeted queries, gathers results from its own crawler and search partners, and ranks them on relevance and reliability. Businesses that are crawlable, clearly described and confirmed by several sources are the likeliest picks.",
+  "tldr": [
+    "ChatGPT answers from two sources: knowledge built into the model during training, and live web search results.",
+    "For local, current or 'best' questions it usually searches, rewriting your question into one or more targeted queries.",
+    "OpenAI says it ranks search results on multiple factors meant to surface relevant, reliable information, and placement is not guaranteed.",
+    "The user's approximate location, wording, memory and custom instructions all change which businesses appear.",
+    "For product questions, ChatGPT uses merchant and product data, and OpenAI says those product results are not ads."
+  ],
+  "intro": [
+    "When someone asks ChatGPT 'Who should I hire to rewire an older house in McKinney?', it usually names a handful of businesses and explains why. For a business owner, the obvious question is: why those names and not mine?",
+    "OpenAI does not publish a full ranking formula, and it changes over time. But it has documented the moving parts, and once you see them, the decision is far less mysterious."
+  ],
+  "sections": [
+    {
+      "heading": "Part 1: what the model already knows",
+      "paragraphs": [
+        "Every ChatGPT model is trained on a large body of text, including public web content. OpenAI's GPTBot is the crawler that collects content that may be used for training future models. If your business has been written about consistently and widely for years, the model may already associate you with your field and location.",
+        "Training knowledge has limits: it is fixed at a point in time, it can be wrong about details like hours or addresses, and it favors businesses with lots of existing coverage. That is why, for most local and 'right now' questions, ChatGPT reaches for live search instead."
+      ],
+      "bullets": []
+    },
+    {
+      "heading": "Part 2: how live search picks businesses",
+      "paragraphs": [
+        "OpenAI's help center describes the search process. ChatGPT decides whether a question would benefit from web information, or the user turns search on. It then rewrites the question into one or more targeted queries and sends them to its search partners. OpenAI points users to Microsoft's privacy statement for how those providers handle queries. It also uses its own crawler, OAI-SearchBot, and a site must allow that crawler to be eligible.",
+        "OpenAI says ChatGPT 'ranks search results using multiple factors intended to help users find relevant, reliable information.' In practice, a business is easier to recommend when its pages directly match the question, and when other sites (reviews, directories, local press, associations) confirm the same facts."
+      ],
+      "bullets": [
+        "Relevance: does a page clearly offer the exact service asked about, in the right place?",
+        "Reliability: do several independent sources agree on who you are and what you do?",
+        "Location: ChatGPT can use an approximate location from the user's IP address, and on mobile may show a map.",
+        "Partner data: for restaurant reservations it can show availability from OpenTable, Resy or Yelp."
+      ]
+    },
+    {
+      "heading": "Part 3: the user changes the answer",
+      "paragraphs": [
+        "Two people asking about 'a good plumber' can get different names. Wording matters ('emergency' vs 'cheapest' vs 'licensed for commercial'), location matters, and so does each person's saved memory and custom instructions. For shopping, OpenAI says it considers the query and context such as memory, plus product metadata from merchants and third parties, and ranks merchants on factors like availability, price and quality. It states product results are not ads.",
+        "This is why a single test tells you little. To see your real position, test many phrasings over time, which is exactly what <a href=\"/kb/questions/check-if-ai-mentions-my-business/\">checking whether AI tools mention your business</a> covers."
+      ],
+      "bullets": []
+    }
+  ],
+  "steps_title": "How to become a business ChatGPT chooses: 5 steps",
+  "steps": [
+    {"title": "Unblock OAI-SearchBot", "text": "Check robots.txt and any firewall or CDN rules so OpenAI's search crawler can reach your site. You can still block GPTBot if you do not want your content used for training; the two are separate."},
+    {"title": "State the match plainly", "text": "On each service page, say the service, the customer type and the area in the first two sentences. ChatGPT's rewritten queries are specific, so specific pages match them."},
+    {"title": "Create independent confirmation", "text": "Keep your details accurate on Google Business Profile, Bing Places, Yelp, the BBB and your industry's directories. Earn mentions from local media, associations and partners."},
+    {"title": "Make reviews describe the job", "text": "Reviews that name the service and location give search results concrete, matching detail. Ask for them steadily, on more than one platform, and reply to them."},
+    {"title": "Test, record and repeat", "text": "Run 10 to 20 buyer-style prompts in ChatGPT with search on, every month, and log who is named and which sources are cited. Yroc tracks prompts like these weekly for clients because answers shift often."}
+  ],
+  "checklist": [
+    "OAI-SearchBot allowed in robots.txt and not blocked by your CDN",
+    "Decision made on GPTBot (allow or block training)",
+    "Top service pages open with service, customer type and area",
+    "Business details identical on your main listings",
+    "Three buyer-style prompts tested with search on",
+    "Sources ChatGPT cited for competitors written down"
+  ],
+  "mistakes": [
+    {"title": "Assuming it is random", "text": "Answers vary, but not randomly. Look at which sources ChatGPT cites for the businesses it names; that shows you where it is getting its information."},
+    {"title": "Blocking every OpenAI bot", "text": "Blocking OAI-SearchBot removes you from ChatGPT search answers, apart from possible navigational links. Block GPTBot instead if training is your concern."},
+    {"title": "Relying only on your own website", "text": "Your site tells ChatGPT what you claim. Reviews, listings and third-party mentions tell it whether others agree, and that is what makes a recommendation feel safe."}
+  ],
+  "faq": [
+    {"q": "Does ChatGPT favor big brands?", "a": "Well-known brands have more coverage, which helps in both training knowledge and search. For local questions, though, ChatGPT looks for businesses near the user that match the request, so a clearly documented local firm can compete."},
+    {"q": "Can businesses pay ChatGPT for recommendations?", "a": "OpenAI says placement in search is not guaranteed, and that shopping product results are not ads and are kept separate from ads. There is no documented way to buy a place in the organic answer."},
+    {"q": "Why does ChatGPT sometimes mention a business that closed or moved?", "a": "It may be relying on training knowledge or on outdated listings. Updating your website, profiles and directories gives live search accurate facts to find. See <a href=\"/kb/questions/fix-wrong-information-in-ai/\">how to fix wrong information AI says about your business</a>."}
+  ],
+  "related": ["get-recommended-by-chatgpt", "competitor-shows-up-in-ai", "do-reviews-affect-ai-recommendations"],
+  "guides": ["how-ai-decides-what-to-recommend"],
+  "service": ["/ai-visibility-audit/"],
+  "sources": [
+    {"label": "OpenAI Help Center: ChatGPT search", "url": "https://help.openai.com/en/articles/9237897-chatgpt-search"},
+    {"label": "OpenAI: Overview of OpenAI Crawlers", "url": "https://developers.openai.com/api/docs/bots"},
+    {"label": "OpenAI Help Center: Shopping with ChatGPT Search", "url": "https://help.openai.com/en/articles/11128490"}
+  ]
+}

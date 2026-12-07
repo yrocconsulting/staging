@@ -1,0 +1,85 @@
+{
+  "slug": "show-up-in-google-ai-overviews",
+  "question": "How do I get my business to show up in Google AI Overviews?",
+  "seo_title": "How to Show Up in Google AI Overviews",
+  "meta_description": "Google AI Overviews link to indexed pages that can show a snippet and best answer the question. Here is what Google requires and what to do this week.",
+  "answer": "To show up in Google AI Overviews, your pages must be indexed by Google, eligible to show a snippet, and included in Google's generative AI features (the default Search Console setting). Then they must be among the most helpful answers to the question and its related sub-questions. Google says no special schema, AI text file or rewrite is required: solid SEO and genuinely useful content are what count.",
+  "tldr": [
+    "AI Overviews pull from Google's normal Search index using its core ranking systems, so a page that is not indexed cannot appear.",
+    "A page must be eligible to show a snippet in Google Search, and your site must not be excluded with the Search generative AI control in Search Console.",
+    "Google says you do not need special schema, an llms.txt file or AI-specific rewrites to appear.",
+    "Because Google runs several related searches behind each AI Overview, pages that answer the follow-up questions clearly have more chances to be linked.",
+    "Search Console now reports how often your pages appear in AI features, so you can measure progress directly."
+  ],
+  "intro": [
+    "AI Overviews are the AI-written summaries that appear above many Google results. Google describes them as an 'AI-generated snapshot with key information and links to dig deeper.' For a question like 'how much does a metal roof cost in Texas,' many searchers read the overview and click one of its linked sources instead of scrolling.",
+    "Being one of those linked sources is now a real source of visibility. Google has published fairly specific guidance on what it takes, and it is more about fundamentals than tricks."
+  ],
+  "sections": [
+    {
+      "heading": "What Google actually requires",
+      "paragraphs": [
+        "Google's documentation for site owners is direct: to be eligible for generative AI features on Search, 'a page must be indexed and eligible to be shown in Google Search with a snippet.' Your site must also be included in Search generative AI features in Search Console. Inclusion is the default, so unless someone on your team changed it, you are already in.",
+        "Meeting those rules makes you eligible, not guaranteed. Google states that indexing and serving are never guaranteed, even when a page meets every requirement."
+      ],
+      "bullets": [
+        "Indexed: the page appears when you search site:yourdomain.com/page-url or shows as indexed in Search Console.",
+        "Snippet eligible: no nosnippet tag or overly tight max-snippet setting on the page.",
+        "Included: Search Console, Settings, Search generative AI control is set to include (or inherits it)."
+      ]
+    },
+    {
+      "heading": "What does not help, according to Google",
+      "paragraphs": [
+        "A lot of advice online promises shortcuts. Google's own page on AI features says you do not need new machine-readable files, AI text files, special markup or Markdown to appear, and that Google Search ignores llms.txt files. It also says structured data is not required and there is no special schema.org markup for AI features, though schema is still worth using for rich results. Breaking content into tiny chunks or rewriting it 'for AI' is not needed either.",
+        "What Google does ask for is the same thing it asks for in regular Search: content that is helpful, reliable and people-first, with expert, original value beyond common knowledge, on a site that is technically sound."
+      ],
+      "bullets": []
+    },
+    {
+      "heading": "How AI Overviews pick which pages to link",
+      "paragraphs": [
+        "Google uses a technique it calls query fan-out: the model issues several related searches at the same time to gather more information, then writes a response and links to pages that support it. A search for 'should I repair or replace my AC' might fan out into cost, age of the unit, efficiency ratings and local rebates.",
+        "That has a practical consequence. A page that answers only the headline question has one chance to be used. A page (or a small group of linked pages) that also covers the obvious follow-ups, with specific numbers you can stand behind, local details and clear headings, has several. For a broader comparison of what carries over from classic SEO, see <a href=\"/kb/questions/does-seo-still-matter/\">does SEO still matter now that people use AI search</a>."
+      ],
+      "bullets": []
+    }
+  ],
+  "steps_title": "How to show up in Google AI Overviews: 6 steps",
+  "steps": [
+    {"title": "Confirm your key pages are indexed", "text": "In Search Console, use URL Inspection on your homepage and top service pages. Fix anything marked as not indexed, such as noindex tags, blocked resources or duplicate pages."},
+    {"title": "Check snippet and AI settings", "text": "Make sure important pages have no nosnippet tag. In Search Console, open Settings and confirm the Search generative AI control is set to include your site."},
+    {"title": "List the questions behind your service", "text": "Write down 10 to 20 questions customers ask before buying: cost factors, timelines, how to choose, what can go wrong. Type each into Google and note which ones trigger an AI Overview."},
+    {"title": "Answer them better than the current sources", "text": "Open the pages Google links in those overviews. Write an answer that is more specific: real price ranges you charge, local regulations, photos of your own work, what you have learned on actual jobs."},
+    {"title": "Cover the follow-up questions", "text": "Add short sections or linked pages for the natural next questions. Use clear headings so each answer stands on its own."},
+    {"title": "Measure in Search Console", "text": "Use the generative AI performance view in Search Console to see which pages appear in AI features, and how impressions change over weeks and months. Compare periods after each round of updates."}
+  ],
+  "checklist": [
+    "Top 5 service pages confirmed indexed in Search Console",
+    "No nosnippet tags on pages you want cited",
+    "Search generative AI control set to include",
+    "10 customer questions searched and AI Overviews noted",
+    "One existing page improved with specific, first-hand detail",
+    "Generative AI performance report bookmarked and baseline recorded"
+  ],
+  "mistakes": [
+    {"title": "Buying an 'AI file' fix", "text": "Google says it ignores llms.txt and needs no special AI files or markup for AI Overviews. Spend that budget on better pages."},
+    {"title": "Writing generic content", "text": "If your page says what every other page says, Google has no reason to cite yours. First-hand detail and local specifics set you apart."},
+    {"title": "Excluding the site by accident", "text": "Turning off generative AI features in Search Console, or adding nosnippet sitewide, removes you from AI Overviews. Check settings after any site rebuild."}
+  ],
+  "faq": [
+    {"q": "Do I need schema markup to appear in AI Overviews?", "a": "No. Google says structured data is not required and there is no special markup for AI features. Schema still helps with rich results and makes your business details unambiguous, so it is worth having, just not as a shortcut."},
+    {"q": "Can I stop Google from using my site in AI Overviews?", "a": "Yes. The Search generative AI control in Search Console lets you exclude a site from AI Overviews, AI Mode and generative features in Discover, and Google says this is not used as a ranking signal for the rest of Search. You also lose any traffic those features would send."},
+    {"q": "Does blocking Google-Extended remove me from AI Overviews?", "a": "Google-Extended is a robots.txt token for Gemini model training and grounding in Google AI products outside Search. Google says it does not affect inclusion or ranking in Google Search, so it is not the way to manage AI Overviews."},
+    {"q": "How long does it take to appear?", "a": "There is no fixed timeline. A page has to be crawled, indexed and judged among the most helpful answers, and that depends on competition for the question. Track impressions in Search Console rather than waiting for a date."}
+  ],
+  "related": ["what-is-google-ai-mode", "does-schema-help-ai-search", "write-content-ai-will-quote"],
+  "guides": ["ai-search-vs-traditional-seo"],
+  "service": ["/ai-content-optimization/"],
+  "sources": [
+    {"label": "Google Search Central: AI features and your website", "url": "https://developers.google.com/search/docs/appearance/ai-features"},
+    {"label": "Search Console Help: Search generative AI control", "url": "https://support.google.com/webmasters/answer/16908024"},
+    {"label": "Google Crawling Infrastructure: Overview of the Google-Extended token", "url": "https://developers.google.com/crawling/docs/google-extended"},
+    {"label": "Google Search Help: AI Overviews", "url": "https://support.google.com/websearch/answer/14901683"}
+  ]
+}

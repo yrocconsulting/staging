@@ -1,0 +1,134 @@
+{
+  "slug": "does-seo-still-matter",
+  "question": "Does SEO still matter now that people use AI search?",
+  "seo_title": "Does SEO Still Matter Now That People Use AI Search?",
+  "meta_description": "Yes. Google's AI Overviews and AI Mode are built on its Search index, and ChatGPT search relies on crawling and search partners. SEO is the foundation.",
+  "answer": "Yes, SEO still matters: it is the foundation of AI search visibility. Google's AI Overviews and AI Mode pull from Google's Search index using its core ranking systems, and ChatGPT search relies on its own crawler and search partners. If search engines cannot crawl, index and trust your pages, AI tools rarely cite you. What changed is what you measure and how specific your content must be.",
+  "tldr": [
+    "Google says its AI features use the same Search index and core ranking systems as regular results, so foundational SEO still applies.",
+    "Google explicitly advises prioritizing SEO fundamentals over so-called AEO or GEO hacks.",
+    "ChatGPT search also depends on web crawling (OAI-SearchBot) and third-party search providers, so indexable, well-structured pages help there too.",
+    "What changed: fewer clicks on some informational searches, longer questions, and more weight on specific, first-hand content.",
+    "Measure both rankings and AI visibility, including Search Console's generative AI reporting and regular prompt tests."
+  ],
+  "intro": [
+    "Many business owners are hearing that 'SEO is dead' and that they need an entirely new kind of optimization for AI. It is an understandable worry: when ChatGPT or an AI Overview answers the question directly, fewer people scroll down to the classic results.",
+    "But the AI tools have to get their information from somewhere, and for the most part that somewhere is the same crawled, indexed web that SEO has always been about. The work has shifted, not disappeared."
+  ],
+  "sections": [
+    {
+      "heading": "Why AI search still runs on SEO",
+      "paragraphs": [
+        "Google is unusually clear on this. Its guidance on AI features says they rely on retrieval-augmented generation that uses Google's core Search ranking systems to pull relevant pages from the Search index. To be eligible, a page must be indexed and able to show a snippet in regular Search. Google's own summary advice is to keep prioritizing foundational SEO rather than 'AEO/GEO hacks.'",
+        "ChatGPT works differently but lands in a similar place. When it searches the web, OpenAI says it sends rewritten queries to search partners, and a site must allow OAI-SearchBot to be eligible for inclusion. Crawlable pages, clean site structure and clear content help in both systems."
+      ],
+      "bullets": []
+    },
+    {
+      "heading": "What has actually changed",
+      "paragraphs": [
+        "The basics carry over, but the emphasis moves. Here is a practical comparison for a typical service business."
+      ],
+      "bullets": [
+        "Still essential: crawlable, indexable pages; fast, mobile-friendly site; clear titles and headings; a complete Google Business Profile; reviews and real links.",
+        "More important now: specific, first-hand answers to the full questions buyers ask, not just short keywords.",
+        "More important now: consistent business facts across your site, profiles and directories, so AI tools can confirm who you are.",
+        "More important now: mentions on other credible sites, because AI answers often reflect what several sources agree on.",
+        "Less useful: thin pages built around a single keyword variation, and generic content that says what every competitor says.",
+        "New to measure: how often you are named or linked in AI answers, not only where you rank."
+      ]
+    },
+    {
+      "heading": "What you do not need to do",
+      "paragraphs": [
+        "Some vendors sell AI-specific fixes. Google's documentation says you do not need special AI text files, machine-readable files or Markdown versions of your pages to appear in its AI features, that Google Search ignores llms.txt, that no special schema is required, and that you do not need to chunk or rewrite your content for AI. Schema is still useful for rich results and for describing your business clearly; it is just not a secret switch. More on this in <a href=\"/kb/questions/seo-vs-aeo-vs-geo/\">the difference between SEO, AEO and GEO</a>."
+      ],
+      "bullets": []
+    }
+  ],
+  "steps_title": "How to update your SEO for AI search: 5 steps",
+  "steps": [
+    {
+      "title": "Fix the technical basics first",
+      "text": "In Google Search Console and Bing Webmaster Tools, resolve indexing errors on your important pages. Check robots.txt does not block Googlebot, Bingbot or OAI-SearchBot."
+    },
+    {
+      "title": "Rewrite pages around real questions",
+      "text": "Take your top service pages and add the questions buyers ask on sales calls, answered in two or three plain sentences each. Lead with the answer, then the detail."
+    },
+    {
+      "title": "Add first-hand proof",
+      "text": "Include what only you can say: your process, typical project timelines you have actually delivered, photos of your work, licenses and the local conditions you deal with. This is the non-commodity content Google asks for."
+    },
+    {
+      "title": "Align your business facts everywhere",
+      "text": "Match name, address, phone, hours and services on your website, Google Business Profile, Bing Places and key directories. Correct anything outdated."
+    },
+    {
+      "title": "Track AI visibility alongside rankings",
+      "text": "Keep watching rankings and clicks, and add Search Console's generative AI performance reporting plus a monthly test of your top buyer questions in ChatGPT, Gemini, AI Overviews and AI Mode. This is the mix Yroc reports on for clients, because neither number tells the full story alone."
+    }
+  ],
+  "checklist": [
+    "No indexing errors on your top 10 pages in Search Console",
+    "Site verified in Bing Webmaster Tools",
+    "robots.txt allows Googlebot, Bingbot and OAI-SearchBot",
+    "One service page rewritten with question-and-answer sections",
+    "Business details match across your site and main listings",
+    "Baseline recorded: rankings, Search Console AI impressions and 5 AI prompt tests"
+  ],
+  "mistakes": [
+    {
+      "title": "Cancelling SEO to fund AI tricks",
+      "text": "AI features at Google are built on the Search index. Dropping the basics to chase AI-only tactics removes the foundation those features depend on."
+    },
+    {
+      "title": "Judging success by clicks alone",
+      "text": "If an AI answer names you and the buyer calls directly, that may never show up as a website click. Track calls, form leads and AI mentions, not only sessions."
+    },
+    {
+      "title": "Publishing more generic content",
+      "text": "Mass-produced articles that repeat common knowledge give neither Google nor ChatGPT a reason to cite you. Fewer, more specific pages beat many thin ones."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is AI search optimization just SEO with a new name?",
+      "a": "Mostly it builds on SEO, with extra focus on clear business facts, consistent information across the web, third-party mentions and measuring AI answers directly. The foundation is the same; the checks and the reporting are broader."
+    },
+    {
+      "q": "Will AI search replace Google search?",
+      "a": "Nobody can say for certain. What is clear today is that Google has built AI Overviews and AI Mode into Search itself, and those features still depend on Search's index. Planning for both is safer than betting on one."
+    },
+    {
+      "q": "Should I stop writing blog posts?",
+      "a": "Stop writing generic ones. Posts that answer specific customer questions with first-hand experience, local detail and clear answers still give search engines and AI tools something worth citing."
+    }
+  ],
+  "related": [
+    "seo-vs-aeo-vs-geo",
+    "show-up-in-google-ai-overviews",
+    "can-ai-search-bring-leads"
+  ],
+  "guides": [
+    "ai-search-vs-traditional-seo",
+    "what-is-ai-search-optimization"
+  ],
+  "service": [
+    "/ai-search-optimization/"
+  ],
+  "sources": [
+    {
+      "label": "Google Search Central: AI features and your website",
+      "url": "https://developers.google.com/search/docs/appearance/ai-features"
+    },
+    {
+      "label": "Google Search Central: Creating helpful, reliable, people-first content",
+      "url": "https://developers.google.com/search/docs/fundamentals/creating-helpful-content"
+    },
+    {
+      "label": "OpenAI Help Center: ChatGPT search",
+      "url": "https://help.openai.com/en/articles/9237897-chatgpt-search"
+    }
+  ]
+}

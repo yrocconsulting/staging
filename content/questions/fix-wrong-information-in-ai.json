@@ -1,0 +1,146 @@
+{
+  "slug": "fix-wrong-information-in-ai",
+  "question": "How do I fix wrong information AI says about my business?",
+  "seo_title": "How to Fix Wrong Information AI Says About You",
+  "meta_description": "AI tools repeat what they find online. Find the source of the wrong fact, correct it there, publish the right facts clearly and report the answer. Here's how.",
+  "answer": "Fix the source, not the chatbot. AI tools repeat what they find on your website, Google Business Profile, directories, reviews and news articles, so find where the wrong fact comes from and correct it there. Then publish the correct facts plainly on your own site, report the bad answer with each tool's feedback button, and re-test every few weeks until the answer changes.",
+  "tldr": [
+    "Wrong AI answers usually trace back to an outdated or conflicting source somewhere online.",
+    "Correcting that source (your site, Google Business Profile, Bing Places, directories) is the fix that lasts.",
+    "A clear facts page on your own website gives AI tools one reliable place to confirm the details.",
+    "Feedback buttons in ChatGPT and Google AI Overviews are worth using, but they don't guarantee a change.",
+    "No one can force an AI tool to change an answer, so plan to re-test over weeks, not days."
+  ],
+  "intro": [
+    "A customer tells you ChatGPT said you closed last year. Or Google's AI Overview lists a service you stopped offering, the wrong owner, or a phone number from three moves ago. Wrong AI answers cost you calls you never know about.",
+    "The good news is that most errors aren't random. AI tools build answers from sources they can find, and the wrong fact is usually sitting on one of them. Find it and you can usually fix it."
+  ],
+  "sections": [
+    {
+      "heading": "Why AI gets your business wrong",
+      "paragraphs": [
+        "AI assistants combine what they learned in training with what they find when they search. Google says AI Overviews and AI Mode retrieve pages through its Search ranking systems, and OpenAI says ChatGPT search uses the web and third-party search providers. If those sources are old, thin or conflicting, the answer will be too."
+      ],
+      "bullets": [
+        "Old listings: a directory or data aggregator still has your previous address or phone.",
+        "Conflicting pages: your own site lists different hours on different pages.",
+        "Name confusion: another business with a similar name, often in another city.",
+        "Stale news: an old article about a closure, sale or lawsuit that ranks well.",
+        "Missing facts: nothing clearly states what you do, so the AI guesses.",
+        "User edits: Google may update your Business Profile from user reports and other sources."
+      ]
+    },
+    {
+      "heading": "How to trace the source",
+      "paragraphs": [
+        "Ask the AI tool where it got the information. Tools with web search, like ChatGPT search, Google AI Mode and Perplexity, usually show links. Follow every one. If no link appears, search Google and Bing for the exact wrong detail in quotes, like the old phone number, and see which pages still carry it.",
+        "Picture a Fort Worth landscaping company whose AI answers say it only serves Dallas. A typical cause is an About page written years ago, before the business expanded, plus a few directory listings that copied it. Updating those pages fixes the material the answers are built from."
+      ]
+    },
+    {
+      "heading": "When the wrong information is about you, not your listings",
+      "paragraphs": [
+        "If an AI tool repeats a false claim about your reputation, like a lawsuit that never happened, report it through the tool and document it with screenshots and dates. For harmful false statements, talk to an attorney. Truthful content you dislike, such as a fair negative review, generally can't be removed, but you can respond to it and publish accurate context. Our <a href=\"/reputation-management/\">reputation management</a> page covers that work."
+      ]
+    }
+  ],
+  "steps_title": "How to fix wrong information in AI answers: 6 steps",
+  "steps": [
+    {
+      "title": "Record the wrong answer",
+      "text": "Screenshot the answer with the date, the exact question and the tool. Run the same question in ChatGPT, Gemini and Google so you know how widespread the error is."
+    },
+    {
+      "title": "Find where it comes from",
+      "text": "Click the source links in the answer and search for the wrong detail in quotes. List every page that carries it, including your own."
+    },
+    {
+      "title": "Correct your own properties first",
+      "text": "Fix your website, Google Business Profile, Bing Places and social profiles. In your Business Profile, review any Google updates and discard ones that are wrong."
+    },
+    {
+      "title": "Request fixes on outside sites",
+      "text": "Update directory listings you control and contact sites you don't. For a news article, ask the publisher for a correction if it contains a factual error."
+    },
+    {
+      "title": "Publish one clear facts page",
+      "text": "Create or update an About page that states your legal name, founding year, owner, address, service area, services and contact details in plain sentences. Add Organization or LocalBusiness schema that matches it word for word."
+    },
+    {
+      "title": "Report the answer, then re-test",
+      "text": "Use the thumbs down in ChatGPT or the feedback option in Google AI Overviews to flag the error. Re-run your saved questions every two to four weeks and keep notes."
+    }
+  ],
+  "checklist": [
+    "Save screenshots of every wrong AI answer with the date and question.",
+    "Search Google and Bing for the wrong detail in quotes.",
+    "Fix hours, address and phone on your website and Google Business Profile.",
+    "Review pending Google updates on your Business Profile.",
+    "Update your Bing Places listing.",
+    "Correct the top five directory listings that show the old information.",
+    "Add or update your About page with the correct facts.",
+    "Set a reminder to re-test the same questions in three weeks."
+  ],
+  "mistakes": [
+    {
+      "title": "Arguing with the chatbot",
+      "text": "Telling ChatGPT it's wrong in a chat may change that conversation, but it doesn't fix what other users see. The source pages are what matter."
+    },
+    {
+      "title": "Fixing only Google",
+      "text": "Assistants outside Google draw on other sources too. If your Bing listing or a big directory still has old data, the error can keep coming back."
+    },
+    {
+      "title": "Creating more conflicting pages",
+      "text": "Publishing a new page with the right facts while the old one still exists adds a second answer instead of replacing the first. Update or redirect the old page."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Can I contact OpenAI or Google to correct an answer directly?",
+      "a": "You can report it. ChatGPT has a thumbs-down option under each response and a reporting path for content that may break its terms or the law, and Google AI Overviews have thumbs up, thumbs down and Report a problem options. Neither company promises a specific change, so fixing the sources is still the main work."
+    },
+    {
+      "q": "How long does it take for a fix to show up in AI answers?",
+      "a": "It varies by tool and by how often the corrected pages are recrawled. Answers built from live search can update once the new pages are indexed; facts the model learned in training can linger longer. Re-test every few weeks."
+    },
+    {
+      "q": "What if AI confuses my business with another one?",
+      "a": "Make your details unmistakable: full business name, city, owner and services stated clearly on your site, with matching schema and consistent listings. A distinct, well-described entity is much harder to mix up. See <a href=\"/kb/questions/how-chatgpt-chooses-businesses/\">how ChatGPT chooses businesses</a>."
+    },
+    {
+      "q": "Can I get a negative but true statement removed from AI answers?",
+      "a": "Generally no, and anyone promising that is overselling. You can respond publicly, add accurate context and build more positive, current coverage so the full picture is better represented."
+    }
+  ],
+  "related": [
+    "check-if-ai-mentions-my-business",
+    "google-business-profile-ai-answers",
+    "how-chatgpt-chooses-businesses"
+  ],
+  "guides": [
+    "how-ai-understands-entities",
+    "reviews-and-reputation"
+  ],
+  "service": [
+    "/entity-optimization/"
+  ],
+  "sources": [
+    {
+      "label": "OpenAI Help Center: How to report content",
+      "url": "https://help.openai.com/en/articles/10245791"
+    },
+    {
+      "label": "Google Search Help: AI Overviews in Google Search",
+      "url": "https://support.google.com/websearch/answer/14901683"
+    },
+    {
+      "label": "Google Business Profile Help: Manage Google updates",
+      "url": "https://support.google.com/business/answer/3480441"
+    },
+    {
+      "label": "Google Business Profile Help: How Google sources info in Business Profiles",
+      "url": "https://support.google.com/business/answer/2721884"
+    }
+  ]
+}

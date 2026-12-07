@@ -1,0 +1,138 @@
+{
+  "slug": "check-if-ai-mentions-my-business",
+  "question": "How can I check whether AI tools mention my business?",
+  "seo_title": "How to Check if AI Tools Mention Your Business",
+  "meta_description": "Test ChatGPT, Gemini, AI Overviews and AI Mode with the prompts your customers use, log the results, and use Search Console and Bing data to track change.",
+  "answer": "Ask the AI tools the same questions your customers ask, in a private or logged-out window, and record whether your business is named, how it is described and which sources are cited. Repeat the same prompts on a schedule, because answers vary between runs. Then add Google Search Console and Bing Webmaster Tools data to see where your site is linked.",
+  "tldr": [
+    "The only direct way to see AI answers is to ask the tools the questions your customers ask and write down what comes back.",
+    "Answers change from run to run, so one check proves little; the same prompts repeated over weeks show the real pattern.",
+    "Search for buying questions such as \"best roofer in Tulsa\" rather than your business name, because that is where you win or lose customers.",
+    "Google Search Console shows how people find your site through AI Overviews and AI Mode, and Bing Webmaster Tools reports citations in Copilot and Bing AI summaries.",
+    "Note the cited sources in each answer: they tell you which sites the AI trusts for your topic."
+  ],
+  "intro": [
+    "More customers now ask ChatGPT, Gemini or Google's AI Mode for a recommendation instead of scrolling a list of links. If the answer names three businesses and yours is not one of them, you never find out you lost the job. There is no notification and no dashboard inside ChatGPT that tells you.",
+    "The good news is that checking is not complicated. It takes a clear list of prompts, a consistent method and a simple log. This page shows you how to set that up in an afternoon."
+  ],
+  "sections": [
+    {
+      "heading": "Which questions should you test?",
+      "paragraphs": [
+        "Testing your own business name only tells you whether the AI knows you exist. The questions that matter are the ones a customer asks before they know who you are. A plumber in Dallas should test \"Who is the best emergency plumber in Dallas?\" and \"Which Dallas plumbers are open on Sundays?\", not \"Tell me about Smith Plumbing.\"",
+        "Write 10 to 20 prompts across three types, and phrase them the way a real person types or speaks. Keep the wording identical every time you test so results are comparable."
+      ],
+      "bullets": [
+        "Discovery prompts: \"best [service] in [city]\", \"who should I hire for [problem]\".",
+        "Comparison prompts: \"[your business] vs [competitor]\", \"is [your business] a good choice for [job]?\"",
+        "Brand prompts: \"what does [your business] do?\", \"is [your business] legit?\" These check accuracy, not visibility.",
+        "Problem prompts: \"my AC is blowing warm air, who can fix it today in Plano?\""
+      ]
+    },
+    {
+      "heading": "How to run a fair test on each platform",
+      "paragraphs": [
+        "Personal history and location shape answers. Use a private or logged-out window where you can, and if you test while signed in, turn off memory or note that it is on. For local questions, include the city in the prompt so you are not relying on where your laptop happens to be.",
+        "Test ChatGPT with web search active (it shows linked sources when it searches). Test Google AI Overviews by searching normally in Google, and test AI Mode from its tab in Google Search. Test Gemini in the Gemini app. Perplexity and Microsoft Copilot are worth a look too if your customers use them. Run each prompt at least twice per check: the same question can produce a different list a minute later."
+      ],
+      "bullets": []
+    },
+    {
+      "heading": "What to record, and what the free tools can tell you",
+      "paragraphs": [
+        "For each prompt and platform, log the date, whether you were mentioned, your position in any list, how you were described, which competitors appeared and which sources were cited. The description matters as much as the mention: an AI that calls you \"a small residential company\" when you also do commercial work is costing you leads.",
+        "Two free tools add data you cannot get by hand. Google says Search Console shows how people find your content through AI experiences like AI Overviews and AI Mode, including query groups and an impression share figure for how often AI responses for a topic included a link to your site. Bing Webmaster Tools has an AI Performance report that counts how often your pages are cited in Microsoft Copilot, Bing's AI summaries and select partner integrations. Neither covers ChatGPT or Gemini app answers, so manual testing still matters."
+      ],
+      "bullets": []
+    }
+  ],
+  "steps_title": "How to check whether AI mentions your business: 5 steps",
+  "steps": [
+    {
+      "title": "List the questions customers ask",
+      "text": "Pull them from sales calls, emails and your Search Console queries. Aim for 10 to 20 prompts that include your service and city, and keep the exact wording in a spreadsheet."
+    },
+    {
+      "title": "Test in clean sessions",
+      "text": "Use a private or logged-out window, or note when you are signed in with memory on. Run each prompt in ChatGPT, Gemini, Google AI Overviews and AI Mode, twice per platform."
+    },
+    {
+      "title": "Log mentions, wording and sources",
+      "text": "Record whether you appear, your position, how you are described, which competitors are named and which websites are cited. Screenshots help when you compare months later."
+    },
+    {
+      "title": "Connect Search Console and Bing",
+      "text": "Verify your site in Google Search Console and Bing Webmaster Tools. Check AI Overviews and AI Mode data in Search Console and the AI Performance report in Bing."
+    },
+    {
+      "title": "Repeat on a fixed schedule",
+      "text": "Rerun the same prompts weekly or monthly. Look for trends across runs, not a single result, and note any changes you made to your site or profiles in between."
+    }
+  ],
+  "checklist": [
+    "Write 10 prompts a new customer would ask, with your city in each.",
+    "Run them in ChatGPT, Gemini, AI Overviews and AI Mode in a private window.",
+    "Record mentions, descriptions, competitors and cited sources in one sheet.",
+    "Ask each tool \"What do you know about [your business]?\" and flag any wrong facts.",
+    "Verify your site in Google Search Console and Bing Webmaster Tools.",
+    "Set a monthly reminder to rerun the exact same prompts."
+  ],
+  "mistakes": [
+    {
+      "title": "Only searching your own name",
+      "text": "Being known by name is not the same as being recommended. The prompts that bring customers rarely include your business name."
+    },
+    {
+      "title": "Trusting one screenshot",
+      "text": "AI answers vary between runs, users and days. A single result, good or bad, is not a trend."
+    },
+    {
+      "title": "Ignoring the cited sources",
+      "text": "The sources an AI cites show where it gets its picture of your market. If a directory or review site keeps appearing, your listing there needs attention."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is there a tool that tracks AI mentions automatically?",
+      "a": "Yes, several rank tracking platforms now run prompts in ChatGPT, Gemini and Google's AI features on a schedule and report visibility over time. They save hours of manual testing and give you consistent history. Manual spot checks are still useful to read the actual wording of answers, and Yroc's free AI Visibility Audit runs this check for you across ChatGPT, Gemini, AI Overviews and AI Mode."
+    },
+    {
+      "q": "Why does ChatGPT give a different answer each time I ask?",
+      "a": "AI answers are generated fresh each time, and when ChatGPT searches the web it can rewrite your question into different search queries. Small changes in wording, location or account history also shift results. That is why repeated testing with fixed prompts is more reliable than one check."
+    },
+    {
+      "q": "Can I see AI Overviews traffic in Google Search Console?",
+      "a": "Google says Search Console shows how people find your content through AI experiences like AI Overviews and AI Mode, including query groups in the Insights report and an impression share figure. Use it alongside your own prompt testing, since it only reflects Google's AI features."
+    },
+    {
+      "q": "What should I do if an AI tool says something wrong about my business?",
+      "a": "Note the exact claim and any source it cites, then correct the information at that source and on your own site and Google Business Profile. AI tools pick up corrections when they next read those sources, which can take time."
+    }
+  ],
+  "related": [
+    "competitor-shows-up-in-ai",
+    "fix-wrong-information-in-ai",
+    "how-long-ai-search-results"
+  ],
+  "guides": [
+    "how-ai-decides-what-to-recommend",
+    "what-is-ai-search-optimization"
+  ],
+  "service": [
+    "/ai-visibility-audit/"
+  ],
+  "sources": [
+    {
+      "label": "Google Search Central: AI features and your website",
+      "url": "https://developers.google.com/search/docs/appearance/ai-features"
+    },
+    {
+      "label": "OpenAI Help Center: ChatGPT search",
+      "url": "https://help.openai.com/en/articles/9237897-chatgpt-search"
+    },
+    {
+      "label": "Bing Webmaster Blog: Introducing AI Performance in Bing Webmaster Tools Public Preview",
+      "url": "https://blogs.bing.com/webmaster/February-2026/Introducing-AI-Performance-in-Bing-Webmaster-Tools-Public-Preview"
+    }
+  ]
+}

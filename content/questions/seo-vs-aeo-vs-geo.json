@@ -1,0 +1,119 @@
+{
+  "slug": "seo-vs-aeo-vs-geo",
+  "question": "What is the difference between SEO, AEO and GEO?",
+  "seo_title": "SEO vs AEO vs GEO: What's the Difference?",
+  "meta_description": "SEO, AEO and GEO explained in plain English: what each term targets, how they overlap, what Google says about them, and which one you need.",
+  "answer": "SEO (search engine optimization) helps your pages rank in search results. AEO (answer engine optimization) helps your content become the direct answer to a question. GEO (generative engine optimization) helps your business get cited or recommended in AI-generated answers from tools like ChatGPT and Gemini. They overlap heavily: Google says optimizing for its AI features is still SEO.",
+  "tldr": [
+    "SEO aims for rankings and clicks, AEO aims for being the answer, and GEO aims for being cited or named inside AI-written responses.",
+    "Google's official position is that AEO and GEO, for Google Search, are still SEO because its AI features run on its core ranking systems.",
+    "The term GEO was popularized by a 2023 academic paper, presented at the KDD 2024 conference, that studied how content gets visibility in generative engine answers.",
+    "What genuinely differs is measurement: AI visibility is tracked by prompts and mentions, not just rankings and clicks.",
+    "You don't need three separate vendors or strategies; you need one strategy that covers all three goals."
+  ],
+  "intro": [
+    "If you've talked to more than one marketing agency this year, you've probably heard all three acronyms, sometimes from the same person, sometimes as three separate line items. It's fair to wonder whether these are real disciplines or new labels on the same work.",
+    "The honest answer is somewhere in between. The foundations are shared. The targets, and how you measure success, are not."
+  ],
+  "sections": [
+    {
+      "heading": "The three terms in plain English",
+      "paragraphs": [
+        "Think of one question asked three ways. A homeowner types \"water heater replacement Sherman TX\" into Google. SEO is about your page ranking in the list of links. AEO is about your page supplying the direct answer Google or a voice assistant reads out, like a featured snippet. GEO is about ChatGPT, Gemini or Google AI Mode naming your company when the homeowner asks, \"Who should I call to replace my water heater in Sherman?\""
+      ],
+      "bullets": [
+        "SEO: target is search rankings; success is positions, clicks and traffic.",
+        "AEO: target is the direct answer (featured snippets, voice answers, answer boxes); success is owning the answer.",
+        "GEO: target is AI-generated responses; success is being cited, linked or recommended across many prompts.",
+        "Shared foundation: crawlable pages, useful content, clear facts about your business, reviews and reputation."
+      ]
+    },
+    {
+      "heading": "What Google says about AEO and GEO",
+      "paragraphs": [
+        "Google addresses the terms directly in its guide for site owners. It describes AEO and GEO as terms you may see for work focused on visibility in AI search, then says that from Google Search's perspective, optimizing for generative AI search is optimizing for the search experience, and thus still SEO. The reason is technical: AI Overviews and AI Mode retrieve pages from the Google Search index using its core ranking systems, then build an answer from them.",
+        "Google also lists \"hacks\" it says you can ignore, including llms.txt files and special markup, splitting content into tiny chunks, rewriting content just for AI, and chasing inauthentic mentions. That's a useful filter for any AEO or GEO proposal you're shown."
+      ],
+      "bullets": []
+    },
+    {
+      "heading": "Where GEO is genuinely different",
+      "paragraphs": [
+        "Even if the work overlaps, AI answers behave differently from a list of ten links. An AI answer may name three businesses and no one else. It may describe you using a directory listing or a review site rather than your own page. Answers change with wording, location and the day you ask. And ChatGPT, Gemini and Google each draw on different sources.",
+        "So the practical differences are in focus and measurement: how consistently your business is described across the web (your entity), whether third parties mention you, and tracking a fixed set of prompts over time instead of only keyword rankings. Strong SEO is the base. GEO adds the work of being the obvious, well-documented choice."
+      ],
+      "bullets": []
+    }
+  ],
+  "steps_title": "How to cover SEO, AEO and GEO with one plan: 5 steps",
+  "steps": [
+    {
+      "title": "Fix the SEO foundation first",
+      "text": "Make sure your key pages are indexed, load fast, work on phones and have clear titles. Google's AI features can only use pages that are indexed and eligible to show with a snippet."
+    },
+    {
+      "title": "Answer questions directly on your pages",
+      "text": "Open each service page and FAQ with a plain one- or two-sentence answer before the detail. This serves featured snippets, AI answers and human readers at once."
+    },
+    {
+      "title": "Make your business facts consistent",
+      "text": "Your name, services, location and specialties should read the same on your site, Google Business Profile, directories and social profiles. AI tools combine these sources, so conflicts weaken you."
+    },
+    {
+      "title": "Earn third-party mentions",
+      "text": "Reviews, local press, industry associations and trade directories give AI tools something to cite besides your own claims. Focus on real coverage, not paid link lists."
+    },
+    {
+      "title": "Measure all three",
+      "text": "Track rankings and clicks in Search Console, answer features you hold, and AI visibility across a fixed set of prompts. Yroc's reporting combines these so you can see one trend instead of three disconnected reports."
+    }
+  ],
+  "checklist": [
+    "Confirm your top 10 pages are indexed in Search Console",
+    "Add a direct answer to the top of each service page",
+    "Compare your business description across your site, Google and 3 directories",
+    "Write down 10 prompts customers would ask an AI assistant",
+    "Check whether ChatGPT and Gemini name you for those prompts",
+    "Ask any agency proposing AEO or GEO what it does that SEO doesn't"
+  ],
+  "mistakes": [
+    {
+      "title": "Paying for three separate strategies",
+      "text": "Splitting SEO, AEO and GEO across vendors usually duplicates effort and creates conflicting changes. The work should be planned together."
+    },
+    {
+      "title": "Dropping SEO for GEO",
+      "text": "AI features in Google are built on Google's ranking systems, and ChatGPT search draws on search providers too. Weak SEO makes GEO harder, not irrelevant."
+    },
+    {
+      "title": "Buying acronym-driven hacks",
+      "text": "Special AI files, keyword-stuffed Q&A pages and bulk mention schemes are on Google's list of things that don't help. Ask for the evidence behind any tactic."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is AEO the same as GEO?",
+      "a": "They're often used interchangeably. AEO is the older term, tied to featured snippets and voice assistants giving one answer. GEO is newer and refers specifically to AI-generated answers that combine sources. In practice, most of the work overlaps."
+    },
+    {
+      "q": "Who coined the term GEO?",
+      "a": "It was popularized by a 2023 research paper titled \"GEO: Generative Engine Optimization\" by a group of academic researchers, later presented at the KDD 2024 conference. The paper studied how changes to content affect its visibility in generative engine answers."
+    },
+    {
+      "q": "Do I need GEO if I already rank well on Google?",
+      "a": "Good rankings help, but they don't guarantee you'll be named in ChatGPT or Gemini answers, which draw on different sources and weigh third-party mentions. Check a few customer prompts yourself to see whether there's a gap."
+    },
+    {
+      "q": "What is AI search optimization?",
+      "a": "It's an umbrella term for the work of getting a business found and recommended in AI tools like ChatGPT, Gemini, Google AI Overviews and AI Mode. It covers what people mean by both AEO and GEO, built on SEO fundamentals."
+    }
+  ],
+  "related": ["does-seo-still-matter", "how-chatgpt-chooses-businesses", "write-content-ai-will-quote"],
+  "guides": ["ai-search-vs-traditional-seo", "what-is-ai-search-optimization"],
+  "service": ["/ai-search-optimization/"],
+  "sources": [
+    {"label": "Google Search Central: Optimizing your website for generative AI features on Google Search", "url": "https://developers.google.com/search/docs/appearance/ai-features"},
+    {"label": "arXiv: GEO: Generative Engine Optimization (Aggarwal et al.)", "url": "https://arxiv.org/abs/2311.09735"},
+    {"label": "Google Search Central: Attribution and factuality in Search generative AI features", "url": "https://developers.google.com/search/docs/fundamentals/gen-ai-attribution-factuality"}
+  ]
+}

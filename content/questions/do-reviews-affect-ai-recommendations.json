@@ -1,0 +1,142 @@
+{
+  "slug": "do-reviews-affect-ai-recommendations",
+  "question": "Do online reviews affect AI recommendations?",
+  "seo_title": "Do Online Reviews Affect AI Recommendations?",
+  "meta_description": "Yes. AI tools read reviews to judge which businesses to recommend and how to describe them. Learn which reviews matter and how to earn them within the rules.",
+  "answer": "Yes. AI tools build recommendations from what they can find about a business, and reviews are among the most visible evidence. Google says more reviews and positive ratings can help local ranking, and its Maps review summaries are generated from user reviews. ChatGPT and other assistants often cite review sites. What customers write also shapes how AI describes you, not just whether it names you.",
+  "tldr": [
+    "Reviews influence both whether an AI tool recommends you and the words it uses to describe you.",
+    "Google says the number of reviews and positive ratings can help a business's local ranking, which feeds Google's AI features.",
+    "Detailed reviews that describe the actual job give AI tools specific facts to repeat, so ask while the experience is fresh.",
+    "Recent, steady reviews across the platforms your industry uses matter more than a one-time burst on one site.",
+    "Buying reviews or offering incentives for them breaks Google's rules and the FTC's rule on fake reviews, and it can get reviews removed."
+  ],
+  "intro": [
+    "When someone asks an AI assistant \"Who is the most reliable HVAC company in Sherman?\", the tool has to decide who is reliable. It cannot visit your shop. It reads what the web says about you, and customer reviews are some of the most direct evidence it can find.",
+    "That makes reviews more than a star rating. They are the raw material an AI uses to summarize your business in a sentence, and that sentence may be the only thing a prospect reads about you."
+  ],
+  "sections": [
+    {
+      "heading": "How reviews reach AI answers",
+      "paragraphs": [
+        "Google is the clearest case because it documents it. Its Business Profile help says local results are mainly based on relevance, distance and prominence, and that prominence draws on information like how many reviews you have; more reviews and positive ratings can help your local ranking. Google also says Business Profiles can help your business be visible in AI responses on Search. In Google Maps, AI-generated review summaries are built only from user reviews and labeled \"Summarized with Gemini\".",
+        "ChatGPT works differently. When it searches the web, it retrieves pages and cites them, and for local and service questions those pages often include review platforms, directories and \"best of\" articles that quote ratings. The rating, the volume and the themes in those reviews become part of what it reads."
+      ],
+      "bullets": []
+    },
+    {
+      "heading": "Which reviews carry the most weight?",
+      "paragraphs": [
+        "AI tools look for evidence they can trust and repeat. In practice, that favors reviews with these qualities:"
+      ],
+      "bullets": [
+        "Detailed: \"They replaced our water heater in Denison the same day\" teaches more than \"Great job!\"",
+        "Recent and steady: a flow of new reviews shows the business is active now.",
+        "On the right platforms: Google for local services, plus the industry sites that show up when you test AI answers in your field.",
+        "Consistent: a similar story across several sites is more convincing than a perfect score on one.",
+        "Answered: Google recommends replying to reviews, and replies add your own accurate details to the record."
+      ]
+    },
+    {
+      "heading": "How reviews shape the words AI uses about you",
+      "paragraphs": [
+        "Recurring themes in reviews tend to show up in AI descriptions. If many customers mention fast scheduling, an assistant may describe you as responsive. If several complain about surprise fees, that can appear too.",
+        "You cannot script those themes, and you should not try: Google's content policy says businesses should not ask for specific content in a review. What you can do is ask at the right moment. Before: \"Please leave us a 5-star review!\" After, sent the day the job is finished: \"Thanks for choosing us for your water heater replacement. If you have a minute, we would appreciate an honest review of your experience.\" The second request is neutral and arrives while details are fresh, so customers tend to write specific reviews on their own."
+      ],
+      "bullets": []
+    }
+  ],
+  "steps_title": "How to use reviews to improve AI recommendations: 5 steps",
+  "steps": [
+    {
+      "title": "Find the review sites AI cites",
+      "text": "Ask ChatGPT, Gemini and Google AI Mode the questions your customers ask and note which review sites appear in the sources. Focus on those, starting with your Google Business Profile."
+    },
+    {
+      "title": "Ask every customer, the same way",
+      "text": "Send a short request with a direct Google review link or QR code soon after the job. Ask every customer, not only the ones you expect to be happy."
+    },
+    {
+      "title": "Ask while details are fresh",
+      "text": "Send the request the day the work is done and ask for an honest review in the customer's own words. Google's policy says not to request specific content, so never script reviews, ask for a star rating or offer a reward."
+    },
+    {
+      "title": "Reply to every review",
+      "text": "Thank people specifically and answer criticism calmly with the facts. Your replies show you are active and add accurate details for anyone reading."
+    },
+    {
+      "title": "Watch themes, then fix the business",
+      "text": "Read reviews monthly for repeated complaints. Fixing the real problem changes future reviews, which is the only durable way to change what AI says."
+    }
+  ],
+  "checklist": [
+    "Create a Google review link or QR code from your Business Profile.",
+    "Add a review request to your job completion email or text.",
+    "Reply to every Google review from the last 90 days.",
+    "Test three AI prompts and list the review sites they cite.",
+    "Claim your profile on the top industry review site for your field.",
+    "Remove any wording that offers a discount or gift for reviews."
+  ],
+  "mistakes": [
+    {
+      "title": "Buying or incentivizing reviews",
+      "text": "Google prohibits paid or incentivized reviews and removes them, and the FTC's rule bans fake reviews and incentives tied to positive sentiment. The risk far outweighs any short-term gain."
+    },
+    {
+      "title": "Only asking happy customers",
+      "text": "Google's policy prohibits selectively asking for positive reviews or discouraging negative ones. Ask everyone the same way and let the overall quality of your work show."
+    },
+    {
+      "title": "Ignoring negative reviews",
+      "text": "An unanswered complaint stands as the only version of the story. A calm, factual reply gives readers and AI tools context."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Do AI tools only look at Google reviews?",
+      "a": "No. Google's AI features lean on Google's own data, including Business Profile reviews, but ChatGPT and other assistants read whatever pages their searches return. That can include Yelp, industry directories, the Better Business Bureau and articles that quote ratings. Check the sources cited in answers for your industry to see which ones matter."
+    },
+    {
+      "q": "How many reviews do I need to be recommended by AI?",
+      "a": "There is no published threshold. Google says more reviews and positive ratings can help local ranking, but it also weighs relevance and distance. Aim to compare well with the businesses that currently appear for your key prompts, and keep new reviews coming."
+    },
+    {
+      "q": "Can a few bad reviews stop AI from recommending me?",
+      "a": "A few critical reviews among many good ones rarely define a business, and Google notes that a mix of feedback often feels more trustworthy. A repeated complaint across many reviews is more likely to show up in how AI describes you. Respond to each one and fix the underlying issue."
+    },
+    {
+      "q": "Can I get unfair reviews removed?",
+      "a": "You can report reviews that break the platform's policies, such as fake or off-topic reviews, and the platform decides. Honest negative reviews usually stay. A professional reply and a steady flow of new reviews are the reliable response."
+    }
+  ],
+  "related": [
+    "google-business-profile-ai-answers",
+    "competitor-shows-up-in-ai",
+    "fix-wrong-information-in-ai"
+  ],
+  "guides": [
+    "reviews-and-reputation",
+    "authority-and-trust-signals"
+  ],
+  "service": [
+    "/reputation-management/"
+  ],
+  "sources": [
+    {
+      "label": "Google Business Profile Help: Tips to improve your local ranking on Google",
+      "url": "https://support.google.com/business/answer/7091?hl=en"
+    },
+    {
+      "label": "Google Business Profile Help: Tips to get more reviews",
+      "url": "https://support.google.com/business/answer/3474122?hl=en"
+    },
+    {
+      "label": "Google Maps Platform: AI-powered review summaries",
+      "url": "https://developers.google.com/maps/documentation/places/web-service/review-summaries"
+    },
+    {
+      "label": "Google Maps Help: Prohibited and restricted content (user contributed content policy)",
+      "url": "https://support.google.com/contributionpolicy/answer/7400114?hl=en"
+    }
+  ]
+}

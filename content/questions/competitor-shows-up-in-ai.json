@@ -1,0 +1,144 @@
+{
+  "slug": "competitor-shows-up-in-ai",
+  "question": "Why does my competitor show up in ChatGPT and not me?",
+  "seo_title": "Why Your Competitor Shows Up in ChatGPT and You Don't",
+  "meta_description": "Competitors appear in ChatGPT when the web gives clearer, more consistent evidence about them. Learn the usual gaps and how to close them, step by step.",
+  "answer": "Your competitor shows up because the sources ChatGPT reads give it clearer, more consistent and more widely repeated evidence about them than about you. Usually that means better pages for the exact service and city, more mentions on trusted third-party sites, stronger reviews, or a site ChatGPT's search crawler can read. Compare the sources cited in the answer to find your specific gap.",
+  "tldr": [
+    "ChatGPT recommends businesses it finds strong, consistent evidence for in the sources it reads, not the business that is necessarily best.",
+    "The fastest diagnostic is to look at the sources ChatGPT cites when it names your competitor.",
+    "Common gaps are thin service pages, missing third-party mentions, fewer or older reviews, and inconsistent business details.",
+    "A technical block, such as stopping OAI-SearchBot in robots.txt or at your firewall, can keep you out of ChatGPT search answers entirely.",
+    "Closing the gap is about earning better evidence, not tricks: OpenAI says placement is never guaranteed."
+  ],
+  "intro": [
+    "It stings to ask ChatGPT for the best company in your field and see a competitor you know does weaker work. It is not personal, and it is rarely random. ChatGPT builds its answer from what it can find and confirm, and right now it is finding more about them.",
+    "That is useful, because it means the reasons can be found. Most of them sit in plain sight: in the answer's own citations, on your competitor's website and on the review and directory sites your industry relies on."
+  ],
+  "sections": [
+    {
+      "heading": "What ChatGPT is actually comparing",
+      "paragraphs": [
+        "When ChatGPT searches the web, OpenAI says it typically rewrites the question into one or more targeted queries, sends them to search providers, reviews the results and writes an answer with links to sources. OpenAI also says it ranks results using multiple factors meant to surface relevant, reliable information, and that placement is not guaranteed. Without search, it relies on what the model learned in training, which is older and harder to influence.",
+        "So the real comparison is between the evidence about you and the evidence about your competitor across the pages ChatGPT retrieves. If their site has a page titled \"Commercial Roof Repair in Fort Worth\" and yours has one line about \"roofing services\", they match the question and you do not."
+      ],
+      "bullets": []
+    },
+    {
+      "heading": "The six gaps we see most often",
+      "paragraphs": [
+        "Run your competitor's name and yours through this list. Most businesses find two or three gaps at once."
+      ],
+      "bullets": [
+        "Specific pages: they have a dedicated page for each service and area; you have one general services page.",
+        "Third-party mentions: they appear in local news, industry directories, \"best of\" lists or forum threads that ChatGPT cites.",
+        "Reviews: they have more recent reviews on the platforms that show up in answers, with detail about the work.",
+        "Consistency: their name, address, phone and services match everywhere; yours differ between your site and listings.",
+        "Clear facts: their site states years in business, service area, credentials and pricing approach in plain text.",
+        "Access: your site blocks OpenAI's search crawler, relies on content that only loads with scripts, or sits behind a firewall rule."
+      ]
+    },
+    {
+      "heading": "Check the technical basics first",
+      "paragraphs": [
+        "OpenAI's crawler documentation says sites opted out of OAI-SearchBot will not be shown in ChatGPT search answers, though they can still appear as navigational links. It also says changes to robots.txt can take about 24 hours to take effect for search. GPTBot is a different crawler, used for model training, and blocking it does not by itself remove you from search answers. ChatGPT-User visits pages when a user asks ChatGPT to, and OpenAI says it is not used to decide whether content appears in search.",
+        "Many website security tools and hosting firewalls block unfamiliar bots by default. OpenAI's help article says to allow OAI-SearchBot and to confirm your host or content delivery network allows traffic from OpenAI's published search bot IP addresses. Ask your web developer to check both."
+      ],
+      "bullets": []
+    }
+  ],
+  "steps_title": "How to close the gap with a competitor in ChatGPT: 5 steps",
+  "steps": [
+    {
+      "title": "Study the answer's sources",
+      "text": "Ask ChatGPT the question that names your competitor, with search on, and open every cited link. List which sites mention them and not you; those are your first targets."
+    },
+    {
+      "title": "Confirm ChatGPT can reach your site",
+      "text": "Check robots.txt for rules that block OAI-SearchBot, and ask your host whether a firewall blocks OpenAI's search bot IP addresses. Fix this first, because nothing else matters if the crawler is turned away."
+    },
+    {
+      "title": "Build the page the question needs",
+      "text": "Create a page for each main service and area with the facts a customer asks about: what you do, where, for whom, how long it takes and what makes you different. Write it in plain sentences an AI can quote."
+    },
+    {
+      "title": "Earn the same third-party mentions",
+      "text": "Get listed on the directories and associations that were cited, pitch a local news story or expert comment, and keep your Google Business Profile complete. Real mentions on trusted sites carry more weight than anything on your own site."
+    },
+    {
+      "title": "Track the same prompts monthly",
+      "text": "Rerun the exact prompts and log who appears and which sources are cited. Yroc tracks this weekly for clients across ChatGPT, Gemini, AI Overviews and AI Mode, but a simple spreadsheet works to start."
+    }
+  ],
+  "checklist": [
+    "Run three buying prompts in ChatGPT and save the cited sources.",
+    "Open your robots.txt and check for rules that block OAI-SearchBot.",
+    "Ask your host or developer whether a firewall blocks OpenAI's crawlers.",
+    "Compare your service pages with your competitor's, page by page.",
+    "Make your business name, address and phone identical on every listing.",
+    "Ask five recent happy customers for a detailed review.",
+    "List three industry or local sites where your competitor appears and you don't."
+  ],
+  "mistakes": [
+    {
+      "title": "Copying the competitor's site",
+      "text": "Duplicating their pages gives the AI no new reason to choose you. Match their coverage, then add facts, examples and proof only you have."
+    },
+    {
+      "title": "Blocking every AI bot by habit",
+      "text": "A blanket bot block can turn away OAI-SearchBot along with crawlers you meant to stop. Decide crawler by crawler."
+    },
+    {
+      "title": "Chasing fake mentions",
+      "text": "Paid link schemes, fake reviews and planted forum posts can backfire. Google says it blocks spam, and review platforms remove fake engagement."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Does my competitor pay to be in ChatGPT?",
+      "a": "Not for the answer itself. OpenAI says ads in ChatGPT are labeled as sponsored, shown separately from the response and do not influence answers. The businesses named in the answer come from what ChatGPT finds and trusts, and OpenAI says that placement is not guaranteed."
+    },
+    {
+      "q": "Why does Google rank me higher but ChatGPT prefers my competitor?",
+      "a": "ChatGPT does not use Google's rankings. It runs its own searches through its own search providers and weighs the pages and mentions it finds. A business can rank well in Google and still have weaker evidence in the sources ChatGPT retrieves."
+    },
+    {
+      "q": "Will blocking GPTBot keep me out of ChatGPT?",
+      "a": "OpenAI says GPTBot is used to crawl content that may be used to train its models, while OAI-SearchBot is the crawler for ChatGPT's search features. Blocking GPTBot alone does not stop you appearing in search answers; blocking OAI-SearchBot does."
+    },
+    {
+      "q": "How long will it take to catch up?",
+      "a": "Fixing a crawler block can take effect within about a day, according to OpenAI. Building pages, reviews and third-party mentions takes longer, because each source has to be published and then found again by search systems."
+    }
+  ],
+  "related": [
+    "how-chatgpt-chooses-businesses",
+    "get-recommended-by-chatgpt",
+    "check-if-ai-mentions-my-business"
+  ],
+  "guides": [
+    "how-ai-decides-what-to-recommend",
+    "authority-and-trust-signals"
+  ],
+  "service": [
+    "/ai-search-optimization/"
+  ],
+  "sources": [
+    {
+      "label": "OpenAI: Overview of OpenAI Crawlers",
+      "url": "https://developers.openai.com/api/docs/bots"
+    },
+    {
+      "label": "OpenAI Help Center: ChatGPT search",
+      "url": "https://help.openai.com/en/articles/9237897-chatgpt-search"
+    },
+    {
+      "label": "OpenAI Help Center: About ads in ChatGPT",
+      "url": "https://help.openai.com/en/articles/20001047-about-ads-in-chatgpt"
+    },
+    {
+      "label": "Google Search Central: AI features and your website",
+      "url": "https://developers.google.com/search/docs/appearance/ai-features"
+    }
+  ]
+}

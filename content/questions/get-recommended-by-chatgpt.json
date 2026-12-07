@@ -1,0 +1,140 @@
+{
+  "slug": "get-recommended-by-chatgpt",
+  "question": "How do I get my business recommended by ChatGPT?",
+  "seo_title": "How to Get Your Business Recommended by ChatGPT",
+  "meta_description": "To get recommended by ChatGPT, let OpenAI's search crawler in, say clearly what you do and where, and earn consistent mentions and reviews on other sites.",
+  "answer": "To get your business recommended by ChatGPT, make sure OpenAI's search crawler (OAI-SearchBot) can reach your website, publish clear pages that say exactly what you do, for whom and where, and build consistent mentions and reviews on other trusted sites. ChatGPT recommends businesses it can find, understand and verify from more than one source. Placement is never guaranteed.",
+  "tldr": [
+    "ChatGPT can only cite your website in search answers if OpenAI's OAI-SearchBot crawler is allowed to reach it.",
+    "Pages that state your services, service area and proof in plain language are easier for ChatGPT to match to a question.",
+    "Mentions, listings and reviews on other sites give ChatGPT independent confirmation that you are a real, well-regarded business.",
+    "You can test your visibility yourself by asking ChatGPT the questions your customers ask and noting who it names.",
+    "Nobody can buy or guarantee a spot in ChatGPT's organic answers, so focus on the signals you control."
+  ],
+  "intro": [
+    "More people now ask ChatGPT questions like 'Who is a good roofer near Sherman, TX?' or 'What accounting firm should a small manufacturer use?' instead of scrolling through search results. ChatGPT usually answers with a short list of names, and a business that is not on that list is invisible to that buyer.",
+    "The good news: the businesses ChatGPT names are not picked at random. They are the ones it can find on the web, understand clearly and confirm from several sources. Each of those is something you can work on."
+  ],
+  "sections": [
+    {
+      "heading": "Where ChatGPT gets the businesses it recommends",
+      "paragraphs": [
+        "ChatGPT answers from two places. The first is what the model already learned during training. The second is a live web search, which it runs automatically when a question needs current or local information, or when the user turns on search. For a question like 'best HVAC company in Plano,' a live search is very likely.",
+        "When it searches, OpenAI says ChatGPT rewrites the question into one or more targeted queries, sends them to its search partners and ranks the results 'using multiple factors intended to help users find relevant, reliable information.' To be eligible at all, your site must allow OpenAI's search crawler, OAI-SearchBot. OpenAI does not name every partner, but it points readers to Microsoft's privacy statement for how its search providers handle queries, so being properly indexed in Bing is a sensible baseline. For the full picture of how the choice is made, see <a href=\"/kb/questions/how-chatgpt-chooses-businesses/\">how ChatGPT decides which businesses to recommend</a>."
+      ],
+      "bullets": []
+    },
+    {
+      "heading": "What makes a business easy for ChatGPT to recommend",
+      "paragraphs": [
+        "Think of ChatGPT as a careful researcher with very little time. It favors businesses whose information is clear, specific and consistent everywhere it looks."
+      ],
+      "bullets": [
+        "A service page for each main service, naming the city or region you serve.",
+        "Your business name, address, phone and hours identical on your site, Google Business Profile, Bing Places and major directories.",
+        "Specific proof: years in business, licenses, certifications, project examples and the types of customers you serve.",
+        "Recent reviews on more than one platform, with replies from you.",
+        "Mentions in local news, industry associations, chambers of commerce or trusted roundups.",
+        "Plain answers to the questions customers ask before they buy (cost factors, timelines, what is included)."
+      ]
+    },
+    {
+      "heading": "A quick before and after",
+      "paragraphs": [
+        "Before: 'We provide quality solutions for all your needs with a commitment to excellence.' This tells ChatGPT nothing it can match to a question.",
+        "After: 'We repair and replace water heaters, slab leaks and sewer lines for homes in Sherman, Denison and Grayson County, TX. Licensed master plumber, in business since 2009, same-day service Monday to Saturday.' Now a question like 'who fixes slab leaks in Denison?' has a clear match, with a location, a service and proof."
+      ],
+      "bullets": []
+    }
+  ],
+  "steps_title": "How to get recommended by ChatGPT: 6 steps",
+  "steps": [
+    {
+      "title": "Let OAI-SearchBot crawl your site",
+      "text": "Check your robots.txt file and make sure OAI-SearchBot is not blocked. If you use a firewall or CDN such as Cloudflare, confirm it does not block OpenAI's published crawler IP addresses. OpenAI says robots.txt changes can take about 24 hours to take effect."
+    },
+    {
+      "title": "Make sure Bing can index you",
+      "text": "Verify your site in Bing Webmaster Tools and submit your sitemap. Fix any pages Bing reports as not indexed. It is free and takes under an hour."
+    },
+    {
+      "title": "Write one clear page per service",
+      "text": "Each page should name the service, who it is for, the area you cover and what makes you qualified. Add a short FAQ that answers real customer questions in two or three sentences each."
+    },
+    {
+      "title": "Make your details consistent everywhere",
+      "text": "Use the exact same business name, address, phone and hours on your site, Google Business Profile, Bing Places, Yelp, the BBB and industry directories. Conflicting details make it harder for AI tools to trust any of them."
+    },
+    {
+      "title": "Earn reviews and third-party mentions",
+      "text": "Ask happy customers for reviews on the platforms your industry uses, and reply to them. Pursue mentions that make sense for you: local press, association member pages, supplier partner lists, community sponsorships."
+    },
+    {
+      "title": "Test the prompts your buyers use",
+      "text": "Ask ChatGPT, with search on, the five to ten questions a customer would ask, such as 'Who are the best commercial cleaners in Sherman, TX?' Record who gets named and which sources are cited, then repeat monthly to see what changes."
+    }
+  ],
+  "checklist": [
+    "robots.txt does not block OAI-SearchBot",
+    "Firewall or CDN is not blocking OpenAI's crawler",
+    "Site verified in Bing Webmaster Tools with a sitemap submitted",
+    "Every main service has its own page naming your service area",
+    "Business name, address, phone and hours match on every listing",
+    "At least one new review requested this week",
+    "Five customer-style prompts tested in ChatGPT and results saved"
+  ],
+  "mistakes": [
+    {
+      "title": "Blocking the wrong crawler",
+      "text": "Some sites block all OpenAI bots to stop AI training, which also removes them from ChatGPT search. GPTBot is the training crawler; OAI-SearchBot is the one that makes you eligible for search answers, and you can treat them differently."
+    },
+    {
+      "title": "Vague homepage copy",
+      "text": "Slogans and generic claims give ChatGPT nothing to match to a question. Name the service, the place and the proof."
+    },
+    {
+      "title": "Chasing one-time tricks",
+      "text": "Hidden text, keyword stuffing or fake reviews do not build the kind of consistent, verifiable picture ChatGPT relies on, and fake reviews can get your listings penalized on the platforms that host them."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Can I pay to be recommended by ChatGPT?",
+      "a": "Not in its organic answers. OpenAI says placement in ChatGPT search is not guaranteed, and for shopping it states product results are chosen independently and are separate from ads. What you can do is make your business easy to find, understand and verify."
+    },
+    {
+      "q": "Does ChatGPT use Google to find businesses?",
+      "a": "OpenAI does not say ChatGPT uses Google Search. Its help center says ChatGPT search works with other search providers and references Microsoft's privacy statement, and it uses its own crawler, OAI-SearchBot. Strong visibility on the open web, including Bing, helps."
+    },
+    {
+      "q": "Why does ChatGPT give different answers to different people?",
+      "a": "Answers vary with the exact wording, the user's approximate location, their saved memory and custom instructions, and whether search ran. Test several phrasings, and test more than once, before drawing conclusions."
+    },
+    {
+      "q": "Is a small local business at a disadvantage?",
+      "a": "Not necessarily. For local questions, ChatGPT looks for businesses near the person asking, and a well-documented local business with clear pages and steady reviews can be named alongside much larger firms."
+    }
+  ],
+  "related": [
+    "how-chatgpt-chooses-businesses",
+    "check-if-ai-mentions-my-business",
+    "competitor-shows-up-in-ai"
+  ],
+  "guides": [
+    "how-ai-decides-what-to-recommend",
+    "authority-and-trust-signals"
+  ],
+  "service": [
+    "/ai-search-optimization/"
+  ],
+  "sources": [
+    {
+      "label": "OpenAI: Overview of OpenAI Crawlers",
+      "url": "https://developers.openai.com/api/docs/bots"
+    },
+    {
+      "label": "OpenAI Help Center: ChatGPT search",
+      "url": "https://help.openai.com/en/articles/9237897-chatgpt-search"
+    }
+  ]
+}

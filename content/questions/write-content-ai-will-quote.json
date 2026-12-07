@@ -1,0 +1,124 @@
+{
+  "slug": "write-content-ai-will-quote",
+  "question": "How do I write content that AI tools will quote?",
+  "seo_title": "How to Write Content AI Tools Will Quote",
+  "meta_description": "Write content AI tools quote: lead with the answer, state specific facts, share real experience, keep key details in plain text, and keep pages current.",
+  "answer": "Write content AI tools will quote by putting a clear, specific answer at the top of each section, in sentences that still make sense when lifted out on their own. Back it with facts only you can provide, like prices, timelines, local details and first-hand experience. Keep key information in plain HTML text, not images or hidden tabs, and keep it up to date.",
+  "tldr": [
+    "AI tools quote sentences that answer a question directly and stand on their own without the paragraph around them.",
+    "Google says original, non-commodity content based on real experience matters more for its AI features than any other tactic.",
+    "Microsoft's Copilot guidance recommends concise answers, clear headings, lists and Q&A pairs, and warns against hiding key details in tabs or images.",
+    "You don't need to rewrite your whole site for AI; Google says good writing for people is what its systems look for.",
+    "Accurate, dated, regularly updated pages are more likely to be represented correctly when they are cited."
+  ],
+  "intro": [
+    "When ChatGPT, Gemini or Google AI Overviews answer a question, they pull from pages they can find and then cite the ones that support what they say. Some pages give them a clean sentence to use. Most give them three paragraphs of warm-up and a vague claim.",
+    "You don't need special formatting tricks to be the page that gets quoted. You need to write like an expert who respects the reader's time: answer first, be specific, show you've done the work."
+  ],
+  "sections": [
+    {
+      "heading": "What makes a sentence quotable",
+      "paragraphs": [
+        "Microsoft's guidance for getting content into AI answers describes it well: concise answers of one or two sentences that directly address a question, and self-contained phrasing that makes sense when pulled out of context. Google's guidance adds the substance side: a unique point of view, first-hand experience, and content that goes beyond common knowledge.",
+        "Put together, a quotable sentence names the subject, gives the answer and includes a specific detail. Compare these two versions of a paragraph on a roofing company's site."
+      ],
+      "bullets": [
+        "Before: \"At our company, we know that every roof is different, and many factors go into the decision. Our experienced team is here to help you navigate the process and find the solution that's right for you.\"",
+        "After: \"Most asphalt shingle roofs in North Texas need replacing after 15 to 20 years, sooner after major hail. Replacement on a typical single-family home takes one to two days. We include a written inspection report with photos before quoting.\"",
+        "The second version answers a real question, gives numbers a reader can use, mentions the region, and states something verifiable about the business. (Use your own figures; these are illustrations.)"
+      ]
+    },
+    {
+      "heading": "Structure that helps AI and readers",
+      "paragraphs": [
+        "Google says there's no need to chunk content into tiny pieces or rewrite it just for AI, because its systems can understand pages with several topics. Microsoft recommends headings, lists, tables and Q&A blocks because they separate ideas cleanly. Both point the same way: structure your page for a reader who is skimming, and it works for machines too.",
+        "Use a heading for each question a customer asks, answer it in the first sentence underneath, then explain. Put prices, steps and comparisons in lists or tables. Keep important details in text on the page, not only in an image, a PDF or a collapsed tab."
+      ],
+      "bullets": []
+    },
+    {
+      "heading": "Content only you can write",
+      "paragraphs": [
+        "Google uses the example of \"7 Tips for First-Time Homebuyers\" as commodity content: common knowledge that anyone, or any AI, could produce. AI tools have little reason to cite a page that says what a hundred others say. They have every reason to cite the page with the specific detail.",
+        "That detail is usually sitting in your business already: what jobs actually cost in your area, how long permits take in your county, the questions customers ask on every call, mistakes you see people make, results from real projects. Write those down. Add who wrote the page and why they know, and show when it was last updated."
+      ],
+      "bullets": []
+    }
+  ],
+  "steps_title": "How to write content AI will quote: 6 steps",
+  "steps": [
+    {
+      "title": "Collect real customer questions",
+      "text": "Pull the 10 questions your team answers most often from calls, emails and sales meetings. Write them the way customers say them, not as keywords."
+    },
+    {
+      "title": "Answer first, in two sentences",
+      "text": "Under each question, write a direct answer in one or two sentences that would make sense if quoted alone. Then add the detail, exceptions and examples."
+    },
+    {
+      "title": "Add specifics only you know",
+      "text": "Include typical price ranges, timelines, local rules, materials you use and outcomes you've seen. Specific, verifiable facts are what separate your page from generic ones."
+    },
+    {
+      "title": "Use headings, lists and tables",
+      "text": "Give each question its own heading and put steps or comparisons in lists or tables. Avoid long walls of text and sentences that pack in several claims."
+    },
+    {
+      "title": "Keep key facts visible in text",
+      "text": "Don't put prices, hours or service areas only in images, PDFs or closed tabs. If it matters, it should be readable HTML text on the page."
+    },
+    {
+      "title": "Show authorship and keep it current",
+      "text": "Add an author or team byline with credentials and review the page when facts change. Google advises against changing a page's date unless the content changed substantially. Yroc's content team works this way: real questions, real figures, reviewed on a schedule."
+    }
+  ],
+  "checklist": [
+    "List your 10 most-asked customer questions",
+    "Rewrite the first sentence of each service page as a direct answer",
+    "Add at least one specific number or local detail per page",
+    "Move key info out of images and collapsed tabs into text",
+    "Add an author or team byline with credentials",
+    "Remove filler phrases like \"industry-leading\" and \"cutting-edge\"",
+    "Set a review date for each key page"
+  ],
+  "mistakes": [
+    {
+      "title": "Burying the answer",
+      "text": "Three paragraphs of introduction before the answer makes your page harder to quote than a competitor's that answers in line one."
+    },
+    {
+      "title": "Writing vague marketing copy",
+      "text": "Microsoft's guidance notes that terms like \"innovative\" or \"cutting-edge\" mean little without specifics. Replace claims with facts a reader can check."
+    },
+    {
+      "title": "Mass-producing pages for every phrasing",
+      "text": "Google says creating content for every query variation primarily to manipulate AI answers violates its scaled content abuse policy. One strong page beats twenty thin ones."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Should I write differently for ChatGPT than for Google?",
+      "a": "Not really. Google says you don't need to write in a special way for its AI features, and the qualities that help one help the others: direct answers, specific facts, clear structure and real expertise. Write once, for people."
+    },
+    {
+      "q": "Does AI-written content get quoted by AI tools?",
+      "a": "Google doesn't ban AI-assisted content, but it must meet its quality standards and spam policies. Content that only repeats what a model could already generate adds nothing new, so it has little reason to be cited. Use AI for drafts, then add your own facts and experience."
+    },
+    {
+      "q": "How long should a page be to get quoted?",
+      "a": "Google says there's no ideal page length. Make the page as long as it needs to be to answer the question well, and make sure the core answer appears early and in plain text."
+    },
+    {
+      "q": "Do FAQs on a page help?",
+      "a": "Yes, when they answer questions people really ask. Microsoft notes AI assistants can lift clear question-and-answer pairs into responses. Keep each answer self-contained and accurate."
+    }
+  ],
+  "related": ["does-schema-help-ai-search", "seo-vs-aeo-vs-geo", "show-up-in-google-ai-overviews"],
+  "guides": ["authority-and-trust-signals"],
+  "service": ["/ai-content-optimization/"],
+  "sources": [
+    {"label": "Google Search Central: Optimizing your website for generative AI features on Google Search", "url": "https://developers.google.com/search/docs/appearance/ai-features"},
+    {"label": "Microsoft Advertising: Optimizing Your Content for Inclusion in AI Search Answers", "url": "https://about.ads.microsoft.com/en/blog/post/october-2025/optimizing-your-content-for-inclusion-in-ai-search-answers"},
+    {"label": "Google Search Central: Attribution and factuality in Search generative AI features", "url": "https://developers.google.com/search/docs/fundamentals/gen-ai-attribution-factuality"}
+  ]
+}

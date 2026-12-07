@@ -1,0 +1,81 @@
+{
+  "slug": "what-is-google-ai-mode",
+  "question": "What is Google AI Mode, and how does it choose which businesses to show?",
+  "seo_title": "What Is Google AI Mode and How Does It Pick Businesses?",
+  "meta_description": "Google AI Mode is a conversational search tab powered by Gemini. It picks businesses from Google's Search index and Business Profile data. Here is how it works.",
+  "answer": "Google AI Mode is Google's conversational AI search experience: you ask a full question, it breaks it into sub-questions, searches for each at once, and writes one answer with links. It chooses businesses from Google's own Search index and its business data, such as Google Business Profiles, favoring sources its core ranking systems judge relevant and reliable for the question and location.",
+  "tldr": [
+    "AI Mode is a separate, chat-style search experience in Google, reached from the AI Mode option in Search, the Google app or google.com/ai.",
+    "It uses a technique Google calls query fan-out: it splits your question into subtopics and searches for each at the same time.",
+    "It draws on Google's Search index and core ranking systems, so normal SEO and indexing rules still apply.",
+    "For local businesses, Google says a complete Business Profile can help you appear in AI responses as well as regular results.",
+    "You can see how often your pages appear in AI Mode in Search Console's generative AI performance reporting."
+  ],
+  "intro": [
+    "If you have searched Google recently, you have probably seen the AI Mode option next to the usual results. Instead of ten blue links, it gives a written answer you can keep questioning: 'Which of these is open on Sundays?' or 'Which one has the best reviews for commercial work?'",
+    "For a business owner, that changes the question from 'Do I rank?' to 'Am I one of the few businesses named in the answer?' Knowing where AI Mode gets those names tells you what to work on."
+  ],
+  "sections": [
+    {
+      "heading": "What AI Mode is, in plain terms",
+      "paragraphs": [
+        "Google describes AI Mode as its most advanced AI search experience. You type or speak a question, get an AI-generated response, then go deeper with follow-up questions and links to web pages. It runs on Google's Gemini models.",
+        "It differs from AI Overviews in a few ways. AI Overviews appear on top of a normal results page, only when Google decides they help. AI Mode is a separate experience the searcher chooses, built for longer, multi-part questions and follow-ups. Both rely on the same Search index and the same site-owner rules. If AI Mode is not confident in the quality of an answer, Google says it may show a set of web links instead."
+      ],
+      "bullets": [
+        "AI Overviews: a summary above regular results, shown automatically for some searches.",
+        "AI Mode: a full conversational search, opened on purpose, with follow-ups.",
+        "Both: built on Google's Search index, both link to sources, both reported in Search Console."
+      ]
+    },
+    {
+      "heading": "How AI Mode chooses which businesses to show",
+      "paragraphs": [
+        "Google has not published a separate formula for businesses in AI Mode. What it has published: its AI search features use retrieval-augmented generation, meaning they use Google's core Search ranking systems to pull relevant pages from the Search index, then write a response and link to supporting pages. Query fan-out means one question becomes many searches. 'Best family dentist in Sherman for anxious kids' might fan out into pediatric dentists nearby, sedation options, reviews mentioning children and insurance accepted.",
+        "Google also says Merchant Center and Business Profiles can help your products and services be visible in AI responses and other Search results. For local results, Google ranks Business Profiles on relevance, distance and prominence, where prominence includes how well known you are, links from other sites and your reviews. It is reasonable to expect those same signals to matter when AI Mode names local businesses, though Google has not spelled that out for AI Mode specifically."
+      ],
+      "bullets": [
+        "Relevance: does your profile and website clearly match the request?",
+        "Distance: how close you are to the searcher or the place they named.",
+        "Prominence: reviews, ratings, mentions and links across the web.",
+        "Page quality: helpful, specific, people-first content Google can index and show with a snippet."
+      ]
+    }
+  ],
+  "steps_title": "How to give AI Mode reasons to name your business: 5 steps",
+  "steps": [
+    {"title": "Complete and verify your Business Profile", "text": "Verify your Google Business Profile, choose the most accurate primary category, and fill in hours, service areas, services and attributes. Google notes there is no way to request or pay for a better local ranking, so completeness and accuracy are what you control."},
+    {"title": "Match your website to your profile", "text": "Give each service on your profile a matching page on your website that explains it in detail, with your city or service area. Use the same business name, address and phone everywhere."},
+    {"title": "Write for the follow-up questions", "text": "AI Mode users ask second and third questions about hours, pricing, specialties and who you work with. Answer those plainly on your site so the fan-out searches find you."},
+    {"title": "Build reviews that describe the work", "text": "Ask customers to mention the service they used and where. Reply to reviews. Reviews that say 'fixed our commercial walk-in cooler in Denison' give Google specific, matching detail."},
+    {"title": "Track AI Mode in Search Console", "text": "Check the generative AI performance reporting in Search Console, which covers AI Overviews and AI Mode. Also run your top customer questions in AI Mode monthly and record which businesses it names."}
+  ],
+  "checklist": [
+    "Google Business Profile verified and primary category correct",
+    "Hours, services and service areas filled in on your profile",
+    "Each listed service has a matching page on your website",
+    "Five customer-style questions tested in AI Mode, results saved",
+    "Two follow-up questions answered on your site this week",
+    "Search generative AI control confirmed as included in Search Console"
+  ],
+  "mistakes": [
+    {"title": "Treating AI Mode as a separate SEO channel", "text": "AI Mode is built on Google's Search index and ranking systems. If Google cannot index a page or show a snippet from it, AI Mode cannot use it either."},
+    {"title": "Neglecting the Business Profile", "text": "For local questions, the profile is one of the most direct business data sources Google has. An incomplete or unverified profile gives AI Mode less to work with."},
+    {"title": "Testing only one phrasing", "text": "AI Mode answers change with wording, location and follow-ups. Test several versions of each question before deciding you are or are not visible."}
+  ],
+  "faq": [
+    {"q": "Is AI Mode the same as Gemini?", "a": "No. Gemini is Google's family of AI models and also a standalone assistant app. AI Mode is a feature inside Google Search that uses Gemini models but answers from Google's Search index. You can be visible in one and not the other. See <a href=\"/kb/questions/show-up-in-gemini/\">how to get mentioned in Gemini answers</a>."},
+    {"q": "Can I pay to appear in AI Mode answers?", "a": "Not in the organic answer. Google states there is no way to request or pay for a better local ranking, and organic visibility in AI features follows its normal Search systems. Google's ad products are separate from that."},
+    {"q": "Can I opt my site out of AI Mode?", "a": "Yes. The Search generative AI control in Search Console excludes your site from AI Overviews, AI Mode and generative features in Discover. Google says the setting is not a ranking signal for other parts of Search, but you give up any visibility and traffic from those features."},
+    {"q": "Does AI Mode always get business details right?", "a": "No. Google itself says AI Mode does not always get it right and may misread web content. Keeping your profile, website and listings accurate and consistent is the best protection."}
+  ],
+  "related": ["show-up-in-google-ai-overviews", "google-business-profile-ai-answers", "show-up-in-gemini"],
+  "guides": ["how-ai-decides-what-to-recommend", "how-ai-understands-entities"],
+  "service": ["/ai-search-optimization/"],
+  "sources": [
+    {"label": "Google Search Help: Get AI-powered responses with AI Mode in Google Search", "url": "https://support.google.com/websearch/answer/16011537"},
+    {"label": "Google Search Central: AI features and your website", "url": "https://developers.google.com/search/docs/appearance/ai-features"},
+    {"label": "Google Business Profile Help: Tips to improve your local ranking on Google", "url": "https://support.google.com/business/answer/7091"},
+    {"label": "Search Console Help: Search generative AI control", "url": "https://support.google.com/webmasters/answer/16908024"}
+  ]
+}

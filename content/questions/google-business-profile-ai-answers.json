@@ -1,0 +1,141 @@
+{
+  "slug": "google-business-profile-ai-answers",
+  "question": "Does my Google Business Profile affect AI answers?",
+  "seo_title": "Does Google Business Profile Affect AI Answers?",
+  "meta_description": "Yes. Google says Business Profiles help businesses show in AI responses. Here is how your profile feeds AI Overviews, AI Mode and Maps, and what to fix first.",
+  "answer": "Yes, especially on Google. Google says Business Profiles can help your products and services show up in its AI responses, and AI Overviews, AI Mode and Ask Maps draw on local business data like your categories, hours, address and reviews. Other assistants, such as ChatGPT, don't say they read your profile directly, so your website and other listings need to match it.",
+  "tldr": [
+    "Google's own documentation says Google Business Profiles can help a business be visible in AI responses and regular Search results.",
+    "Ask Maps ranks local results by relevance, distance and prominence, the same three factors Google uses for local search.",
+    "ChatGPT and other non-Google assistants build answers from the web, so the facts on your profile need to match your website and other listings.",
+    "Wrong hours, a vague primary category or unanswered reviews can quietly cost you AI mentions.",
+    "You can't pay Google for a better local ranking, so accuracy and real customer reviews are the levers you control."
+  ],
+  "intro": [
+    "When someone asks Google \"who's a good HVAC company near me that does weekend repairs,\" the answer increasingly comes from an AI summary, not a list of ten links. For local businesses, the data behind that summary is mostly the same data that runs Google Maps, and your Business Profile is the part of it you control.",
+    "That makes your profile one of the fastest, cheapest places to work on AI visibility. It is also one of the most neglected: many profiles were set up years ago and never touched again."
+  ],
+  "sections": [
+    {
+      "heading": "How your profile feeds Google's AI answers",
+      "paragraphs": [
+        "Google's guidance for site owners on AI features says generative AI responses can include information about local businesses, and that Google Business Profiles can help your products and services show up in both AI responses and other Search results. AI Overviews and AI Mode also retrieve pages through Google's core ranking systems, so your website and your profile work together.",
+        "Inside Google Maps, Ask Maps lets people ask questions in plain language and get an AI response. Google says its local results are ranked by relevance, distance and prominence. Those are the same three factors Google lists for local search, which means the work that helps you in the map pack also helps you in Ask Maps."
+      ],
+      "bullets": [
+        "Relevance: how well your profile matches the request (categories, services, description).",
+        "Distance: how far you are from the person searching, which you can't change.",
+        "Prominence: how well known you are, including reviews and links from other websites."
+      ]
+    },
+    {
+      "heading": "What about ChatGPT, Gemini and other assistants?",
+      "paragraphs": [
+        "ChatGPT doesn't say it reads Google Business Profiles directly. OpenAI says ChatGPT search pulls from the web and sometimes partners with third-party search providers, and its help pages name Bing as one of them. So for ChatGPT, the facts that matter live on your website, your Bing Places listing, directories and review sites.",
+        "That's why consistency matters. If your profile says you close at 6, your website says 5 and Yelp says 7, an assistant has three answers to choose from. Make your Business Profile the master record, then copy the same name, address, phone, hours and service list everywhere else."
+      ]
+    },
+    {
+      "heading": "Which profile details matter most",
+      "paragraphs": [
+        "Think about the questions people ask an assistant: \"open now,\" \"does emergency calls,\" \"good with older homes,\" \"takes insurance.\" An AI tool can only answer those for you if the details exist somewhere it can read. Your primary category, your services list, your hours and the words customers use in reviews all supply that detail.",
+        "Reviews do double duty. Google lists reviews as part of prominence, and the text of a review often carries the specific phrases (\"fixed our 1950s wiring\") that match a long, detailed AI question. For more on that, see <a href=\"/kb/questions/do-reviews-affect-ai-recommendations/\">how reviews affect AI recommendations</a>."
+      ]
+    }
+  ],
+  "steps_title": "How to tune your Google Business Profile for AI answers: 5 steps",
+  "steps": [
+    {
+      "title": "Verify and claim the profile",
+      "text": "Google says verification makes a business more likely to appear in results. If you can't edit your profile today, fix access first, before anything else."
+    },
+    {
+      "title": "Pick the most specific category",
+      "text": "Your primary category is one of the strongest relevance signals. Choose the narrowest one that fits (\"Water damage restoration service\" rather than \"Contractor\") and add secondary categories only for work you really do."
+    },
+    {
+      "title": "List services in customer words",
+      "text": "Add each service you want to be recommended for, using the phrases customers say out loud. Fill in the business description with who you serve, where, and what makes you different, in plain sentences."
+    },
+    {
+      "title": "Make hours and attributes exact",
+      "text": "Set regular hours, holiday hours and attributes like wheelchair access or online appointments. \"Open now\" and \"weekend\" questions depend on this data being right."
+    },
+    {
+      "title": "Build a steady review habit",
+      "text": "Ask every happy customer for a review and reply to each one. A steady flow of recent, detailed reviews helps prominence and gives AI tools real details to quote."
+    }
+  ],
+  "checklist": [
+    "Confirm you can sign in and edit your Business Profile.",
+    "Review and accept or discard any pending Google updates to your profile.",
+    "Check that your primary category is the most specific one available.",
+    "Add holiday hours for the next three months.",
+    "Make sure name, address, phone and hours match your website exactly.",
+    "Update your Bing Places listing to match your Google profile.",
+    "Reply to every review from the last 90 days.",
+    "Ask Google and ChatGPT a question a customer would ask and note whether you appear."
+  ],
+  "mistakes": [
+    {
+      "title": "Ignoring Google updates",
+      "text": "Google may change your profile based on user reports and other sources. If you never review those updates, wrong hours or a wrong phone number can sit there for months and feed AI answers."
+    },
+    {
+      "title": "Stuffing keywords into the name",
+      "text": "Adding \"Best Plumber Dallas\" to your business name breaks Google's guidelines and can get the profile suspended. Use your real name and put services in the services list."
+    },
+    {
+      "title": "Treating Google as the only listing",
+      "text": "Assistants outside Google read other sources. A perfect Google profile with a stale Bing listing and an old website still sends mixed signals."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Can I pay Google to show up in AI Overviews or Ask Maps?",
+      "a": "No. Google says there's no way to request or pay for a better local ranking, and that payment doesn't influence Ask Maps results. Paid Google ads are labeled separately from these answers."
+    },
+    {
+      "q": "Does a service-area business without a storefront still benefit?",
+      "a": "Yes. Service-area businesses can hide their address and list the areas they serve. Relevance and prominence still apply, so categories, services and reviews matter just as much."
+    },
+    {
+      "q": "Do photos help with AI answers?",
+      "a": "Google recommends photos to show what you offer, and they help people choose you once you appear. There's no official statement that photos change AI answers directly, so treat them as a conversion step, not a ranking trick."
+    },
+    {
+      "q": "How fast do profile changes show up in AI answers?",
+      "a": "Edits to the profile itself often go live quickly once Google approves them, but AI answers can take longer to reflect them. Re-test with the same questions every week or two rather than expecting an overnight change."
+    }
+  ],
+  "related": [
+    "show-up-in-google-ai-overviews",
+    "what-is-google-ai-mode",
+    "do-reviews-affect-ai-recommendations"
+  ],
+  "guides": [
+    "how-ai-understands-entities",
+    "reviews-and-reputation"
+  ],
+  "service": [
+    "/entity-optimization/"
+  ],
+  "sources": [
+    {
+      "label": "Google Search Central: AI features and your website",
+      "url": "https://developers.google.com/search/docs/appearance/ai-features"
+    },
+    {
+      "label": "Google Business Profile Help: Tips to improve your local ranking on Google",
+      "url": "https://support.google.com/business/answer/7091"
+    },
+    {
+      "label": "Google Maps Help: Ask questions in Google Maps",
+      "url": "https://support.google.com/maps/answer/16842041"
+    },
+    {
+      "label": "Google Business Profile Help: Manage Google updates",
+      "url": "https://support.google.com/business/answer/3480441"
+    }
+  ]
+}

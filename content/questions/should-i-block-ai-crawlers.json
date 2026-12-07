@@ -1,0 +1,142 @@
+{
+  "slug": "should-i-block-ai-crawlers",
+  "question": "Should I block AI crawlers like GPTBot from my website?",
+  "seo_title": "Should I Block GPTBot and Other AI Crawlers?",
+  "meta_description": "Blocking GPTBot only opts you out of OpenAI training. Block the wrong bot and you vanish from ChatGPT search or Google. Here is which crawlers to allow.",
+  "answer": "If you want AI tools to recommend you, don't block the crawlers that power AI search: OAI-SearchBot, Googlebot, Bingbot, PerplexityBot and Claude-SearchBot. Blocking GPTBot is a separate choice. OpenAI says it only opts your content out of model training and doesn't remove you from ChatGPT search. Google-Extended works the same way for Gemini and doesn't affect Google Search or AI Overviews.",
+  "tldr": [
+    "AI companies run different crawlers for training, for search and for live user requests, and each one can be blocked on its own.",
+    "OAI-SearchBot decides whether you can appear in ChatGPT search answers; GPTBot only covers training.",
+    "Google-Extended doesn't affect Google Search, AI Overviews or AI Mode; those are controlled through Googlebot, snippet rules and a Search Console setting.",
+    "Many sites block AI search bots by accident through a firewall or CDN bot setting, not robots.txt.",
+    "For most businesses that want customers from AI, the right setup is to allow search crawlers and decide on training bots as a separate business choice."
+  ],
+  "intro": [
+    "A lot of website owners added \"block AI bots\" rules in the last two years, often with one click in a hosting or security dashboard. Some of those rules also block the bots that decide whether you show up when someone asks ChatGPT or Perplexity for a recommendation.",
+    "The fix is to stop thinking about \"AI crawlers\" as one group. Each company now separates training from search, and the choice you make for one doesn't have to match the other."
+  ],
+  "sections": [
+    {
+      "heading": "Which AI crawlers do what",
+      "paragraphs": [
+        "Here's what each company says its crawlers are for, based on their own documentation. The robots.txt name is shown first."
+      ],
+      "bullets": [
+        "GPTBot (OpenAI): collects content to train OpenAI's foundation models. Blocking it is a training opt-out.",
+        "OAI-SearchBot (OpenAI): surfaces sites in ChatGPT search. OpenAI says sites that block it won't appear in ChatGPT search answers, though they can still show as navigational links.",
+        "ChatGPT-User (OpenAI): visits a page when a user asks ChatGPT to. It doesn't crawl automatically, and OpenAI says robots.txt rules may not apply to it.",
+        "Google-Extended (Google): a robots.txt token, not a separate bot. It controls use of your content for Gemini training and grounding outside Search. Google says it doesn't affect inclusion or ranking in Google Search.",
+        "PerplexityBot (Perplexity): surfaces and links sites in Perplexity's search results. Perplexity says it isn't used to train AI models.",
+        "ClaudeBot and Claude-SearchBot (Anthropic): ClaudeBot collects content that may be used for training; Claude-SearchBot indexes pages to improve Claude's search results. Anthropic says its bots honor robots.txt."
+      ]
+    },
+    {
+      "heading": "Google and Bing: the crawlers you should never block",
+      "paragraphs": [
+        "Googlebot is the crawler behind Google Search, and Google says AI Overviews and AI Mode retrieve pages from its Search index. Block Googlebot and you disappear from both. If you want to limit how Google's AI features use a page, Google offers page-level tools (nosnippet, max-snippet, data-nosnippet) and a Search generative AI control in Search Console. Each of these trades away visibility, so use them only for content you truly want kept out.",
+        "Bingbot matters more than many owners realize. OpenAI says ChatGPT search sometimes partners with third-party search providers, and its help pages name Bing as one of them. Blocking Bingbot removes you from Bing and may weaken your presence in ChatGPT search as well."
+      ]
+    },
+    {
+      "heading": "When blocking training bots makes sense",
+      "paragraphs": [
+        "Blocking GPTBot, ClaudeBot or Google-Extended is a reasonable choice if your content is your product: paid courses, original research, premium articles, proprietary pricing tools. For a local service business, the case is weaker. Your site mostly says who you are, what you do and where, and that's information you want AI systems to know.",
+        "Either way, it's a business decision, not a visibility fix. No official source says allowing training bots improves your placement in AI answers, so don't open them up expecting more recommendations."
+      ]
+    }
+  ],
+  "steps_title": "How to set up AI crawler access: 5 steps",
+  "steps": [
+    {
+      "title": "Read your current robots.txt",
+      "text": "Open yourdomain.com/robots.txt and list every User-agent line that has \"Disallow: /\". Look for OAI-SearchBot, Bingbot, PerplexityBot or a blanket \"User-agent: *\" block."
+    },
+    {
+      "title": "Check your firewall and CDN settings",
+      "text": "Many hosts and CDNs have an \"AI bots\" or \"bot fight\" switch that blocks crawlers before robots.txt is ever read. OpenAI says your host or CDN must allow traffic from its published search bot IP addresses for you to be eligible for ChatGPT search."
+    },
+    {
+      "title": "Allow the search crawlers",
+      "text": "Make sure Googlebot, Bingbot, OAI-SearchBot, PerplexityBot and Claude-SearchBot can reach your public pages. Keep private areas like /wp-admin/ or customer portals blocked for everyone."
+    },
+    {
+      "title": "Decide on training bots separately",
+      "text": "If you want to opt out of training, add Disallow rules only for GPTBot, ClaudeBot and Google-Extended. For example, a \"User-agent: GPTBot\" line followed by \"Disallow: /\" blocks training while leaving OAI-SearchBot untouched."
+    },
+    {
+      "title": "Test and watch your logs",
+      "text": "After changes, check your server or CDN logs for visits from OAI-SearchBot and Bingbot over the next few weeks. In Bing Webmaster Tools and Google Search Console, confirm there are no crawl errors on your key pages."
+    }
+  ],
+  "checklist": [
+    "Open your robots.txt and note every Disallow rule.",
+    "Confirm Googlebot and Bingbot are not blocked anywhere.",
+    "Confirm OAI-SearchBot and PerplexityBot are allowed.",
+    "Check your CDN or security plugin for an AI bot blocking switch.",
+    "Decide, in writing, whether you want to opt out of AI training.",
+    "Make sure no important page uses noindex or nosnippet by mistake.",
+    "Recheck robots.txt after every site migration or plugin update."
+  ],
+  "mistakes": [
+    {
+      "title": "One switch for all AI bots",
+      "text": "Security tools that block \"AI crawlers\" as a group often catch search bots too. You end up opted out of ChatGPT search without knowing it."
+    },
+    {
+      "title": "Thinking Google-Extended hides you from AI Overviews",
+      "text": "It doesn't. Google says Google-Extended has no effect on Search, and AI Overviews and AI Mode are governed by Googlebot, snippet controls and Search Console settings."
+    },
+    {
+      "title": "Relying on robots.txt for private content",
+      "text": "robots.txt is a request, not a lock, and user-initiated fetchers like ChatGPT-User may not follow it. Anything truly private belongs behind a login."
+    }
+  ],
+  "faq": [
+    {
+      "q": "If I block GPTBot, will ChatGPT stop recommending me?",
+      "a": "Not according to OpenAI. Its documentation says each crawler setting is independent, so you can block GPTBot to opt out of training while allowing OAI-SearchBot so you can still appear in ChatGPT search."
+    },
+    {
+      "q": "Does blocking Google-Extended remove me from Gemini?",
+      "a": "It limits how Google uses your content to train Gemini models and to ground answers in products outside Search. Google says it doesn't change your inclusion or ranking in Google Search, so your Search presence, including AI Overviews, isn't affected by it."
+    },
+    {
+      "q": "Do I need an llms.txt file instead?",
+      "a": "No. llms.txt is a proposal, not an adopted standard, and it doesn't control crawler access. robots.txt and your firewall settings are what decide which bots can reach your pages. See <a href=\"/kb/questions/what-is-llms-txt/\">what an llms.txt file is</a>."
+    },
+    {
+      "q": "Will blocking AI crawlers reduce my server load?",
+      "a": "It can, if training crawlers are visiting heavily. Check your logs first. If a bot is causing real load, block that specific bot rather than every AI-related user agent."
+    }
+  ],
+  "related": [
+    "get-recommended-by-chatgpt",
+    "what-is-llms-txt",
+    "check-if-ai-mentions-my-business"
+  ],
+  "guides": [
+    "what-is-ai-search-optimization",
+    "ai-search-vs-traditional-seo"
+  ],
+  "service": [
+    "/ai-visibility-audit/"
+  ],
+  "sources": [
+    {
+      "label": "OpenAI: Overview of OpenAI crawlers",
+      "url": "https://developers.openai.com/api/docs/bots"
+    },
+    {
+      "label": "Google: Overview of the Google-Extended token",
+      "url": "https://developers.google.com/crawling/docs/google-extended"
+    },
+    {
+      "label": "Google Search Central: Controlling how your content is used in generative AI",
+      "url": "https://developers.google.com/search/docs/fundamentals/gen-ai-controls"
+    },
+    {
+      "label": "Perplexity: Perplexity crawlers",
+      "url": "https://docs.perplexity.ai/guides/bots"
+    }
+  ]
+}

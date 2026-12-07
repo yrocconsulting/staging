@@ -1,0 +1,136 @@
+{
+  "slug": "what-is-llms-txt",
+  "question": "What is an llms.txt file, and does my website need one?",
+  "seo_title": "What Is llms.txt, and Does Your Website Need One?",
+  "meta_description": "llms.txt is a proposed Markdown file that guides AI agents to a site's key content. Google Search ignores it. Here is when it is worth adding, and when not.",
+  "answer": "An llms.txt file is a short Markdown file at your site's root (yoursite.com/llms.txt) that summarizes your site and links to its most useful pages for AI tools. It is a proposal from llmstxt.org, not an adopted standard. Google says Google Search ignores it, so most business websites do not need one. It costs little to add, but it will not get you recommended.",
+  "tldr": [
+    "llms.txt is a proposed format, published in 2024 at llmstxt.org, for giving AI agents a concise guide to a website.",
+    "It is not an official web standard, and none of the major AI search platforms documents using it to choose which businesses to recommend.",
+    "Google says Google Search, including AI Overviews and AI Mode, ignores llms.txt files, and adding one neither helps nor hurts.",
+    "It is most useful for software documentation, where coding tools read it to find the right pages.",
+    "For a local or service business, crawlable pages, accurate profiles and reviews matter far more."
+  ],
+  "intro": [
+    "If you have read about AI search, someone has probably told you to add an llms.txt file. It sounds like robots.txt for AI, and some vendors sell it as a must-have. The reality is more modest.",
+    "This page explains what the file is, what the official sources say about it, and how to decide in five minutes whether your site should have one."
+  ],
+  "sections": [
+    {
+      "heading": "What an llms.txt file actually is",
+      "paragraphs": [
+        "The llms.txt proposal was published by Jeremy Howard in September 2024 and describes itself as \"a proposal to standardise on using an /llms.txt file to provide information to help agents use a website.\" The idea is that web pages are full of navigation, ads and scripts, so AI agents benefit from one clean file that points them to the pages that matter.",
+        "The format is plain Markdown. The only required part is a top heading with the site or project name. The proposal then suggests a one-line summary in a blockquote, optional notes and sections of links to detailed pages, each with a short description. It also proposes offering clean Markdown copies of key pages at the same address with .md added."
+      ],
+      "bullets": []
+    },
+    {
+      "heading": "How it differs from robots.txt and a sitemap",
+      "paragraphs": [
+        "These three files are often confused. They do different jobs:"
+      ],
+      "bullets": [
+        "robots.txt: tells crawlers what they may and may not fetch. Crawlers such as Googlebot, Bingbot and OAI-SearchBot follow it. This one directly affects AI search visibility.",
+        "sitemap.xml: lists your pages so search engines can find them. Google and Bing use it.",
+        "llms.txt: a curated guide for AI agents. It does not grant or block access, and support depends on each tool choosing to read it."
+      ]
+    },
+    {
+      "heading": "What Google and the AI platforms say",
+      "paragraphs": [
+        "Google is direct. Its guidance on AI features says you do not need to create machine-readable files, AI text files, markup or Markdown to appear in Google Search, including its generative AI features, because Google Search itself does not use them. It adds that creating llms.txt files is fine for other services, but doing so will neither harm nor help your visibility in Google Search, as Google Search ignores them.",
+        "OpenAI's guidance for appearing in ChatGPT search is to allow OAI-SearchBot to crawl your site and make sure your host does not block OpenAI's search bot traffic. It does not mention llms.txt. The llms.txt site itself notes that the file is used most heavily for software documentation, where coding agents follow it to find API references. That is the use case where it earns its keep today."
+      ],
+      "bullets": []
+    }
+  ],
+  "steps_title": "How to decide whether you need llms.txt: 4 steps",
+  "steps": [
+    {
+      "title": "Fix crawler access first",
+      "text": "Check robots.txt and your firewall for rules that block Googlebot, Bingbot or OAI-SearchBot. That has a documented effect on AI search; llms.txt does not."
+    },
+    {
+      "title": "Ask who would read it",
+      "text": "If you publish documentation, an API or a large knowledge base that developers use with AI tools, llms.txt is worth adding. If you run a local service business, it is optional at best."
+    },
+    {
+      "title": "Keep it short and accurate",
+      "text": "If you add one, use an H1 with your business name, a one-line summary and links to your key service, about and contact pages. Every link should point to a real, current page."
+    },
+    {
+      "title": "Maintain it or skip it",
+      "text": "An outdated file that points to removed pages is worse than none. Add it to the checklist you use whenever pages change, or do not publish it."
+    }
+  ],
+  "checklist": [
+    "Open yoursite.com/robots.txt and confirm AI search crawlers are allowed.",
+    "Confirm your sitemap is submitted in Google Search Console and Bing.",
+    "Decide whether developers or AI agents need a guide to your content.",
+    "If yes, draft an llms.txt with an H1, summary and 5 to 15 key links.",
+    "Check that every link in the file loads and is current.",
+    "Ignore any offer that promises AI rankings from llms.txt alone."
+  ],
+  "mistakes": [
+    {
+      "title": "Treating it as an access control",
+      "text": "llms.txt does not block or allow any crawler. Use robots.txt for that."
+    },
+    {
+      "title": "Expecting rankings from it",
+      "text": "Google says it ignores the file for Search, and no AI search platform has said it uses it to rank businesses. Budget your time for pages, profiles and reviews instead."
+    },
+    {
+      "title": "Stuffing it with keywords",
+      "text": "The proposal is a concise guide, not a place for keyword lists or marketing copy. Write it the way you would brief a new employee."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is llms.txt an official standard?",
+      "a": "No. It is a proposal published at llmstxt.org and open for community input. Some sites and documentation platforms publish one, but no standards body has adopted it and major search engines have not said they use it for ranking."
+    },
+    {
+      "q": "Does ChatGPT read llms.txt?",
+      "a": "OpenAI's published guidance for appearing in ChatGPT search does not mention llms.txt. It says to allow OAI-SearchBot and make sure your host allows OpenAI's search bot IP addresses. An AI agent may still open the file if it finds it, but that is not a documented ranking factor."
+    },
+    {
+      "q": "Will an llms.txt file hurt my SEO?",
+      "a": "No. Google says creating and maintaining llms.txt files will neither harm nor help your visibility or rankings in Google Search. The only real cost is the time to keep it accurate."
+    },
+    {
+      "q": "What should a small business do instead?",
+      "a": "Make sure AI search crawlers can reach your site, give each main service its own clear page, keep your Google Business Profile complete and earn genuine reviews. These are the signals AI search tools can actually use today. Yroc's free AI Visibility Audit checks these for you."
+    }
+  ],
+  "related": [
+    "should-i-block-ai-crawlers",
+    "does-schema-help-ai-search",
+    "show-up-in-google-ai-overviews"
+  ],
+  "guides": [
+    "structured-data-and-ai",
+    "ai-search-glossary"
+  ],
+  "service": [
+    "/ai-visibility-audit/"
+  ],
+  "sources": [
+    {
+      "label": "llmstxt.org: The /llms.txt file",
+      "url": "https://llmstxt.org/"
+    },
+    {
+      "label": "Google Search Central: AI features and your website",
+      "url": "https://developers.google.com/search/docs/appearance/ai-features"
+    },
+    {
+      "label": "OpenAI Help Center: ChatGPT search",
+      "url": "https://help.openai.com/en/articles/9237897-chatgpt-search"
+    },
+    {
+      "label": "OpenAI: Overview of OpenAI Crawlers",
+      "url": "https://developers.openai.com/api/docs/bots"
+    }
+  ]
+}

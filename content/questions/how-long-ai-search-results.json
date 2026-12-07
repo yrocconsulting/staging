@@ -1,0 +1,140 @@
+{
+  "slug": "how-long-ai-search-results",
+  "question": "How long does it take to show up in AI search results?",
+  "seo_title": "How Long Does It Take to Show Up in AI Search?",
+  "meta_description": "Some AI search changes show up within days, others take months. See what controls the timing in ChatGPT, Google AI Overviews and AI Mode, and how to track it.",
+  "answer": "Anywhere from a day to several months, depending on what you change. OpenAI says unblocking its search crawler takes effect in ChatGPT search in about 24 hours, and Google says crawling a new or changed page takes a few days to a few weeks. Earning the reviews and mentions that make AI tools recommend you over competitors usually takes months, and no one can guarantee a date.",
+  "tldr": [
+    "AI search pulls from live web results, so changes to crawlable pages can appear as fast as search engines recrawl them.",
+    "OpenAI says robots.txt changes take about 24 hours to affect ChatGPT search, and Google says crawling can take a few days to a few weeks.",
+    "Being recommended over competitors depends on reputation signals, such as reviews and third-party mentions, that build over months.",
+    "What an AI model learned in training only changes when the provider trains and releases a new model, on its own schedule.",
+    "Measure progress with the same prompts each month, because single results swing from run to run."
+  ],
+  "intro": [
+    "Business owners usually ask this after they have fixed something: a new service page, a corrected address, a pile of new reviews. They want to know when ChatGPT or Google's AI will notice. The honest answer has layers, because an AI answer is built from several sources that update at very different speeds.",
+    "Once you know which layer you are changing, you can set realistic expectations and spot real progress early instead of giving up too soon."
+  ],
+  "sections": [
+    {
+      "heading": "The three speeds of AI search",
+      "paragraphs": [
+        "Think of an AI answer as drawing on three layers. Each one moves at its own pace, and you control them to different degrees."
+      ],
+      "bullets": [
+        "Access (fastest): whether search crawlers can reach your pages. OpenAI says a robots.txt change takes about 24 hours to take effect for ChatGPT search.",
+        "Live web content (days to weeks): your pages, listings and reviews as search systems find them. Google says crawling can take anywhere from a few days to a few weeks, and requesting a crawl does not guarantee inclusion.",
+        "Reputation and training (months or longer): how widely and consistently trusted sources talk about you, plus what models learned in training. These build slowly and update on schedules you do not control."
+      ]
+    },
+    {
+      "heading": "Why live results move faster than model memory",
+      "paragraphs": [
+        "When ChatGPT searches the web, OpenAI says it sends rewritten queries to search providers, reviews the results and cites sources. Google says AI Overviews and AI Mode draw on pages that are indexed and eligible to show in Google Search with a snippet. In both cases, a page that is crawled and indexed can be used in an answer soon after.",
+        "What a model knows without searching comes from its training data, which has a cutoff date. That knowledge only updates when the company trains and releases a new model. You cannot speed that up, so most practical work targets the live layer: pages, profiles, reviews and mentions that search systems read today."
+      ],
+      "bullets": []
+    },
+    {
+      "heading": "What a realistic timeline looks like",
+      "paragraphs": [
+        "A business with a solid website and a good local reputation may only need access fixes and clearer pages. Those changes can show within weeks of being recrawled. A newer business, or one in a crowded market where competitors already have strong reviews and press, is asking AI tools to change their minds. That takes sustained work across months, and results arrive gradually: first an occasional mention, then more consistent ones, then better descriptions.",
+        "Local and national scope matter too. Winning \"best electrician in Denison\" is a smaller contest than \"best electrician in Texas\". Start with the questions where the competition is thinnest and your evidence is strongest."
+      ],
+      "bullets": []
+    }
+  ],
+  "steps_title": "How to speed up your AI search results: 5 steps",
+  "steps": [
+    {
+      "title": "Remove access blocks today",
+      "text": "Check robots.txt and firewall settings for rules that block OAI-SearchBot, Googlebot or Bingbot. This is the one change that can show results within about a day."
+    },
+    {
+      "title": "Request recrawls after updates",
+      "text": "Submit important new or changed pages with URL Inspection in Google Search Console and keep your sitemap current. Use Bing Webmaster Tools for Bing as well."
+    },
+    {
+      "title": "Fix the facts everywhere at once",
+      "text": "Update your Google Business Profile, main directories and website in the same week so every source agrees. Mixed signals slow everything down."
+    },
+    {
+      "title": "Build reviews and mentions steadily",
+      "text": "Ask every happy customer for a review and pursue one or two genuine third-party mentions each month. A steady flow beats one burst."
+    },
+    {
+      "title": "Set a baseline, then check monthly",
+      "text": "Record where you stand on 10 to 20 prompts before you start, then rerun them monthly. Yroc reports this weekly for clients because trends only show over many runs."
+    }
+  ],
+  "checklist": [
+    "Confirm robots.txt allows OAI-SearchBot, Googlebot and Bingbot.",
+    "Submit your sitemap in Google Search Console and Bing Webmaster Tools.",
+    "Request indexing for your three most important pages after edits.",
+    "Make your name, address, phone and hours identical on every listing.",
+    "Write down your baseline results for 10 key prompts today.",
+    "Put a monthly check on your calendar for the next six months."
+  ],
+  "mistakes": [
+    {
+      "title": "Judging after one week",
+      "text": "Recrawling alone can take weeks. Checking too early leads people to undo changes that were working."
+    },
+    {
+      "title": "Changing everything at once, then nothing",
+      "text": "A burst of edits followed by silence makes it hard to see what helped. Make changes steadily and log the date of each one."
+    },
+    {
+      "title": "Trusting guaranteed timelines",
+      "text": "No one controls when ChatGPT or Google will mention you. Treat any promise of a fixed date or position as a red flag."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Can I pay to show up faster in AI answers?",
+      "a": "Not in the organic answer. OpenAI says ChatGPT placement is not guaranteed and ads do not influence answers, and Google says there is no way to pay for a better local ranking. Paid ads are labeled separately from the AI answer."
+    },
+    {
+      "q": "Why did I appear once and then disappear?",
+      "a": "AI answers are generated fresh each time and vary between runs, users and days. An early, occasional mention is often the first sign of progress. Consistent mentions come as your evidence across the web grows."
+    },
+    {
+      "q": "Does a new website take longer?",
+      "a": "Usually, yes. A new site has to be discovered, crawled and indexed before AI search features can use it, and it has little reputation yet. Getting listed on trusted directories and earning early reviews helps search systems find and trust it."
+    },
+    {
+      "q": "How fast do corrections to wrong information show up?",
+      "a": "Corrections on your own site and Google Business Profile can be picked up once those pages are recrawled, which Google says can take days to weeks. Wrong facts that come from a model's training data may persist until the provider releases a new model, so fixing the live sources matters most."
+    }
+  ],
+  "related": [
+    "check-if-ai-mentions-my-business",
+    "competitor-shows-up-in-ai",
+    "fix-wrong-information-in-ai"
+  ],
+  "guides": [
+    "ai-search-vs-traditional-seo",
+    "how-ai-decides-what-to-recommend"
+  ],
+  "service": [
+    "/ai-search-reporting/"
+  ],
+  "sources": [
+    {
+      "label": "OpenAI: Overview of OpenAI Crawlers",
+      "url": "https://developers.openai.com/api/docs/bots"
+    },
+    {
+      "label": "Google Search Central: Ask Google to recrawl your URLs",
+      "url": "https://developers.google.com/search/docs/crawling-indexing/ask-google-to-recrawl"
+    },
+    {
+      "label": "Google Search Central: AI features and your website",
+      "url": "https://developers.google.com/search/docs/appearance/ai-features"
+    },
+    {
+      "label": "Google Business Profile Help: Tips to improve your local ranking on Google",
+      "url": "https://support.google.com/business/answer/7091?hl=en"
+    }
+  ]
+}

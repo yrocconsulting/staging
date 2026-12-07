@@ -1,0 +1,121 @@
+{
+  "slug": "can-ai-search-bring-leads",
+  "question": "Can AI search actually bring in customers and leads?",
+  "seo_title": "Can AI Search Actually Bring In Leads?",
+  "meta_description": "Yes, AI search can bring leads, but often through mentions that never show as a click. How those leads arrive and how to measure them honestly.",
+  "answer": "Yes. AI search brings in customers when ChatGPT, Gemini, AI Overviews or AI Mode name your business or link to your site while someone is deciding who to hire. Many of those leads don't arrive as a tracked click: people see your name, then call, search for you or visit directly. Measure with referral data, Search Console's AI report and a \"how did you hear about us\" question.",
+  "tldr": [
+    "AI assistants answer buying questions like \"who should I hire,\" so being named in the answer puts you on the shortlist.",
+    "Google says visitors from its AI features may be more inclined to engage, spend more time on your site or convert.",
+    "A large share of AI-driven demand shows up as phone calls, branded searches and direct visits, not as AI referrals in analytics.",
+    "You can measure it with referral sources, Search Console's Generative AI performance report, call tracking and an intake question.",
+    "No one can guarantee AI leads, so judge results over months, not weeks."
+  ],
+  "intro": [
+    "Most business owners who ask this have heard the pitch and want proof. Fair. AI search is newer than Google ads or SEO, the tools to measure it are still catching up, and some of the loudest promises in the market are not backed by anything.",
+    "Here is the honest version: AI search does produce customers, but it produces them differently. Understanding how is the difference between seeing real results and concluding \"it doesn't work\" because one report didn't show it."
+  ],
+  "sections": [
+    {
+      "heading": "How AI search turns into a phone call",
+      "paragraphs": [
+        "Take a homeowner in McKinney whose AC quits in July. She asks ChatGPT, \"Who are the most reliable AC repair companies near McKinney that offer same-day service?\" The answer names three companies with a sentence about each. She doesn't click any links. She searches the first name on Google, sees the reviews and calls.",
+        "That lead came from AI search. In your analytics it looks like a branded Google search, and on your phone system it's just a call. This is the most common pattern for local service businesses, and it is why counting AI referral clicks alone undercounts the channel."
+      ],
+      "bullets": [
+        "Direct click: the person follows a cited link from the AI answer to your site.",
+        "Name search: they see your name and look you up on Google or Maps.",
+        "Direct contact: they call or visit the address the AI gave them.",
+        "Shortlist: they ask a follow-up comparing you with a competitor, then decide."
+      ]
+    },
+    {
+      "heading": "Are AI leads any good?",
+      "paragraphs": [
+        "Google's own guidance for site owners says its AI features can reach people who \"may be more inclined to engage with your site, spend more time with your content, or even convert.\" The logic holds beyond Google: someone who asked a detailed question and got your name as an answer has already narrowed their options.",
+        "That doesn't make every business a fit. AI search tends to pay off when customers research before they buy: professional services, home services, healthcare, B2B and higher-ticket purchases. For impulse buys, it matters less."
+      ],
+      "bullets": []
+    },
+    {
+      "heading": "How to measure AI leads without fooling yourself",
+      "paragraphs": [
+        "No single report shows the whole picture, so combine a few. In Google Search Console, the Generative AI performance report shows clicks and impressions from AI Overviews and AI Mode. In your analytics, look for referral traffic from chatgpt.com, gemini.google.com, perplexity.ai and copilot.microsoft.com. Then add the signals AI influence leaves behind: growth in branded searches, more direct visits, and callers who say they found you through an AI tool.",
+        "Track your visibility too. If you're named in more AI answers for buying-intent prompts and branded demand rises in the same period, that's a meaningful signal even when referral clicks stay small."
+      ],
+      "bullets": []
+    }
+  ],
+  "steps_title": "How to start getting leads from AI search: 5 steps",
+  "steps": [
+    {
+      "title": "Pick your money prompts",
+      "text": "Write down 10 to 20 questions a ready-to-buy customer would ask, such as \"best estate planning attorney in Frisco for blended families.\" These are the prompts worth winning, not general information questions."
+    },
+    {
+      "title": "Record a baseline",
+      "text": "Run those prompts in ChatGPT, Gemini and Google, and note whether you're named, who is, and what sources are cited. Save the results with the date so you can compare later."
+    },
+    {
+      "title": "Set up tracking before you change anything",
+      "text": "Add an AI referral segment in your analytics, open the Generative AI performance report in Search Console, and add \"ChatGPT or another AI tool\" to your \"how did you hear about us\" options. Train whoever answers the phone to ask."
+    },
+    {
+      "title": "Fix the pages AI would cite",
+      "text": "Make sure each core service has a page that clearly states what you do, where, for whom and what it costs, with reviews and proof. Vague pages rarely get named."
+    },
+    {
+      "title": "Review results quarterly",
+      "text": "Compare visibility, AI referrals, branded searches and self-reported sources every quarter. Yroc reports these side by side for clients because any one of them alone gives a misleading picture."
+    }
+  ],
+  "checklist": [
+    "List 10 buying-intent prompts for your business",
+    "Save today's AI answers for those prompts",
+    "Create an analytics segment for AI referral sources",
+    "Open Search Console's Generative AI performance report",
+    "Add an AI option to your intake or contact form",
+    "Ask phone leads how they found you",
+    "Note your current branded search volume in Search Console"
+  ],
+  "mistakes": [
+    {
+      "title": "Judging by referral clicks alone",
+      "text": "Many AI-influenced customers never click a link. If you only count referrals, you will undervalue the channel and may cut work that is paying off."
+    },
+    {
+      "title": "Chasing informational prompts",
+      "text": "Being cited for \"what is a HELOC\" is nice, but being named for \"best HELOC lender in Sherman TX\" is what brings calls. Prioritize prompts with buying intent."
+    },
+    {
+      "title": "Expecting results in a month",
+      "text": "AI answers depend on what search engines have indexed and what the web says about you, which builds over time. Give it at least a few months before judging."
+    }
+  ],
+  "faq": [
+    {
+      "q": "How much traffic does AI search send compared with Google?",
+      "a": "It varies by business and changes month to month, so check your own analytics and compare AI referrals with Google organic visits. Keep in mind that the value of AI search is less about click volume and more about being named at the decision point, which often shows up as calls and branded searches rather than referrals."
+    },
+    {
+      "q": "Do clicks from AI Overviews show up separately in Google Analytics?",
+      "a": "Generally they arrive as ordinary Google organic traffic, so analytics can't separate them on its own. Search Console's Generative AI performance report is where Google breaks out AI Overviews and AI Mode clicks and impressions."
+    },
+    {
+      "q": "Which businesses get the most from AI search?",
+      "a": "Businesses whose customers research and compare before buying: law firms, medical practices, contractors, financial services, B2B providers and specialty retailers. If customers ask \"who's the best\" before they buy, AI answers matter to you."
+    },
+    {
+      "q": "Can anyone guarantee leads from ChatGPT?",
+      "a": "No. OpenAI says placement in ChatGPT search is not guaranteed, and no outside firm controls what an AI system says. Look for partners who promise measurement and effort, not specific placements."
+    }
+  ],
+  "related": ["check-if-ai-mentions-my-business", "how-long-ai-search-results", "ai-search-optimization-cost"],
+  "guides": ["how-ai-decides-what-to-recommend"],
+  "service": ["/ai-search-reporting/"],
+  "sources": [
+    {"label": "Google Search Central: Optimizing your website for generative AI features on Google Search", "url": "https://developers.google.com/search/docs/appearance/ai-features"},
+    {"label": "Search Console Help: Generative AI performance report", "url": "https://support.google.com/webmasters/answer/16984139"},
+    {"label": "OpenAI Help Center: Searching the web with ChatGPT", "url": "https://help.openai.com/en/articles/9237897-searching-the-web-with-chatgpt"}
+  ]
+}
