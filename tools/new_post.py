@@ -76,7 +76,7 @@ def featured_image(title, eyebrow, path):
     body = ImageFont.truetype(os.path.join(FONTS, 'inter-latin-500-normal.ttf'), 24)
     url = 'yrocconsulting.com'
     d.text((W - 80 - d.textlength(url, font=body), H - 56 - 44), url, font=body, fill=(170, 186, 204))
-    im.save(path, optimize=True)
+    im.save(path, 'WEBP', quality=86, method=6)  # WebP: about a third of the PNG size
 
 
 def main():
@@ -112,7 +112,7 @@ def main():
         sys.exit('Not published:\n  - ' + '\n  - '.join(problems))
 
     os.makedirs(IMG_DIR, exist_ok=True)
-    featured_image(a.title, a.eyebrow, os.path.join(IMG_DIR, slug + '.png'))
+    featured_image(a.title, a.eyebrow, os.path.join(IMG_DIR, slug + '.webp'))
     with open(os.path.join(CONTENT, 'posts', slug + '.html'), 'w', encoding='utf-8') as f:
         f.write(body + '\n')
     now = datetime.datetime.now(ZoneInfo('America/Chicago')).strftime('%Y-%m-%dT%H:%M:%S')
@@ -124,7 +124,7 @@ def main():
         'categories': [a.category],
         'tags': [t.strip() for t in a.tags.split(',') if t.strip()],
         'excerpt': a.excerpt,
-        'featured': RAW + slug + '.png',
+        'featured': RAW + slug + '.webp',
         'file': f'posts/{slug}.html',
     })
     with open(path, 'w', encoding='utf-8') as f:
