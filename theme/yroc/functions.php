@@ -19,6 +19,7 @@ require_once __DIR__ . '/inc/locations.php';
 require_once __DIR__ . '/inc/quarterly.php';
 require_once __DIR__ . '/inc/indexnow.php';
 require_once __DIR__ . '/inc/favicon.php';
+require_once __DIR__ . '/inc/webp.php';
 require_once __DIR__ . '/inc/share.php';
 require_once __DIR__ . '/inc/client-reports.php';
 require_once __DIR__ . '/inc/holiday.php';

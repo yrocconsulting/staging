@@ -65,3 +65,6 @@ small and check the affected pages right after deploying.
   on the main reputation page (between `yroc:who-we-help` markers). Never promise removal of legitimate content.
 - Favicon: `tools/make_favicon.py` draws the YROC map-pin mark into `theme/yroc/assets/img/favicon/`; `inc/favicon.php`
   outputs the tags (a Site Icon set in WordPress settings would take over). Bump `?v=` there if the icons change.
+- Images: pages serve the `<file>.webp` copy of each upload when it exists (`inc/webp.php`; og:image keeps the original).
+  SiteGround Optimizer makes copies for new uploads; yroc-wp's Go live -> make-webp step fills in any missing ones. New blog
+  featured cards are generated as WebP by `tools/new_post.py`.
