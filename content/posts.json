@@ -1028,6 +1028,23 @@
    "excerpt": "Google confirmed that regular Search, Shopping and Performance Max ads can now appear inside AI Overviews and AI Mode. Here is what it means and what to check.",
    "featured": "https://raw.githubusercontent.com/yrocconsulting/staging/main/content/blog-images/google-ads-in-ai-overviews-ai-mode.png",
    "file": "posts/google-ads-in-ai-overviews-ai-mode.html"
+  },
+  {
+   "slug": "google-december-spam-update-search-console-branded",
+   "title": "Two Google Changes That May Move Your Numbers This Month",
+   "date": "2026-12-09T06:53:47",
+   "modified": "2026-12-09T06:53:47",
+   "categories": [
+    "ai-news"
+   ],
+   "tags": [
+    "Google Search",
+    "Search Console",
+    "Google Updates"
+   ],
+   "excerpt": "Google finished a December spam update and changed how Search Console counts branded searches. Here is what each means for your business and what to do.",
+   "featured": "https://raw.githubusercontent.com/yrocconsulting/staging/main/content/blog-images/google-december-spam-update-search-console-branded.png",
+   "file": "posts/google-december-spam-update-search-console-branded.html"
   }
  ]
 }
