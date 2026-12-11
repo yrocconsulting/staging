@@ -1045,6 +1045,23 @@
    "excerpt": "Google finished a December spam update and changed how Search Console counts branded searches. Here is what each means for your business and what to do.",
    "featured": "https://raw.githubusercontent.com/yrocconsulting/staging/main/content/blog-images/google-december-spam-update-search-console-branded.png",
    "file": "posts/google-december-spam-update-search-console-branded.html"
+  },
+  {
+   "slug": "how-people-searched-2026-longer-questions",
+   "title": "Google's 2026 Search Data: Customers Now Ask Longer Questions",
+   "date": "2026-12-11T06:54:07",
+   "modified": "2026-12-11T06:54:07",
+   "categories": [
+    "ai-news"
+   ],
+   "tags": [
+    "Google Search",
+    "AI Mode",
+    "Local SEO"
+   ],
+   "excerpt": "Google says searches over 15 words tripled in 2026 and AI Mode follow-ups doubled. Here is what that means for your website and what to do this week.",
+   "featured": "https://raw.githubusercontent.com/yrocconsulting/staging/main/content/blog-images/how-people-searched-2026-longer-questions.webp",
+   "file": "posts/how-people-searched-2026-longer-questions.html"
   }
  ]
 }
