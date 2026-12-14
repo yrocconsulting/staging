@@ -1062,6 +1062,23 @@
    "excerpt": "Google says searches over 15 words tripled in 2026 and AI Mode follow-ups doubled. Here is what that means for your website and what to do this week.",
    "featured": "https://raw.githubusercontent.com/yrocconsulting/staging/main/content/blog-images/how-people-searched-2026-longer-questions.webp",
    "file": "posts/how-people-searched-2026-longer-questions.html"
+  },
+  {
+   "slug": "google-analytics-ai-overviews-report",
+   "title": "Google Analytics Now Shows Traffic From Google's AI Answers",
+   "date": "2026-12-14T06:54:22",
+   "modified": "2026-12-14T06:54:22",
+   "categories": [
+    "ai-news"
+   ],
+   "tags": [
+    "Google Analytics",
+    "AI Overviews",
+    "AI Mode"
+   ],
+   "excerpt": "A new Google Analytics report shows how often your pages appear in AI Overviews and AI Mode and how many people click. Here is how to see it this week.",
+   "featured": "https://raw.githubusercontent.com/yrocconsulting/staging/main/content/blog-images/google-analytics-ai-overviews-report.webp",
+   "file": "posts/google-analytics-ai-overviews-report.html"
   }
  ]
 }
