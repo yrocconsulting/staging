@@ -1079,6 +1079,23 @@
    "excerpt": "A new Google Analytics report shows how often your pages appear in AI Overviews and AI Mode and how many people click. Here is how to see it this week.",
    "featured": "https://raw.githubusercontent.com/yrocconsulting/staging/main/content/blog-images/google-analytics-ai-overviews-report.webp",
    "file": "posts/google-analytics-ai-overviews-report.html"
+  },
+  {
+   "slug": "google-gemini-agent-calls-local-businesses",
+   "title": "Google's Gemini Can Now Call Your Business for Customers",
+   "date": "2026-12-16T06:54:15",
+   "modified": "2026-12-16T06:54:15",
+   "categories": [
+    "ai-news"
+   ],
+   "tags": [
+    "Gemini",
+    "AI Agents",
+    "Local Business"
+   ],
+   "excerpt": "Google's new Gemini agent can call local businesses to compare quotes and book appointments for customers. Here is how it works and how to prepare your team.",
+   "featured": "https://raw.githubusercontent.com/yrocconsulting/staging/main/content/blog-images/google-gemini-agent-calls-local-businesses.webp",
+   "file": "posts/google-gemini-agent-calls-local-businesses.html"
   }
  ]
 }
