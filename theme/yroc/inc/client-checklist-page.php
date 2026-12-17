@@ -66,6 +66,10 @@ li.it.done .t{text-decoration:line-through;text-decoration-color:var(--gold);col
 .chip.o1{background:var(--navy-s);border-color:var(--navy-s);color:#fff}
 .chip.blocker{color:var(--rust);border-color:var(--rust)}
 .chip.later{color:var(--muted)}
+.chip.phase2{color:var(--muted);border-style:dashed}
+.num{font-family:Archivo,sans-serif;font-weight:700;font-size:15px;color:var(--gold-ink);font-variant-numeric:tabular-nums;min-width:1.6em}
+.flat .gh{display:none}
+.flat .route{display:none}
 .d{margin:4px 0 0;color:var(--muted);font-size:15.5px}
 .meta{font-family:Archivo,sans-serif;font-size:13px;color:var(--muted);margin-top:4px}
 .note{margin-top:8px}
@@ -118,7 +122,7 @@ li.it.done .t{text-decoration:line-through;text-decoration-color:var(--gold);col
 const API=<?php echo wp_json_encode( $api ); ?>;
 const OWNERS=<?php echo wp_json_encode( array_values( $owners ) ); ?>;
 const MULTI=OWNERS.length>1;
-const PRI={blocker:"Priority",launch:"Before launch",later:"After launch"};
+const PRI={blocker:"Priority",launch:"Before launch",later:"After launch",phase2:"Phase 2"};
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 let GROUPS=[],items=[],own="all",onlyBlock=false,hideDone=false,loaded=false;
 const $=id=>document.getElementById(id);
@@ -127,6 +131,7 @@ const oc=o=>"o"+Math.max(0,OWNERS.indexOf(o));
 const p2=id=>(GROUPS.find(g=>g.id===id)||{}).p2;
 
 function render(){
+  const FLAT=GROUPS.length===1;document.body.classList.toggle("flat",FLAT);
   const open=items.filter(i=>!i.done);
   $("fBlock").textContent=open.filter(i=>i.priority==="blocker"&&!p2(i.group)).length;
   $("fO0").textContent=open.filter(i=>i.owner===OWNERS[0]&&!p2(i.group)).length;
@@ -143,11 +148,11 @@ function render(){
     if(!shown.length&&(own!=="all"||onlyBlock||hideDone))return "";
     const rows=shown.map(i=>`<li class="it${i.done?" done":""}" data-id="${esc(i.id)}">
       <label class="ck"><input type="checkbox" ${i.done?"checked":""} aria-label="${esc(i.title)}"></label>
-      <div><div class="row1"><span class="t">${esc(i.title)}</span>${MULTI?`<span class="chip ${oc(i.owner)}">${esc(i.owner)}</span>`:""}${i.priority?`<span class="chip ${esc(i.priority)}">${esc(PRI[i.priority]||i.priority)}</span>`:""}</div>
+      <div><div class="row1">${FLAT?`<span class="num">${all.indexOf(i)+1}.</span>`:""}<span class="t">${esc(i.title)}</span>${MULTI?`<span class="chip ${oc(i.owner)}">${esc(i.owner)}</span>`:""}${i.priority?`<span class="chip ${esc(i.priority)}">${esc(PRI[i.priority]||i.priority)}</span>`:""}</div>
       ${i.detail?`<p class="d">${esc(i.detail)}</p>`:""}
       ${i.done&&i.doneAt?`<div class="meta">Done ${esc(i.doneAt)}</div>`:""}
       <div class="note"><textarea rows="1" placeholder="Add a note: who has it, what's it waiting on…" aria-label="Note for ${esc(i.title)}">${esc(i.note)}</textarea></div></div></li>`).join("");
-    const add=`<form class="addf" data-g="${esc(g.id)}"><input placeholder="Add an item to ${esc(g.n.toLowerCase())}" aria-label="New item"><select aria-label="Owner"${MULTI?"":" hidden"}>${OWNERS.map(o=>`<option${o===g.o?" selected":""}>${esc(o)}</option>`).join("")}</select><button>Add</button></form>`;
+    const add=`<form class="addf" data-g="${esc(g.id)}"><input placeholder="${FLAT?"Add an item to the end of the list":"Add an item to "+esc(g.n.toLowerCase())}" aria-label="New item"><select aria-label="Owner"${MULTI?"":" hidden"}>${OWNERS.map(o=>`<option${o===g.o?" selected":""}>${esc(o)}</option>`).join("")}</select><button>Add</button></form>`;
     const d=all.filter(i=>i.done).length;
     return `<section class="g" id="${esc(g.id)}"><div class="gh"><h2>${esc(g.n)}</h2><span class="cnt">${d} of ${all.length} done</span><p>${esc(g.p)}</p></div><ul class="items">${rows}</ul>${add}</section>`;
   }).join("");

@@ -59,7 +59,7 @@ function yroc_checklist_clean_item( $it, $c ) {
 		'id'       => preg_replace( '/[^A-Za-z0-9_-]/', '', (string) ( $it['id'] ?? '' ) ),
 		'group'    => in_array( $it['group'] ?? '', $groups, true ) ? $it['group'] : $groups[0],
 		'owner'    => in_array( $it['owner'] ?? '', $c['owners'], true ) ? $it['owner'] : $c['owners'][0],
-		'priority' => in_array( $it['priority'] ?? '', array( 'blocker', 'launch', 'later' ), true ) ? $it['priority'] : 'launch',
+		'priority' => in_array( $it['priority'] ?? '', array( 'blocker', 'launch', 'later', 'phase2' ), true ) ? $it['priority'] : 'launch',
 		'title'    => mb_substr( sanitize_text_field( (string) ( $it['title'] ?? '' ) ), 0, 200 ),
 		'detail'   => mb_substr( sanitize_textarea_field( (string) ( $it['detail'] ?? '' ) ), 0, 1000 ),
 		'done'     => ! empty( $it['done'] ),
@@ -205,6 +205,34 @@ add_action( 'rest_api_init', function () {
 				$owners = array_values( array_filter( array_map( 'sanitize_text_field', (array) $p['owners'] ) ) );
 				if ( $owners ) {
 					$c['owners'] = $owners;
+				}
+			}
+			if ( isset( $p['groups'] ) && is_array( $p['groups'] ) && $p['groups'] ) {
+				$c['groups'] = array();
+				foreach ( $p['groups'] as $g ) {
+					$c['groups'][] = array(
+						'id'    => sanitize_key( (string) ( $g['id'] ?? '' ) ),
+						'n'     => sanitize_text_field( (string) ( $g['n'] ?? '' ) ),
+						'o'     => sanitize_text_field( (string) ( $g['o'] ?? $c['owners'][0] ) ),
+						'p'     => sanitize_text_field( (string) ( $g['p'] ?? '' ) ),
+						'phase' => '',
+						'p2'    => ! empty( $g['p2'] ),
+					);
+				}
+			}
+			foreach ( (array) ( $p['item_patches'] ?? array() ) as $patch ) {
+				$id = preg_replace( '/[^A-Za-z0-9_-]/', '', (string) ( $patch['id'] ?? '' ) );
+				if ( ! isset( $c['items'][ $id ] ) ) {
+					continue;
+				}
+				if ( isset( $patch['group'] ) ) {
+					$c['items'][ $id ]['group'] = sanitize_key( (string) $patch['group'] );
+				}
+				if ( isset( $patch['order'] ) ) {
+					$c['items'][ $id ]['order'] = (int) $patch['order'];
+				}
+				if ( isset( $patch['priority'] ) && in_array( $patch['priority'], array( 'blocker', 'launch', 'later', 'phase2' ), true ) ) {
+					$c['items'][ $id ]['priority'] = $patch['priority'];
 				}
 			}
 			if ( isset( $p['keep_groups'] ) ) {
