@@ -68,3 +68,7 @@ small and check the affected pages right after deploying.
 - Images: pages serve the `<file>.webp` copy of each upload when it exists (`inc/webp.php`; og:image keeps the original).
   SiteGround Optimizer makes copies for new uploads; yroc-wp's Go live -> make-webp step fills in any missing ones. New blog
   featured cards are generated as WebP by `tools/new_post.py`.
+- Client checklists: `yrocconsulting.com/checklists/<token>/` (`inc/client-checklists.php` + `client-checklist-page.php`).
+  Stored in WordPress options, no login: anyone with the link can tick, note and add items. Links are listed under
+  Tools > Client checklists in wp-admin. Checklist content is client data: never commit it to this (public) repo; new
+  checklists are created through the one-time import endpoint, whose key is not stored anywhere in the repo.
