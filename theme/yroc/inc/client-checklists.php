@@ -3,14 +3,14 @@
  * Client checklists at yrocconsulting.com/checklists/<token>/ (for example a website launch punch list).
  * Anyone with the link can tick items, add notes and add items; there is no login. Private: noindex, never cached,
  * no referrer. Each checklist is stored in the option yroc_checklist_<slug>; its link is listed under
- * Tools > Client checklists in wp-admin. Checklists are created once through the import endpoint, which needs a
- * key whose SHA-256 is YROC_CHECKLIST_IMPORT_HASH (the key itself is never stored in the code or the repo).
+ * Tools > Client checklists in wp-admin. Checklists are created (import) and reshaped (update) through endpoints that
+ * need a key whose SHA-256 is YROC_CHECKLIST_IMPORT_HASH (the key itself is never stored in the code or the repo).
  */
 if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-const YROC_CHECKLIST_IMPORT_HASH = 'e9c98f9ef935ba1fbed8cda1f73d55a716b9ed87132fc7f4c9fc01a436e419a9';
+const YROC_CHECKLIST_IMPORT_HASH = '188d3c6cbd1c62f5fbe937d32a8f71125682b1ef5ab6f14ee1d5c7d0d7dcd567';
 const YROC_CHECKLIST_MAX_ITEMS   = 400;
 
 function yroc_checklist_index() {
@@ -176,6 +176,51 @@ add_action( 'rest_api_init', function () {
 				return $res;
 			},
 		),
+	) );
+
+	// Reshape an existing checklist: replace its texts, owners and sections, and drop items whose owner or section is gone.
+	register_rest_route( 'yroc/v1', '/checklists/update', array(
+		'methods'             => 'POST',
+		'permission_callback' => function ( WP_REST_Request $r ) {
+			$key = (string) ( $r->get_json_params()['key'] ?? '' );
+			return '' !== $key && hash_equals( YROC_CHECKLIST_IMPORT_HASH, hash( 'sha256', $key ) );
+		},
+		'callback'            => function ( WP_REST_Request $r ) {
+			$p = $r->get_json_params();
+			$c = get_option( 'yroc_checklist_' . sanitize_key( (string) ( $p['slug'] ?? '' ) ) );
+			if ( ! is_array( $c ) ) {
+				return new WP_Error( 'not_found', 'No such checklist', array( 'status' => 404 ) );
+			}
+			foreach ( array( 'title', 'heading' ) as $f ) {
+				if ( isset( $p[ $f ] ) ) {
+					$c[ $f ] = sanitize_text_field( (string) $p[ $f ] );
+				}
+			}
+			foreach ( array( 'lede', 'keynote' ) as $f ) {
+				if ( isset( $p[ $f ] ) ) {
+					$c[ $f ] = sanitize_textarea_field( (string) $p[ $f ] );
+				}
+			}
+			if ( isset( $p['owners'] ) ) {
+				$owners = array_values( array_filter( array_map( 'sanitize_text_field', (array) $p['owners'] ) ) );
+				if ( $owners ) {
+					$c['owners'] = $owners;
+				}
+			}
+			if ( isset( $p['keep_groups'] ) ) {
+				$keep        = array_map( 'sanitize_key', (array) $p['keep_groups'] );
+				$c['groups'] = array_values( array_filter( $c['groups'], function ( $g ) use ( $keep ) {
+					return in_array( $g['id'], $keep, true );
+				} ) );
+			}
+			$groups     = wp_list_pluck( $c['groups'], 'id' );
+			$before     = count( $c['items'] );
+			$c['items'] = array_filter( $c['items'], function ( $i ) use ( $c, $groups ) {
+				return in_array( $i['owner'], $c['owners'], true ) && in_array( $i['group'], $groups, true );
+			} );
+			yroc_checklist_save( $c );
+			return array( 'url' => yroc_checklist_url( $c ), 'items' => count( $c['items'] ), 'removed' => $before - count( $c['items'] ) );
+		},
 	) );
 
 	// One-time creation of a checklist. Needs the import key; refuses to overwrite an existing checklist.

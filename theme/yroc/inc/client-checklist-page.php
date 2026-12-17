@@ -8,6 +8,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 $owners = $c['owners'];
+$multi  = count( $owners ) > 1;
 ?><!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="robots" content="noindex, nofollow"><meta name="referrer" content="no-referrer">
@@ -30,7 +31,7 @@ h1{font-size:clamp(34px,4.6vw,52px);line-height:1.04;letter-spacing:-.025em;marg
 .fig b{display:block;font-family:Archivo,sans-serif;font-size:clamp(30px,3.6vw,42px);line-height:1;font-weight:800;color:var(--navy);font-variant-numeric:tabular-nums}
 .fig.bl b{color:var(--rust)}
 .fig span{font-size:14px;color:var(--muted)}
-.route{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px;margin-top:28px}
+.route{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:6px;margin-top:28px}
 .st{background:var(--paper);border:1px solid var(--line);padding:12px 12px 10px;text-decoration:none;color:inherit;display:flex;flex-direction:column;gap:6px;position:relative}
 .st:hover{border-color:var(--navy)}
 .st small{font-family:Archivo,sans-serif;font-size:12px;font-weight:700;color:var(--gold-ink)}
@@ -89,17 +90,22 @@ li.it.done .t{text-decoration:line-through;text-decoration-color:var(--gold);col
       <p class="lede"><?php echo esc_html( $c['lede'] ); ?></p>
     </div>
     <div class="figs" aria-live="polite">
-      <div class="fig bl"><b id="fBlock">–</b><span>launch blockers open</span></div>
+      <div class="fig bl"><b id="fBlock">–</b><span>priority items open</span></div>
+      <?php if ( $multi ) : ?>
       <div class="fig"><b id="fO0">–</b><span>open for <?php echo esc_html( $owners[0] ); ?></span></div>
-      <div class="fig"><b id="fO1">–</b><span>open for <?php echo esc_html( $owners[1] ?? $owners[0] ); ?></span></div>
+      <div class="fig"><b id="fO1">–</b><span>open for <?php echo esc_html( $owners[1] ); ?></span></div>
+      <?php else : ?>
+      <div class="fig"><b id="fO0">–</b><span>open in total</span></div>
+      <div class="fig"><b id="fDone">–</b><span>done</span></div>
+      <?php endif; ?>
     </div>
   </div>
   <nav class="route" id="route" aria-label="Sections"></nav>
   <div class="tools" role="group" aria-label="Filters">
-    <button type="button" data-own="all" aria-pressed="true">Everyone</button>
+    <?php if ( $multi ) : ?><button type="button" data-own="all" aria-pressed="true">Everyone</button>
     <?php foreach ( $owners as $o ) : ?><button type="button" data-own="<?php echo esc_attr( $o ); ?>" aria-pressed="false"><?php echo esc_html( $o ); ?></button>
-    <?php endforeach; ?>
-    <button type="button" id="bBlock" aria-pressed="false">Blockers only</button>
+    <?php endforeach; ?><?php endif; ?>
+    <button type="button" id="bBlock" aria-pressed="false">Priority only</button>
     <button type="button" id="bOpen" aria-pressed="false">Hide done</button>
     <span class="sp"></span><span class="status" id="status">Loading the checklist…</span>
   </div>
@@ -111,7 +117,8 @@ li.it.done .t{text-decoration:line-through;text-decoration-color:var(--gold);col
 {
 const API=<?php echo wp_json_encode( $api ); ?>;
 const OWNERS=<?php echo wp_json_encode( array_values( $owners ) ); ?>;
-const PRI={blocker:"Blocker",launch:"Before launch",later:"After launch"};
+const MULTI=OWNERS.length>1;
+const PRI={blocker:"Priority",launch:"Before launch",later:"After launch"};
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 let GROUPS=[],items=[],own="all",onlyBlock=false,hideDone=false,loaded=false;
 const $=id=>document.getElementById(id);
@@ -123,10 +130,11 @@ function render(){
   const open=items.filter(i=>!i.done);
   $("fBlock").textContent=open.filter(i=>i.priority==="blocker"&&!p2(i.group)).length;
   $("fO0").textContent=open.filter(i=>i.owner===OWNERS[0]&&!p2(i.group)).length;
-  $("fO1").textContent=open.filter(i=>i.owner===(OWNERS[1]||OWNERS[0])&&!p2(i.group)).length;
-  $("route").innerHTML=GROUPS.map(g=>{
+  if(MULTI)$("fO1").textContent=open.filter(i=>i.owner===OWNERS[1]&&!p2(i.group)).length;
+  else $("fDone").textContent=items.filter(i=>i.done).length+" of "+items.length;
+  $("route").innerHTML=GROUPS.map((g,k)=>{
     const all=items.filter(i=>i.group===g.id),d=all.filter(i=>i.done).length,pct=all.length?Math.round(d/all.length*100):0;
-    return `<a class="st${g.p2?" p2":""}${all.length&&d===all.length?" done":""}" href="#${esc(g.id)}"><small>${esc(g.p2?"Phase 2":g.o)}</small><b>${esc(g.n)}</b><span class="n">${all.length?`${all.length-d} open of ${all.length}`:"No items"}</span><span class="bar"><i style="width:${pct}%"></i></span></a>`;
+    return `<a class="st${g.p2?" p2":""}${all.length&&d===all.length?" done":""}" href="#${esc(g.id)}"><small>${esc(g.p2?"Phase 2":(MULTI?g.o:"Step "+(k+1)))}</small><b>${esc(g.n)}</b><span class="n">${all.length?`${all.length-d} open of ${all.length}`:"No items"}</span><span class="bar"><i style="width:${pct}%"></i></span></a>`;
   }).join("");
   const vis=i=>(own==="all"||i.owner===own)&&(!onlyBlock||i.priority==="blocker")&&(!hideDone||!i.done);
   const html=GROUPS.map(g=>{
@@ -135,11 +143,11 @@ function render(){
     if(!shown.length&&(own!=="all"||onlyBlock||hideDone))return "";
     const rows=shown.map(i=>`<li class="it${i.done?" done":""}" data-id="${esc(i.id)}">
       <label class="ck"><input type="checkbox" ${i.done?"checked":""} aria-label="${esc(i.title)}"></label>
-      <div><div class="row1"><span class="t">${esc(i.title)}</span><span class="chip ${oc(i.owner)}">${esc(i.owner)}</span>${i.priority?`<span class="chip ${esc(i.priority)}">${esc(PRI[i.priority]||i.priority)}</span>`:""}</div>
+      <div><div class="row1"><span class="t">${esc(i.title)}</span>${MULTI?`<span class="chip ${oc(i.owner)}">${esc(i.owner)}</span>`:""}${i.priority?`<span class="chip ${esc(i.priority)}">${esc(PRI[i.priority]||i.priority)}</span>`:""}</div>
       ${i.detail?`<p class="d">${esc(i.detail)}</p>`:""}
       ${i.done&&i.doneAt?`<div class="meta">Done ${esc(i.doneAt)}</div>`:""}
       <div class="note"><textarea rows="1" placeholder="Add a note: who has it, what's it waiting on…" aria-label="Note for ${esc(i.title)}">${esc(i.note)}</textarea></div></div></li>`).join("");
-    const add=`<form class="addf" data-g="${esc(g.id)}"><input placeholder="Add an item to ${esc(g.n.toLowerCase())}" aria-label="New item"><select aria-label="Owner">${OWNERS.map(o=>`<option${o===g.o?" selected":""}>${esc(o)}</option>`).join("")}</select><button>Add</button></form>`;
+    const add=`<form class="addf" data-g="${esc(g.id)}"><input placeholder="Add an item to ${esc(g.n.toLowerCase())}" aria-label="New item"><select aria-label="Owner"${MULTI?"":" hidden"}>${OWNERS.map(o=>`<option${o===g.o?" selected":""}>${esc(o)}</option>`).join("")}</select><button>Add</button></form>`;
     const d=all.filter(i=>i.done).length;
     return `<section class="g" id="${esc(g.id)}"><div class="gh"><h2>${esc(g.n)}</h2><span class="cnt">${d} of ${all.length} done</span><p>${esc(g.p)}</p></div><ul class="items">${rows}</ul>${add}</section>`;
   }).join("");
