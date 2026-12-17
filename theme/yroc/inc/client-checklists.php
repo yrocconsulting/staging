@@ -178,7 +178,7 @@ add_action( 'rest_api_init', function () {
 		),
 	) );
 
-	// Reshape an existing checklist: replace its texts, owners and sections, and drop items whose owner or section is gone.
+	// Reshape an existing checklist: replace its texts, owners and sections, reorder or remove items, and drop items whose owner or section is gone.
 	register_rest_route( 'yroc/v1', '/checklists/update', array(
 		'methods'             => 'POST',
 		'permission_callback' => function ( WP_REST_Request $r ) {
@@ -234,6 +234,9 @@ add_action( 'rest_api_init', function () {
 				if ( isset( $patch['priority'] ) && in_array( $patch['priority'], array( 'blocker', 'launch', 'later', 'phase2' ), true ) ) {
 					$c['items'][ $id ]['priority'] = $patch['priority'];
 				}
+			}
+			foreach ( (array) ( $p['remove_ids'] ?? array() ) as $rid ) {
+				unset( $c['items'][ preg_replace( '/[^A-Za-z0-9_-]/', '', (string) $rid ) ] );
 			}
 			if ( isset( $p['keep_groups'] ) ) {
 				$keep        = array_map( 'sanitize_key', (array) $p['keep_groups'] );
