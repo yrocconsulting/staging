@@ -49,7 +49,8 @@
 	var q = win && win.querySelector('[data-q]'), msg = q && q.parentNode;
 	var typer = null;
 	function val(name, fallback) { var v = form.elements[name].value.trim(); return v || fallback; }
-	function question() { return 'Who\u2019s the best ' + val('type', 'plumber').toLowerCase() + ' in ' + val('city', 'Sherman, TX') + '?'; }
+	function lead(t) { return /^[A-Z][a-z]/.test(t) ? t.charAt(0).toLowerCase() + t.slice(1) : t; }
+	function question() { return 'Who\u2019s the best ' + lead(val('type', 'plumber')) + ' in ' + val('city', 'Sherman, TX') + '?'; }
 	function typeQuestion() {
 		if (!q) return;
 		clearInterval(typer);
@@ -68,7 +69,7 @@
 		var words = name.replace(/[^A-Za-z0-9 ]/g, ' ').split(/\s+/).filter(Boolean);
 		var initials = (words.length > 1 ? words[0][0] + words[1][0] : (words[0] || 'YB').slice(0, 2)).toUpperCase();
 		var site = (name.toLowerCase().replace(/[^a-z0-9]/g, '') || 'yourbusiness') + '.com';
-		var map = { name: name, initials: initials, site: site, city: val('city', 'Sherman, TX'), type: val('type', 'plumber').toLowerCase() };
+		var map = { name: name, initials: initials, site: site, city: val('city', 'Sherman, TX'), type: lead(val('type', 'plumber')) };
 		win.querySelectorAll('[data-f]').forEach(function (el) { el.textContent = map[el.getAttribute('data-f')]; });
 	}
 	if (win && form) {
