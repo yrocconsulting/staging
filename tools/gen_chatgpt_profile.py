@@ -64,13 +64,12 @@ def build():
                    ('Prove it&rsquo;s yours', 'Choose the method Business Hub offers: <strong>Get code</strong> by phone or business email, a website domain check (a DNS record, homepage tag or file, or Cloudflare), or <strong>Connect Shopify</strong>. If someone else manages your website, choose <strong>Someone else updates it</strong> and send the instructions to us. Never share a code with anyone who contacts you.'),
                    ('Verify your identity', 'If asked, choose <strong>Continue to Persona</strong> and follow the steps. Enter your <strong>Legal business name</strong> exactly as registered. You can also finish this later from the Business tab. OpenAI emails you a decision; review times vary.'),
                    ('Complete your profile', 'Check your website, description, category and any delivery or return policies, and fix anything that&rsquo;s off. Keep the details identical to your Google Business Profile and your website.'),
-                   ('Add Yroc as an admin', 'In your business, choose <strong>Admins</strong> and then <strong>Add member</strong>, and enter <strong>info@yrocconsulting.com</strong>. Pick <strong>Invite without ad account access</strong> if you see it. Let us know once you&rsquo;ve sent the invite and we&rsquo;ll accept it. We can then keep your profile current and watch your insights for you.'),
                ])], 'yr-section', 900, anchor='guide'),
 
         group(head('We&rsquo;re here to help', 'Do it yourself, or do it with us.',
                    'Some steps can only be done by the owner, like receiving a code or showing an ID. Everything else, we&rsquo;re happy to handle.')
               + [cards([
-                  ('DIY', 'Use the guide', 'Follow the six steps above. When you reach step 6, add us as an admin so we can take it from there.', ('Back to the guide', '#guide')),
+                  ('DIY', 'Use the guide', 'Follow the five steps above. If you get stuck at any point, reply to our email and we&rsquo;ll help you finish.', ('Back to the guide', '#guide')),
                   ('15', 'A 15 minute call with us', 'We walk through it together on a call. You do the owner-only parts, we set up and check everything else, and you&rsquo;re done in one sitting.', ('Book a time', '/book-a-strategy-call/')),
               ], 'yr-cards', 'yr-card yr-card--glow')], 'yr-section yr-dark yr-services', anchor='help'),
 
