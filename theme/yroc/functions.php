@@ -23,6 +23,7 @@ require_once __DIR__ . '/inc/webp.php';
 require_once __DIR__ . '/inc/share.php';
 require_once __DIR__ . '/inc/client-reports.php';
 require_once __DIR__ . '/inc/client-checklists.php';
+require_once __DIR__ . '/inc/chatgpt-campaign.php';
 require_once __DIR__ . '/inc/holiday.php';
 require_once __DIR__ . '/inc/analytics.php';
 

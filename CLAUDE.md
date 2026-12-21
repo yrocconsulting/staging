@@ -72,3 +72,5 @@ small and check the affected pages right after deploying.
   Stored in WordPress options, no login: anyone with the link can tick, note and add items. Links are listed under
   Tools > Client checklists in wp-admin. Checklist content is client data: never commit it to this (public) repo; new
   checklists are created through the one-time import endpoint, whose key is not stored anywhere in the repo.
+- ChatGPT profile campaign: `/chatgpt-business-profile/` is `[yroc_chatgpt_campaign]` (`inc/chatgpt-campaign.php`, `assets/css/campaign.css`,
+  `assets/js/campaign.js`) on the no-header template. Interactive, client-facing; steps follow OpenAI's help center, re-check before edits.

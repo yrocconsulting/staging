@@ -91,12 +91,13 @@ def build():
 
 
 def main():
-    html = build()
+    # The interactive campaign lives in the theme (inc/chatgpt-campaign.php); build() above is the older static version.
+    html = '<!-- wp:shortcode -->\n[yroc_chatgpt_campaign]\n<!-- /wp:shortcode -->\n'
     assert '\u2014' not in html
     open(f'content/pages/{SLUG}.html', 'w').write(html)
     m = json.load(open('content/manifest.json'))
-    if not any(x['slug'] == SLUG and not x.get('parent') for x in m['pages']):
-        m['pages'].append({'slug': SLUG, 'title': 'Claim Your ChatGPT Business Profile', 'file': f'pages/{SLUG}.html', 'template': 'page-landing'})
+    entry = {'slug': SLUG, 'title': 'Claim Your ChatGPT Business Profile', 'file': f'pages/{SLUG}.html', 'template': 'page-magazine'}
+    m['pages'] = [x for x in m['pages'] if not (x['slug'] == SLUG and not x.get('parent'))] + [entry]
     seo = json.load(open('content/seo.json'))
     seo[f'/{SLUG}/'] = ['Claim Your ChatGPT Business Profile | Yroc Consulting',
                         'A step-by-step guide to claiming and verifying your business in ChatGPT, what you need before you start, and how Yroc can help.']
