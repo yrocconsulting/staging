@@ -1054,3 +1054,19 @@ body:has(.yr-ctaband) .yr-footer__cta { display: none; }
 .yr-qcard span { font-size: .93rem; color: var(--yr-muted); line-height: 1.5; }
 .yr-qcard i { margin-top: auto; font-style: normal; font-weight: 600; font-size: .9rem; color: var(--yr-green-d); }
 @media (max-width: 640px) { .yr-qnext { grid-template-columns: 1fr; padding: 1.2rem; } .yr-answer { padding: 1.2rem; } }
+/* ChatGPT business profile guide: illustrated profile card in the hero. */
+.yr-cgp { position: relative; padding: 1.4rem 1.4rem 1rem; border-radius: 22px; background: #fff; border: 1px solid var(--yr-line); box-shadow: var(--yr-shadow); font-size: .95rem; }
+.yr-cgp__top { display: flex; align-items: center; gap: .85rem; padding-bottom: 1rem; border-bottom: 1px solid var(--yr-line); }
+.yr-cgp__logo { flex: 0 0 48px; height: 48px; border-radius: 14px; display: grid; place-items: center; background: var(--yr-ink); color: var(--yr-green); font: 700 .95rem var(--yr-head); }
+.yr-cgp__top b { display: flex; align-items: center; gap: .4rem; color: var(--yr-ink); font-family: var(--yr-head); font-size: 1.1rem; }
+.yr-cgp__top small { display: block; color: var(--yr-muted); font-size: .8rem; }
+.yr-cgp__check { width: 20px; height: 20px; border-radius: 50%; display: inline-grid; place-items: center; background: #1D9BF0; color: #fff; font-size: .7rem; }
+.yr-cgp__rows { margin: .9rem 0; display: grid; gap: .55rem; }
+.yr-cgp__rows div { display: flex; justify-content: space-between; gap: 1rem; }
+.yr-cgp__rows dt { color: var(--yr-muted); font-size: .82rem; }
+.yr-cgp__rows dd { margin: 0; color: var(--yr-ink); font-weight: 600; text-align: right; }
+.yr-cgp__ins { padding: .9rem; border-radius: 14px; background: var(--yr-bg, #F6F7F9); }
+.yr-cgp__ins p { margin: 0 0 .6rem; font: 600 .7rem var(--yr-mono); letter-spacing: .1em; text-transform: uppercase; color: var(--yr-green-d); }
+.yr-cgp__bar { display: grid; grid-template-columns: 7.5rem 1fr; align-items: center; gap: .6rem; font-size: .82rem; color: var(--yr-ink); margin-top: .35rem; }
+.yr-cgp__bar i { display: block; height: 8px; border-radius: 99px; background: linear-gradient(90deg, var(--yr-green), var(--yr-green-d)); width: var(--w); }
+.yr-cgp__cap { margin: .8rem 0 0; font-size: .75rem; color: var(--yr-muted); text-align: center; }

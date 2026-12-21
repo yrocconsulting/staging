@@ -872,6 +872,12 @@
       "template": "page-landing",
       "order": 19,
       "excerpt": "A wire press release alone rarely moves AI answers. Real news coverage and a clear newsroom on your site do. Learn when a press release is worth sending."
+    },
+    {
+      "slug": "chatgpt-business-profile",
+      "title": "Claim Your ChatGPT Business Profile",
+      "file": "pages/chatgpt-business-profile.html",
+      "template": "page-landing"
     }
   ]
 }
