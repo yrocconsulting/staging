@@ -42,6 +42,11 @@ add_action( 'wp_body_open', function () {
 	}
 	$year = (int) current_datetime()->format( 'Y' ) + ( current_datetime()->format( 'm' ) === '12' ? 1 : 0 );
 	echo '<div class="yr-holiday-ribbon" role="note"><span class="yr-holiday-ribbon__flake" aria-hidden="true"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M12 2v20M3.3 7l17.4 10M3.3 17L20.7 7M12 2l-2.2 2.2M12 2l2.2 2.2M12 22l-2.2-2.2M12 22l2.2-2.2"/></svg></span>'
-		. esc_html( sprintf( 'Season\'s greetings from all of us at Yroc Consulting. Wishing you a bright %d.', $year ) )
+		. esc_html(
+			// Closure notice through January 1, 2027, then the usual greeting.
+			current_datetime() < new DateTimeImmutable( '2027-01-02 00:00:00', wp_timezone() )
+				? sprintf( 'Happy holidays! All Yroc locations are closed Dec 28 \u{2013} Jan 1. Wishing you a bright %d.', $year )
+				: sprintf( 'Season\'s greetings from all of us at Yroc Consulting. Wishing you a bright %d.', $year )
+		)
 		. '</div>';
 } );
