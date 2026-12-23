@@ -45,7 +45,7 @@ add_action( 'wp_body_open', function () {
 		. esc_html(
 			// Closure notice through January 1, 2027, then the usual greeting.
 			current_datetime() < new DateTimeImmutable( '2027-01-02 00:00:00', wp_timezone() )
-				? sprintf( 'Happy holidays! All Yroc locations are closed Dec 28 \u{2013} Jan 1. Wishing you a bright %d.', $year )
+				? sprintf( 'Happy holidays! All Yroc locations are closed Dec 28 – Jan 1. Wishing you a bright %d.', $year )
 				: sprintf( 'Season\'s greetings from all of us at Yroc Consulting. Wishing you a bright %d.', $year )
 		)
 		. '</div>';
