@@ -1070,3 +1070,9 @@ body:has(.yr-ctaband) .yr-footer__cta { display: none; }
 .yr-cgp__bar { display: grid; grid-template-columns: 7.5rem 1fr; align-items: center; gap: .6rem; font-size: .82rem; color: var(--yr-ink); margin-top: .35rem; }
 .yr-cgp__bar i { display: block; height: 8px; border-radius: 99px; background: linear-gradient(90deg, var(--yr-green), var(--yr-green-d)); width: var(--w); }
 .yr-cgp__cap { margin: .8rem 0 0; font-size: .75rem; color: var(--yr-muted); text-align: center; }
+/* Holiday closure notice in the top bar: also shown on phones and tablets, in place of the phone and email. */
+.yr-topbar__notice b { color: var(--yr-green); }
+@media (max-width: 1140px) {
+	.yr-topbar__hq.yr-topbar__notice { display: block; text-align: center; }
+	.yr-topbar__in:has(.yr-topbar__notice) .yr-topbar__links { display: none; }
+}
