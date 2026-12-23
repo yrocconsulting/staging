@@ -1130,6 +1130,23 @@
    "excerpt": "Google's search results, Maps and AI tools rely on your listed hours. Here is how to set holiday hours on your Google Business Profile before Christmas.",
    "featured": "https://raw.githubusercontent.com/yrocconsulting/staging/main/content/blog-images/holiday-hours-google-business-profile-ai.webp",
    "file": "posts/holiday-hours-google-business-profile-ai.html"
+  },
+  {
+   "slug": "chatgpt-location-sharing-near-me-local-business",
+   "title": "How ChatGPT Uses Your Location for Near Me Answers",
+   "date": "2026-12-23T06:57:50",
+   "modified": "2026-12-23T06:57:50",
+   "categories": [
+    "ai-news"
+   ],
+   "tags": [
+    "ChatGPT",
+    "Local SEO",
+    "AI Search"
+   ],
+   "excerpt": "ChatGPT can use a customer's exact location to recommend nearby businesses. Here is what OpenAI says it does and what local businesses should do this week.",
+   "featured": "https://raw.githubusercontent.com/yrocconsulting/staging/main/content/blog-images/chatgpt-location-sharing-near-me-local-business.webp",
+   "file": "posts/chatgpt-location-sharing-near-me-local-business.html"
   }
  ]
 }
