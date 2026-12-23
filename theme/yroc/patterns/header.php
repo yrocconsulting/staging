@@ -11,16 +11,7 @@ $req = isset( $_SERVER['REQUEST_URI'] ) ? strtok( wp_unslash( $_SERVER['REQUEST_
 <!-- wp:html -->
 <div class="yr-topbar">
 	<div class="yr-wrap yr-topbar__in">
-		<?php
-		// Holiday closure notice, shown until the end of January 1, 2027 (Central), then the usual line returns.
-		$yr_now     = new DateTime( 'now', new DateTimeZone( 'America/Chicago' ) );
-		$yr_holiday = $yr_now < new DateTime( '2027-01-02 00:00:00', new DateTimeZone( 'America/Chicago' ) );
-		?>
-		<?php if ( $yr_holiday ) : ?>
-		<span class="yr-topbar__hq yr-topbar__notice">Happy holidays! All Yroc locations are closed <b>Dec 28 &ndash; Jan 1</b>.</span>
-		<?php else : ?>
 		<span class="yr-topbar__hq">Headquartered in <b>Sherman, Texas</b> &middot; Serving businesses nationwide &middot; Advising companies since 2005</span>
-		<?php endif; ?>
 		<span class="yr-topbar__links">
 			<a href="tel:<?php echo esc_attr( $i['tel'] ); ?>"><?php echo esc_html( $i['phone'] ); ?></a>
 			<a href="mailto:<?php echo esc_attr( $i['email'] ); ?>"><?php echo esc_html( $i['email'] ); ?></a>
