@@ -1147,6 +1147,23 @@
    "excerpt": "ChatGPT can use a customer's exact location to recommend nearby businesses. Here is what OpenAI says it does and what local businesses should do this week.",
    "featured": "https://raw.githubusercontent.com/yrocconsulting/staging/main/content/blog-images/chatgpt-location-sharing-near-me-local-business.webp",
    "file": "posts/chatgpt-location-sharing-near-me-local-business.html"
+  },
+  {
+   "slug": "how-chatgpt-search-ranks-websites",
+   "title": "How ChatGPT Search Ranks Websites, in OpenAI's Words",
+   "date": "2026-12-25T06:54:21",
+   "modified": "2026-12-25T06:54:21",
+   "categories": [
+    "ai-news"
+   ],
+   "tags": [
+    "ChatGPT",
+    "AI Search",
+    "AI Visibility"
+   ],
+   "excerpt": "OpenAI explained how ChatGPT search ranks websites: relevance, recency and intent, shaped by location and Memory. Here is what it means for your business.",
+   "featured": "https://raw.githubusercontent.com/yrocconsulting/staging/main/content/blog-images/how-chatgpt-search-ranks-websites.webp",
+   "file": "posts/how-chatgpt-search-ranks-websites.html"
   }
  ]
 }
