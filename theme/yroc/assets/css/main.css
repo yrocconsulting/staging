@@ -1070,3 +1070,18 @@ body:has(.yr-ctaband) .yr-footer__cta { display: none; }
 .yr-cgp__bar { display: grid; grid-template-columns: 7.5rem 1fr; align-items: center; gap: .6rem; font-size: .82rem; color: var(--yr-ink); margin-top: .35rem; }
 .yr-cgp__bar i { display: block; height: 8px; border-radius: 99px; background: linear-gradient(90deg, var(--yr-green), var(--yr-green-d)); width: var(--w); }
 .yr-cgp__cap { margin: .8rem 0 0; font-size: .75rem; color: var(--yr-muted); text-align: center; }
+/* Homepage band: built where AI is being built (patterns/ai-hub.php). */
+.yr-aihub { background: linear-gradient(120deg, var(--yr-ink), var(--yr-navy, #13213a)); color: rgba(255, 255, 255, .72); padding-block: clamp(2.6rem, 5vw, 3.6rem); }
+.yr-aihub__in { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr); gap: clamp(1.6rem, 4vw, 3.5rem); align-items: center; }
+.yr-aihub h2 { color: #fff; font-size: clamp(1.7rem, 3.2vw, 2.4rem); line-height: 1.08; margin: 0 0 .7rem; }
+.yr-aihub h2 em { color: var(--yr-green); font-style: normal; }
+.yr-aihub .yr-eyebrow { color: var(--yr-green); }
+.yr-aihub__copy p:not(.yr-eyebrow) { margin: 0 0 1rem; line-height: 1.6; }
+.yr-aihub__link { color: var(--yr-green); font-weight: 700; text-decoration: none; }
+.yr-aihub__link:hover { text-decoration: underline; }
+.yr-aihub__facts { list-style: none; margin: 0; padding: 0; display: grid; gap: .65rem; }
+.yr-aihub__facts li { display: grid; grid-template-columns: 5.5rem 1fr; gap: 1rem; align-items: center; padding: .9rem 1.1rem; border-radius: 14px; background: rgba(255, 255, 255, .05); border: 1px solid rgba(255, 255, 255, .1); }
+.yr-aihub__facts b { font: 600 .72rem var(--yr-mono); letter-spacing: .12em; text-transform: uppercase; color: var(--yr-green); }
+.yr-aihub__facts span { font-size: .95rem; color: rgba(255, 255, 255, .82); }
+@media (max-width: 860px) { .yr-aihub__in { grid-template-columns: 1fr; } .yr-aihub__facts li { grid-template-columns: 4.5rem 1fr; } }
+.yr-sources { margin-top: 2.5rem; font-size: .85rem; color: var(--yr-muted, #5b6778); }

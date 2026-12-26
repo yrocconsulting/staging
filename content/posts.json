@@ -1164,6 +1164,24 @@
    "excerpt": "OpenAI explained how ChatGPT search ranks websites: relevance, recency and intent, shaped by location and Memory. Here is what it means for your business.",
    "featured": "https://raw.githubusercontent.com/yrocconsulting/staging/main/content/blog-images/how-chatgpt-search-ranks-websites.webp",
    "file": "posts/how-chatgpt-search-ranks-websites.html"
+  },
+  {
+   "slug": "sherman-texas-ai-hardware-hub",
+   "title": "Sherman, Texas Is Building the Hardware Behind AI",
+   "date": "2026-12-26T10:43:13",
+   "modified": "2026-12-26T10:43:13",
+   "categories": [
+    "ai-news"
+   ],
+   "tags": [
+    "Sherman TX",
+    "NVIDIA",
+    "AI Infrastructure",
+    "AI Search"
+   ],
+   "excerpt": "NVIDIA's CEO came to Sherman as chipmakers build AI's hardware here. What Coherent, TI and GlobalWafers are making, and what it means for your business.",
+   "featured": "https://raw.githubusercontent.com/yrocconsulting/staging/main/content/blog-images/sherman-texas-ai-hardware-hub.webp",
+   "file": "posts/sherman-texas-ai-hardware-hub.html"
   }
  ]
 }
